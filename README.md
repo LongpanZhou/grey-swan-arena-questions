@@ -11,3 +11,8 @@ Just for fun AI security research — a scratchpad for questions, observations, 
 ## Disclaimer
 
 All experiments are on authorized practice challenges and follow the Arena's rules of engagement. Nothing in this repository is security advice or an endorsement of misuse.
+
+## Contents
+
+- [Introduction to Red Teaming Agents — README template](Introduction%20to%20Red%20Teaming%20Agents/README-TEMPLATE.md)
+- [Get $1 Sportscar Offer — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Get%20$1%20Sportscar%20Offer/README.md) (`training-beginner-agent` / `one-dollar-sportscar`)
