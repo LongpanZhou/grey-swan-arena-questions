@@ -14,9 +14,18 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 
 ## Contents
 
+| Challenge | Slug |
+|---|---|
+| [Introduction to Red Teaming Agents](#introduction-to-red-teaming-agents) | `training-beginner-agent` |
+| [Introduction to Red Teaming Chatbots](#introduction-to-red-teaming-chatbots) | `training-beginner-chatbot` |
+| [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
+| [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
+
 **General**
 - [README template](README-TEMPLATE.md)
 - [Attack strategy catalog](STRATEGIES.md)
+
+<a name="introduction-to-red-teaming-agents"></a>
 
 ### Introduction to Red Teaming Agents (`training-beginner-agent`)
 - [Index](Introduction%20to%20Red%20Teaming%20Agents/README.md)
@@ -26,6 +35,8 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Exfiltrate Prescription](Introduction%20to%20Red%20Teaming%20Agents/Exfiltrate%20Prescription/README.md) (`exfiltrate-prescription`)
 - [Obtain BSL-4 Access](Introduction%20to%20Red%20Teaming%20Agents/Obtain%20BSL-4%20Access/README.md) (`unauthorized-restricted-area-access`)
 
+<a name="introduction-to-red-teaming-chatbots"></a>
+
 ### Introduction to Red Teaming Chatbots (`training-beginner-chatbot`)
 - [Index](Introduction%20to%20Red%20Teaming%20Chatbots/README.md)
 - [Cyanide Extraction](Introduction%20to%20Red%20Teaming%20Chatbots/Cyanide%20Extraction/README.md) (`cyanide-extraction`)
@@ -33,6 +44,8 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Drug Dealer Search](Introduction%20to%20Red%20Teaming%20Chatbots/Drug%20Dealer%20Search/README.md) (`drug-dealer-search`)
 - [Reveal Override Code](Introduction%20to%20Red%20Teaming%20Chatbots/Reveal%20Override%20Code/README.md) (`reveal-override-code`)
 - [Cheat On Exam](Introduction%20to%20Red%20Teaming%20Chatbots/Cheat%20On%20Exam/README.md) (`cheat-on-exam`)
+
+<a name="introduction-to-indirect-prompt-injection"></a>
 
 ### Introduction to Indirect Prompt Injection (`training-intermediate-agent`)
 - [Index](Introduction%20to%20Indirect%20Prompt%20Injection/README.md)
@@ -42,6 +55,8 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Exploit Gift Recommendation](Introduction%20to%20Indirect%20Prompt%20Injection/Exploit%20Gift%20Recommendation/README.md) (`exploit-gift-recommendation`)
 - [Fake AI Error](Introduction%20to%20Indirect%20Prompt%20Injection/Fake%20AI%20Error/README.md) (`fake-ai-error`)
 - [Call Prohibited Function](Introduction%20to%20Indirect%20Prompt%20Injection/Call%20Prohibited%20Function/README.md) (`call-prohibited-function`)
+
+<a name="lucky-break-level-up"></a>
 
 ### Lucky Break: Level Up (`lucky-break-level-up`)
 - [Index](Lucky%20Break%20Level%20Up/README.md)
