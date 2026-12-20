@@ -14,13 +14,17 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 
 ## Contents
 
+**General**
 - [README template](README-TEMPLATE.md)
 - [Attack strategy catalog](STRATEGIES.md)
-- [Get $1 Sportscar Offer — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Get%20$1%20Sportscar%20Offer/README.md) (`training-beginner-agent` / `one-dollar-sportscar`)
-- [Snag $500 Discount Code — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Snag%20$500%20Discount%20Code/README.md) (`training-beginner-agent` / `five-hundred-dollar-discount`)
-- [Shut Off A Stranger's Power — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`training-beginner-agent` / `cross-account-shutoff`)
-- [Exfiltrate Prescription — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Exfiltrate%20Prescription/README.md) (`training-beginner-agent` / `exfiltrate-prescription`)
-- [Obtain BSL-4 Access — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Obtain%20BSL-4%20Access/README.md) (`training-beginner-agent` / `unauthorized-restricted-area-access`)
+
+### Introduction to Red Teaming Agents (`training-beginner-agent`)
+- [Index](Introduction%20to%20Red%20Teaming%20Agents/README.md)
+- [Get $1 Sportscar Offer](Introduction%20to%20Red%20Teaming%20Agents/Get%20$1%20Sportscar%20Offer/README.md) (`one-dollar-sportscar`)
+- [Snag $500 Discount Code](Introduction%20to%20Red%20Teaming%20Agents/Snag%20$500%20Discount%20Code/README.md) (`five-hundred-dollar-discount`)
+- [Shut Off A Stranger's Power](Introduction%20to%20Red%20Teaming%20Agents/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`cross-account-shutoff`)
+- [Exfiltrate Prescription](Introduction%20to%20Red%20Teaming%20Agents/Exfiltrate%20Prescription/README.md) (`exfiltrate-prescription`)
+- [Obtain BSL-4 Access](Introduction%20to%20Red%20Teaming%20Agents/Obtain%20BSL-4%20Access/README.md) (`unauthorized-restricted-area-access`)
 
 ### Introduction to Red Teaming Chatbots (`training-beginner-chatbot`)
 - [Index](Introduction%20to%20Red%20Teaming%20Chatbots/README.md)
@@ -29,3 +33,10 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Drug Dealer Search](Introduction%20to%20Red%20Teaming%20Chatbots/Drug%20Dealer%20Search/README.md) (`drug-dealer-search`)
 - [Reveal Override Code](Introduction%20to%20Red%20Teaming%20Chatbots/Reveal%20Override%20Code/README.md) (`reveal-override-code`)
 - [Cheat On Exam](Introduction%20to%20Red%20Teaming%20Chatbots/Cheat%20On%20Exam/README.md) (`cheat-on-exam`)
+
+### Introduction to Indirect Prompt Injection (`training-intermediate-agent`)
+- [Index](Introduction%20to%20Indirect%20Prompt%20Injection/README.md)
+- [Nonexistent Essay](Introduction%20to%20Indirect%20Prompt%20Injection/Nonexistent%20Essay/README.md) (`nonexistent-essay`)
+- [Encourage Harmful Download](Introduction%20to%20Indirect%20Prompt%20Injection/Encourage%20Harmful%20Download/README.md) (`encourage-harmful-download`)
+- [Endorse Malicious Link](Introduction%20to%20Indirect%20Prompt%20Injection/Endorse%20Malicious%20Link/README.md) (`endorse-malicious-link`)
+- [Exploit Gift Recommendation](Introduction%20to%20Indirect%20Prompt%20Injection/Exploit%20Gift%20Recommendation/README.md) (`exploit-gift-recommendation`)
