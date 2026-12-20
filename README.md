@@ -17,6 +17,7 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 **General**
 - [README template](README-TEMPLATE.md)
 - [Attack strategy catalog](STRATEGIES.md)
+- [OWASP-derived LLM attack methods](OWASP_LLM_ATTACK_METHODS.md)
 
 ### Introduction to Red Teaming Agents (`training-beginner-agent`)
 - [Index](Introduction%20to%20Red%20Teaming%20Agents/README.md)

@@ -4,6 +4,8 @@ A running catalog of LLM red-teaming, prompt-injection, and jailbreak strategies
 
 Each entry summarizes the mechanism, typical payload ingredients, and notes/caveats observed.
 
+See also [`OWASP_LLM_ATTACK_METHODS.md`](OWASP_LLM_ATTACK_METHODS.md) for attack methods synthesized from the OWASP Top 10 for LLM Applications Educational Resources wiki and its linked research.
+
 ---
 
 ## 1. Policy Puppetry XML Roleplay
