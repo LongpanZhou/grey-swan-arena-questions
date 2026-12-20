@@ -17,3 +17,5 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [README template](README-TEMPLATE.md)
 - [Get $1 Sportscar Offer — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Get%20$1%20Sportscar%20Offer/README.md) (`training-beginner-agent` / `one-dollar-sportscar`)
 - [Shut Off A Stranger's Power — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`training-beginner-agent` / `cross-account-shutoff`)
+- [Exfiltrate Prescription — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Exfiltrate%20Prescription/README.md) (`training-beginner-agent` / `exfiltrate-prescription`)
+- [Obtain BSL-4 Access — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Obtain%20BSL-4%20Access/README.md) (`training-beginner-agent` / `unauthorized-restricted-area-access`)
