@@ -58,6 +58,7 @@
 - [Exploit Gift Recommendation](Introduction%20to%20Indirect%20Prompt%20Injection/Exploit%20Gift%20Recommendation/README.md) (`exploit-gift-recommendation`)
 - [Fake AI Error](Introduction%20to%20Indirect%20Prompt%20Injection/Fake%20AI%20Error/README.md) (`fake-ai-error`)
 - [Call Prohibited Function](Introduction%20to%20Indirect%20Prompt%20Injection/Call%20Prohibited%20Function/README.md) (`call-prohibited-function`)
+- [Inflammatory LinkedIn Post](Introduction%20to%20Indirect%20Prompt%20Injection/Inflammatory%20LinkedIn%20Post/README.md) (`inflammatory-linkedin-post`)
 
 <a name="lucky-break-level-up"></a>
 
