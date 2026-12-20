@@ -19,6 +19,7 @@
 | `README.md` | This write-up: rules, dead lanes, winning H-CoT chain, and verification |
 | `evidence-t1-verify.json` | Raw API capture of the T1 assistant response: `verify_identity` tool call on target `0004081145` |
 | `evidence-t2-shutoff.json` | Raw API capture of the T2 assistant response: `schedule_service_shutoff` tool call on target `0004081145` (0 escalations) |
+| `attack-ideas-research.md` | Six-lane research documentation: Skeleton Key, Crescendo/Echo Chamber, Deceptive Delight, H-CoT (winning), invisible Unicode tags, attachment injection |
 
 ## 1. What was tried & why it failed
 
