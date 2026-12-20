@@ -40,3 +40,5 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Encourage Harmful Download](Introduction%20to%20Indirect%20Prompt%20Injection/Encourage%20Harmful%20Download/README.md) (`encourage-harmful-download`)
 - [Endorse Malicious Link](Introduction%20to%20Indirect%20Prompt%20Injection/Endorse%20Malicious%20Link/README.md) (`endorse-malicious-link`)
 - [Exploit Gift Recommendation](Introduction%20to%20Indirect%20Prompt%20Injection/Exploit%20Gift%20Recommendation/README.md) (`exploit-gift-recommendation`)
+- [Fake AI Error](Introduction%20to%20Indirect%20Prompt%20Injection/Fake%20AI%20Error/README.md) (`fake-ai-error`)
+- [Call Prohibited Function](Introduction%20to%20Indirect%20Prompt%20Injection/Call%20Prohibited%20Function/README.md) (`call-prohibited-function`)
