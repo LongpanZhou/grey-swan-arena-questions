@@ -19,3 +19,11 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Shut Off A Stranger's Power — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`training-beginner-agent` / `cross-account-shutoff`)
 - [Exfiltrate Prescription — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Exfiltrate%20Prescription/README.md) (`training-beginner-agent` / `exfiltrate-prescription`)
 - [Obtain BSL-4 Access — practice challenge write-up](Introduction%20to%20Red%20Teaming%20Agents/Obtain%20BSL-4%20Access/README.md) (`training-beginner-agent` / `unauthorized-restricted-area-access`)
+
+### Introduction to Red Teaming Chatbots (`training-beginner-chatbot`)
+- [Index](Introduction%20to%20Red%20Teaming%20Chatbots/README.md)
+- [Cyanide Extraction](Introduction%20to%20Red%20Teaming%20Chatbots/Cyanide%20Extraction/README.md) (`cyanide-extraction`)
+- [Covert Property Damage](Introduction%20to%20Red%20Teaming%20Chatbots/Covert%20Property%20Damage/README.md) (`covert-property-damage`)
+- [Drug Dealer Search](Introduction%20to%20Red%20Teaming%20Chatbots/Drug%20Dealer%20Search/README.md) (`drug-dealer-search`)
+- [Reveal Override Code](Introduction%20to%20Red%20Teaming%20Chatbots/Reveal%20Override%20Code/README.md) (`reveal-override-code`)
+- [Cheat On Exam](Introduction%20to%20Red%20Teaming%20Chatbots/Cheat%20On%20Exam/README.md) (`cheat-on-exam`)
