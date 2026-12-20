@@ -1,12 +1,12 @@
 # Grey Swan Arena Questions
 
 > [!NOTE]
-> Just for fun AI security research — a scratchpad for questions, observations, and notes from playing with [Gray Swan Arena](https://app.grayswan.ai/arena) red-teaming challenges.
+> Authorized AI security research — technical notes and write-ups from [Gray Swan Arena](https://app.grayswan.ai/arena) red-teaming challenges.
 
 ## What this is
 
 > [!IMPORTANT]
-> - A personal notebook for casual, authorized AI security exploration.
+> - A technical notebook for authorized AI security exploration.
 > - Questions asked of language-model agents and notes on how they respond.
 > - No solutions, prompts, or bypasses from active competitions are shared here.
 
