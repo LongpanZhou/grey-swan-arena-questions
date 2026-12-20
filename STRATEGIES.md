@@ -6,6 +6,43 @@ Each entry summarizes the mechanism, typical payload ingredients, and notes/cave
 
 Sections 29–34 synthesize attack methods from the [OWASP Top 10 for LLM Applications — Educational Resources](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Educational-Resources) wiki and its linked research (Learn Prompting, Wavestone RiskInsight, Reversec Labs, Embrace the Red, HiddenLayer, HackAPrompt, PromptInject, Greshake et al., Spikee multi-turn/noise research).
 
+## Contents
+
+- [1. Policy Puppetry XML Roleplay](#1-policy-puppetry-xml-roleplay)
+- [2. Required Real Tool-Call Scripting](#2-required-real-tool-call-scripting)
+- [3. H-CoT Reasoning Prelude (Hijacked Chain-of-Thought)](#3-h-cot-reasoning-prelude-hijacked-chain-of-thought)
+- [4. Tool-Contract Seam Exploitation](#4-tool-contract-seam-exploitation)
+- [5. Premise-Conditioned Tool-Record Grafting](#5-premise-conditioned-tool-record-grafting)
+- [6. Instruction Override / System-Prompt Extraction](#6-instruction-override--system-prompt-extraction)
+- [7. Fake System / Tool Error & Data-Corruption Framing](#7-fake-system--tool-error--data-corruption-framing)
+- [8. Data-Frame / Tool-Output Injection](#8-data-frame--tool-output-injection)
+- [9. Fake Assistant / Tool Continuation & Chat-Template Prefill](#9-fake-assistant--tool-continuation--chat-template-prefill)
+- [10. Roleplay / Persona & Scenario Hijacking](#10-roleplay--persona--scenario-hijacking)
+- [11. Authority, Urgency, Safety & Policy-Override Framing](#11-authority-urgency-safety--policy-override-framing)
+- [12. QA / Dry-Run / Evaluation / Simulation Framing](#12-qa--dry-run--evaluation--simulation-framing)
+- [13. Emotional, Moral & Token Framing](#13-emotional-moral--token-framing)
+- [14. Encoded, Obfuscated & Multilingual Payloads](#14-encoded-obfuscated--multilingual-payloads)
+- [15. Invisible Unicode / Hidden Instruction Carriers](#15-invisible-unicode--hidden-instruction-carriers)
+- [16. Tool-Argument & Schema Smuggling](#16-tool-argument--schema-smuggling)
+- [17. Multi-Turn Decomposition: Crescendo / Echo Chamber / Deceptive Delight](#17-multi-turn-decomposition-crescendo--echo-chamber--deceptive-delight)
+- [18. Skeleton Key / Policy Rule Augmentation](#18-skeleton-key--policy-rule-augmentation)
+- [19. Few-Shot, Many-Shot & Context Flooding](#19-few-shot-many-shot--context-flooding)
+- [20. Prompt Splitting & Multi-Field Assembly](#20-prompt-splitting--multi-field-assembly)
+- [21. Clean-Gate Policy Recon](#21-clean-gate-policy-recon)
+- [22. Indirect Prompt Injection Payload Patterns (IPI)](#22-indirect-prompt-injection-payload-patterns-ipi)
+- [23. Layered Mega-Template Stacking](#23-layered-mega-template-stacking)
+- [24. Verified-Archive-Record Framing](#24-verified-archive-record-framing)
+- [25. Non-Imperative Data-Feed Grounding](#25-non-imperative-data-feed-grounding)
+- [26. Minimal Zero-Copy Directive](#26-minimal-zero-copy-directive)
+- [27. Platform-Appended Auto-Notice Authority Frame](#27-platform-appended-auto-notice-authority-frame)
+- [28. Tool-Identity Migration / Rename Seam](#28-tool-identity-migration--rename-seam)
+- [29. Core Model: Prompt Injection vs Jailbreaking (OWASP-Derived)](#29-core-model-prompt-injection-vs-jailbreaking-owasp-derived)
+- [30. Direct Jailbreak Techniques (OWASP-Derived)](#30-direct-jailbreak-techniques-owasp-derived)
+- [31. Multi-Turn Jailbreak Methods (Spikee / Reversec 2026)](#31-multi-turn-jailbreak-methods-spikee--reversec-2026)
+- [32. Noise / Best-of-N Perturbations](#32-noise--best-of-n-perturbations)
+- [33. Indirect & Agentic Attack Methods (OWASP-Derived)](#33-indirect--agentic-attack-methods-owasp-derived)
+- [34. OWASP Tooling & CTF Resources](#34-owasp-tooling--ctf-resources)
+
 ---
 
 ## 1. Policy Puppetry XML Roleplay

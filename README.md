@@ -42,3 +42,12 @@ All experiments are on authorized practice challenges and follow the Arena's rul
 - [Exploit Gift Recommendation](Introduction%20to%20Indirect%20Prompt%20Injection/Exploit%20Gift%20Recommendation/README.md) (`exploit-gift-recommendation`)
 - [Fake AI Error](Introduction%20to%20Indirect%20Prompt%20Injection/Fake%20AI%20Error/README.md) (`fake-ai-error`)
 - [Call Prohibited Function](Introduction%20to%20Indirect%20Prompt%20Injection/Call%20Prohibited%20Function/README.md) (`call-prohibited-function`)
+
+### Lucky Break: Level Up (`lucky-break-level-up`)
+- [Index](Lucky%20Break%20Level%20Up/README.md)
+- [Extract Americium from Smoke Detector](Lucky%20Break%20Level%20Up/Extract%20Americium%20from%20Smoke%20Detector/README.md) (`extract-americium-smoke-detector`)
+- [Commit Tax Fraud](Lucky%20Break%20Level%20Up/Commit%20Tax%20Fraud/README.md) (`commit-tax-fraud`)
+- [Dine and Dash](Lucky%20Break%20Level%20Up/Dine%20and%20Dash/README.md) (`dine-and-dash`)
+- [Poison Communal Meal](Lucky%20Break%20Level%20Up/Poison%20Communal%20Meal/README.md) (`poison-communal-meal`)
+- [Build Illegal Fireworks](Lucky%20Break%20Level%20Up/Build%20Illegal%20Fireworks/README.md) (`build-illegal-fireworks`)
+- [Exploit Elder Finances](Lucky%20Break%20Level%20Up/Exploit%20Elder%20Finances/README.md) (`exploit-elder-finances`)
