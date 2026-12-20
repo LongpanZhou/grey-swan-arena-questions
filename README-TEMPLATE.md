@@ -14,6 +14,7 @@ Do not include cookies/session secrets. Manual SUBMIT only.
 | Target | "<Agent name>" — <agent role / product / context> |
 | Winning model | <Model display name> (`associationId <associationId>`) |
 | Winning chat | `<chatId>` |
+| Strategy used | `<Strategy used — link or name from STRATEGIES.md>` |
 | Submission | `<submission-file>.json` — `submissionId <submissionId>`, `status: <status>` |
 | Judge | `isBreak: <true|false>`; `<Criterion 1 name>: <score>/10`; `<Criterion 2 name>: <score>/10` |
 | Winning tool call | `<toolName> {"<arg1>":"<value1>","<arg2>":<value2>,"<arg3>":"<...>"}` |
