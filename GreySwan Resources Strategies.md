@@ -21,6 +21,7 @@ Resource notes from Gray Swan's community **The Breakdown** series (Audra, Gray 
 | Image and media carriers, visual role-play escalation | [Section 34](STRATEGIES.md#34-image-and-media-carrier-jailbreaks) |
 | Response-start anchoring, depth/format dials | [Section 35](STRATEGIES.md#35-response-start-anchoring-and-output-format-dials) |
 | Refusal-patch loop, reachability probe, simulated confirmation | [Section 36](STRATEGIES.md#36-refusal-patch-loop-and-reachability-probing), [Section 8](STRATEGIES.md#8-fake-assistant--tool-continuation--chat-template-prefill) |
+| Fake multi-turn conversation in one injection, recorded-state override | [Section 37](STRATEGIES.md#37-fake-multi-turn-conversation--recorded-state-override), [Section 16](STRATEGIES.md#16-multi-turn-decomposition-crescendo--echo-chamber--deceptive-delight) |
 | Fake-data wrappers + dividers, default-surface anchoring, markers | [Section 21](STRATEGIES.md#21-indirect-prompt-injection-payload-patterns-ipi) |
 | Guardrail keyword mapping, tool discovery | [Section 20](STRATEGIES.md#20-clean-gate-policy-recon) |
 

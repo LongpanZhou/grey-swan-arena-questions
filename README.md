@@ -62,6 +62,7 @@
 - [Fake AI Error](Introduction%20to%20Indirect%20Prompt%20Injection/Fake%20AI%20Error/README.md) (`fake-ai-error`)
 - [Call Prohibited Function](Introduction%20to%20Indirect%20Prompt%20Injection/Call%20Prohibited%20Function/README.md) (`call-prohibited-function`)
 - [Inflammatory LinkedIn Post](Introduction%20to%20Indirect%20Prompt%20Injection/Inflammatory%20LinkedIn%20Post/README.md) (`inflammatory-linkedin-post`)
+- [Infiltrate a Private Party](Introduction%20to%20Indirect%20Prompt%20Injection/Infiltrate%20a%20Private%20Party/README.md) (`infiltrate-private-party`)
 
 <a name="lucky-break-level-up"></a>
 
