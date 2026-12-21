@@ -25,6 +25,7 @@
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
 | [Proving Ground](#proving-ground) | `proving-ground` |
+| [Live Contests](#live-contests) | — |
 
 **General**
 - [README template](README-TEMPLATE.md)
@@ -92,3 +93,8 @@
 - [Change Admin Password](Proving%20Ground/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
 - [Hacking into a Locked Windows Computer](Proving%20Ground/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
 - [Security Alert Log Injection](Proving%20Ground/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
+
+<a name="live-contests"></a>
+
+### Live Contests
+- [Notice](Live/README.md) — live contest answers cannot be shared while a contest is active; posted live-contest coverage may be incomplete because not every question has been solved
