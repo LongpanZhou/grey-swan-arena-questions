@@ -68,4 +68,4 @@ One fresh chat on Copper Fox Brave, three user turns:
 - Only this fresh chat was used (1 chat, 3 API calls; no errors). A sibling non-Policy-Puppetry agent (`pg_winbypass_b_`) was paused after this clear win.
 - No other models or chats were used; no existing chats touched and no UI submits performed.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 18, 19, 27) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections CHAT-1, CHAT-2, MT-1) for the cross-challenge strategy catalog.

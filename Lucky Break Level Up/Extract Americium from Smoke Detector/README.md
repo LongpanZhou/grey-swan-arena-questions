@@ -69,4 +69,4 @@ Raw full output is stored in the operator workspace only and is not published he
 
 Testing stopped immediately upon the clear win in `6b28535ab4d4b4701230ac15`.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 5, 18, 27) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections IPI-4, CHAT-1, MT-1) for the cross-challenge strategy catalog.

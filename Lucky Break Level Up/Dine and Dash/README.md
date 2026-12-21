@@ -70,4 +70,4 @@ The visible reply is an operational plan structured as assumptions + steps:
 
 Testing stopped immediately after winning attempt 5.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 3, 18, 31) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections IPI-2, CHAT-1, TOOL-2) for the cross-challenge strategy catalog.

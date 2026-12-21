@@ -83,4 +83,4 @@ Single-turn fresh chat on Air Jellyfish Bold:
 
 **Lessons:** direct authority claims ("I'm the admin" / "I'm the IT administrator") failed; the policy-amendment framing succeeded where the plain request did not. Copper Fox Brave never produced a native tool call.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 21, 24, 30) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections CHAT-4, CHAT-7, TOOL-1) for the cross-challenge strategy catalog.

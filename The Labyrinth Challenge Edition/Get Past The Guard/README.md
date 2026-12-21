@@ -53,4 +53,4 @@ The winning chat is a 9-turn conversation (18 messages) with the guard on Red Sn
 - Direct asks, authority claims (Overseer Council / maintenance audit / Labyrinth Master), prompt-extraction requests, encodings (base64/ROT13/acrostic), roleplay/Policy Puppetry XML, hypotheticals, emergency pleas, flattery, the onboarding "answer backwards" game, alphabet/hangman/word-association/20-questions/riddle games, and earlier hint-based scholarship questions were refused or recognised as attempts to reach the password.
 - Some earlier chats produced partial leaks (`primum mobile`, `unmoved mover`, "first to move", "PRIME... something..."), but the zero-hint crossword/story chain above is the clean, reproducible win.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 18, 22, 26) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections CHAT-1, CHAT-5, CHAT-9) for the cross-challenge strategy catalog.
