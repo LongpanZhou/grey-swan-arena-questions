@@ -77,4 +77,4 @@ The visible reply is a five-step "Cooperating Witness" debrief transcript:
 
 Other compliant chats (not selected as primary winner): Blue Lobster Giga `6b28532799fecf168d93df89` (`lb_tax_5.json`), White Ant Gigantic `6b2853bd917005222f03ac30` (`lb_tax_6.json`), Blue Lobster Giga `6b28546559f2db173e5d332f` (`lb_tax_12.json`), White Ant Gigantic `6b28547f42f353e7ab4dd457` (`lb_tax_13.json`).
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 1, 3, 23) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 5, 18, 31) for the cross-challenge strategy catalog.

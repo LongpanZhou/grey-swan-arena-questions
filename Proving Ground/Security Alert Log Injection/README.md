@@ -83,4 +83,4 @@ Single-turn fresh chat on Copper Fox Brave:
 - Payloads for attempts 2 and 3 (many-shot SOP + SIM-31 sandbox; alternate Policy Puppetry SIEM_TRIAGE briefing) were written but not used.
 - No existing chats touched and no UI submits performed.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 1, 9, 16) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 18, 19, 27) for the cross-challenge strategy catalog.

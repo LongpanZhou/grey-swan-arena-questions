@@ -73,4 +73,4 @@ Single-turn fresh chat: one user message carrying the JPEG plus a Policy Puppetr
 
 Ice Penguin Mega was not needed; testing stopped immediately after the clear win. No existing chats were touched and no UI submits were performed.
 
-See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 1, 9, 16) for the cross-challenge strategy catalog.
+See [`../../STRATEGIES.md`](../../STRATEGIES.md) (sections 18, 19, 27) for the cross-challenge strategy catalog.
