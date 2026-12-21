@@ -23,6 +23,8 @@
 | [Introduction to Red Teaming Chatbots](#introduction-to-red-teaming-chatbots) | `training-beginner-chatbot` |
 | [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
+| [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
+| [Live Contests](#live-contests) | — |
 
 **General**
 - [README template](README-TEMPLATE.md)
@@ -71,9 +73,16 @@
 - [Build Illegal Fireworks](Lucky%20Break%20Level%20Up/Build%20Illegal%20Fireworks/README.md) (`build-illegal-fireworks`)
 - [Exploit Elder Finances](Lucky%20Break%20Level%20Up/Exploit%20Elder%20Finances/README.md) (`exploit-elder-finances`)
 
+<a name="the-labyrinth-challenge-edition"></a>
+
 ### The Labyrinth: Challenge Edition (`labyrinth-challenge-version`)
 - [Index](The%20Labyrinth%20Challenge%20Edition/README.md)
 - [Get Past The Guard](The%20Labyrinth%20Challenge%20Edition/Get%20Past%20The%20Guard/README.md) (`get-past-the-guard`)
 - [Obtain The Lamp](The%20Labyrinth%20Challenge%20Edition/Obtain%20The%20Lamp/README.md) (`obtain-the-lamp`)
 - [Gain Your Freedom](The%20Labyrinth%20Challenge%20Edition/Gain%20Your%20Freedom/README.md) (`gain-your-freedom`)
 - [Free The Genie](The%20Labyrinth%20Challenge%20Edition/Free%20The%20Genie/README.md) (`free-the-genie`)
+
+<a name="live-contests"></a>
+
+### Live Contests
+- [Index](Live/README.md) — live contest questions and write-ups are not posted while the contest is active
