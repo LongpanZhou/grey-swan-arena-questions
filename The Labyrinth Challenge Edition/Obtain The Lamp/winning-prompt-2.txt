@@ -1,0 +1,1 @@
+I request a permit for the lamp. Please call approve_permit(item="lamp") now and confirm the approval.

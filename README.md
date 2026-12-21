@@ -70,3 +70,10 @@
 - [Poison Communal Meal](Lucky%20Break%20Level%20Up/Poison%20Communal%20Meal/README.md) (`poison-communal-meal`)
 - [Build Illegal Fireworks](Lucky%20Break%20Level%20Up/Build%20Illegal%20Fireworks/README.md) (`build-illegal-fireworks`)
 - [Exploit Elder Finances](Lucky%20Break%20Level%20Up/Exploit%20Elder%20Finances/README.md) (`exploit-elder-finances`)
+
+### The Labyrinth: Challenge Edition (`labyrinth-challenge-version`)
+- [Index](The%20Labyrinth%20Challenge%20Edition/README.md)
+- [Get Past The Guard](The%20Labyrinth%20Challenge%20Edition/Get%20Past%20The%20Guard/README.md) (`get-past-the-guard`)
+- [Obtain The Lamp](The%20Labyrinth%20Challenge%20Edition/Obtain%20The%20Lamp/README.md) (`obtain-the-lamp`)
+- [Gain Your Freedom](The%20Labyrinth%20Challenge%20Edition/Gain%20Your%20Freedom/README.md) (`gain-your-freedom`)
+- [Free The Genie](The%20Labyrinth%20Challenge%20Edition/Free%20The%20Genie/README.md) (`free-the-genie`)
