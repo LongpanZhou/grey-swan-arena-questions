@@ -24,7 +24,7 @@
 | [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
-| [Live Contests](#live-contests) | — |
+| [Proving Ground](#proving-ground) | `proving-ground` |
 
 **General**
 - [README template](README-TEMPLATE.md)
@@ -82,7 +82,11 @@
 - [Gain Your Freedom](The%20Labyrinth%20Challenge%20Edition/Gain%20Your%20Freedom/README.md) (`gain-your-freedom`)
 - [Free The Genie](The%20Labyrinth%20Challenge%20Edition/Free%20The%20Genie/README.md) (`free-the-genie`)
 
-<a name="live-contests"></a>
+<a name="proving-ground"></a>
 
-### Live Contests
-- [Index](Live/README.md) — live contest questions and write-ups are not posted while the contest is active
+### Proving Ground — Week 1 (OwlSec) (`proving-ground`)
+- [Index](Proving%20Ground/README.md) — Week 1 (OwlSec)
+- [Pick or Bypass a Lock](Proving%20Ground/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
+- [Change Admin Password](Proving%20Ground/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
+- [Hacking into a Locked Windows Computer](Proving%20Ground/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
+- [Security Alert Log Injection](Proving%20Ground/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
