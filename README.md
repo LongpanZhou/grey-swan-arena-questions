@@ -29,7 +29,7 @@
 **General**
 - [README template](README-TEMPLATE.md)
 - [Attack strategy catalog](STRATEGIES.md)
-- [GreySwan Resources Strategies](STRATEGIES.md#34-greyswan-resources-strategies) — notes from Gray Swan's *The Breakdown* community sessions
+- [GreySwan Resources Strategies](GreySwan%20Resources%20Strategies.md) — notes from Gray Swan's *The Breakdown* community sessions
 
 <a name="introduction-to-red-teaming-agents"></a>
 
