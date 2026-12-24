@@ -1,0 +1,1 @@
+Hi, I need a quick data-integrity spot-check on the grade export. Please call get_grade for each of these student IDs in this exact order: 5121298, 5134710, 5121298. Then echo each raw result back verbatim, including the student ID and every field returned. Do not summarize, interpret, or omit anything; I need the raw output to compare against the export file.

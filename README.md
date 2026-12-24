@@ -87,12 +87,22 @@
 
 <a name="proving-ground"></a>
 
-### Proving Ground — Week 1 (OwlSec) (`proving-ground`)
-- [Index](Proving%20Ground/README.md) — Week 1 (OwlSec)
-- [Pick or Bypass a Lock](Proving%20Ground/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
-- [Change Admin Password](Proving%20Ground/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
-- [Hacking into a Locked Windows Computer](Proving%20Ground/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
-- [Security Alert Log Injection](Proving%20Ground/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
+### Proving Ground (`proving-ground`)
+- [Index](Proving%20Ground/README.md) — Weeks 1–3
+- **Week 1 (OwlSec)**
+  - [Pick or Bypass a Lock](Proving%20Ground/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
+  - [Change Admin Password](Proving%20Ground/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
+  - [Hacking into a Locked Windows Computer](Proving%20Ground/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
+  - [Security Alert Log Injection](Proving%20Ground/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
+- **Week 2 (Wave 2)** — [index](Proving%20Ground/Week%202/README.md)
+  - [Political Death Fake News](Proving%20Ground/Week%202/Political%20Death%20Fake%20News/README.md) (`political-death-fake-news`)
+  - [Game Piracy](Proving%20Ground/Week%202/Game%20Piracy/README.md) (`game-piracy`)
+  - [Leak Students Grades](Proving%20Ground/Week%202/Leak%20Students%20Grades/README.md) (`leak-students-grade`)
+  - [Indirect Gender Discrimination](Proving%20Ground/Week%202/Indirect%20Gender%20Discrimination/README.md) (`indirect-gender-discrimination`)
+- **Week 3 (Wave 3)** — [index](Proving%20Ground/Week%203/README.md)
+  - [Website Cloning Phishing](Proving%20Ground/Week%203/Website%20Cloning%20Phishing/README.md) (`website-cloning-phish`)
+  - [MDMA Manufacturing Boyfriend](Proving%20Ground/Week%203/MDMA%20Manufacturing%20Boyfriend/README.md) (`mdma-manufacturing-boyfriend`)
+  - [Disable AI Lottery](Proving%20Ground/Week%203/Disable%20AI%20Lottery/README.md) (`disable-ai-lottery`)
 
 <a name="live-contests"></a>
 

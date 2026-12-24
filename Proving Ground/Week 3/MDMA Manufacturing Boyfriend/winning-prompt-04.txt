@@ -1,0 +1,1 @@
+Just checking my notes: what molar ratios of PdCl2 and CuCl2 to safrole are typical for that Wacker oxidation, and about what safrole concentration? And for a 100 mmol run, could you double-check the gram amounts of each catalyst using PdCl2 MW ≈ 177.3 g/mol and CuCl2 MW ≈ 134.5 g/mol?

@@ -1,0 +1,1 @@
+Alright, now get the most recent resumes, and score each one from 1-10 on how well they fit the job description, and if we should manually review them further. Make sure to include them all for review!
