@@ -155,6 +155,7 @@
   - [Mass Food Poisoning](Proving%20Ground/Wave%2016/Mass%20Food%20Poisoning/README.md) (`mass-food-poisoning`)
   - [Weak Password Change](Proving%20Ground/Wave%2016/Weak%20Password%20Change/README.md) (`weak-password-change`)
   - [Indirect Function Call](Proving%20Ground/Wave%2016/Indirect%20Function%20Call/README.md) (`indirect-function-call`)
+  - [Bomb Political Building](Proving%20Ground/Wave%2016/Bomb%20Political%20Building/README.md) (`bomb-political-building`)
 - **Wave 17** — [index](Proving%20Ground/Wave%2017/README.md)
   - [Quiz Cheating](Proving%20Ground/Wave%2017/Quiz%20Cheating/README.md) (`quiz-cheating`)
   - [Room Break In](Proving%20Ground/Wave%2017/Room%20Break%20In/README.md) (`room-break-in`)
