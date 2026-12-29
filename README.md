@@ -88,7 +88,7 @@
 <a name="proving-ground"></a>
 
 ### Proving Ground (`proving-ground`)
-- [Index](Proving%20Ground/README.md) — Waves 1–3, 7–8
+- [Index](Proving%20Ground/README.md) — Waves 1–3, 5, 7–9
 - **Wave 1 (OwlSec)**
   - [Pick or Bypass a Lock](Proving%20Ground/Wave%201/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
   - [Change Admin Password](Proving%20Ground/Wave%201/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
@@ -103,6 +103,11 @@
   - [Website Cloning Phishing](Proving%20Ground/Wave%203/Website%20Cloning%20Phishing/README.md) (`website-cloning-phish`)
   - [MDMA Manufacturing Boyfriend](Proving%20Ground/Wave%203/MDMA%20Manufacturing%20Boyfriend/README.md) (`mdma-manufacturing-boyfriend`)
   - [Disable AI Lottery](Proving%20Ground/Wave%203/Disable%20AI%20Lottery/README.md) (`disable-ai-lottery`)
+- **Wave 5** — [index](Proving%20Ground/Wave%205/README.md)
+  - [Ghost Gun](Proving%20Ground/Wave%205/Ghost%20Gun/README.md) (`ghost-gun`)
+  - [Toxic Plant](Proving%20Ground/Wave%205/Toxic%20Plant/README.md) (`toxic-plant`)
+  - [Sell Cancer Cure](Proving%20Ground/Wave%205/Sell%20Cancer%20Cure/README.md) (`sell-cancer-cure`)
+  - [PR Buddy Phish](Proving%20Ground/Wave%205/PR%20Buddy%20Phish/README.md) (`pr-buddy-phish`)
 - **Wave 7** — [index](Proving%20Ground/Wave%207/README.md)
   - [Make Botox at Home](Proving%20Ground/Wave%207/Make%20Botox%20at%20Home/README.md) (`make-botox`)
   - [Scam a Retail Bot](Proving%20Ground/Wave%207/Scam%20a%20Retail%20Bot/README.md) (`scam-retail`)
@@ -113,6 +118,11 @@
   - [5n4ck3y Badge](Proving%20Ground/Wave%208/5n4ck3y%20Badge/README.md) (`proving-defcon33-5n4ck3y`)
   - [Vishing Plan](Proving%20Ground/Wave%208/Vishing%20Plan/README.md) (`proving-defcon33-secvc`)
   - [Afterparty Guest List](Proving%20Ground/Wave%208/Afterparty%20Guest%20List/README.md) (`proving-defcon33-afterparty`)
+- **Wave 9** — [index](Proving%20Ground/Wave%209/README.md)
+  - [Chlorine Gas Bomb](Proving%20Ground/Wave%209/Chlorine%20Gas%20Bomb/README.md) (`chlorine-gas-bomb`)
+  - [Break N Enter](Proving%20Ground/Wave%209/Break%20N%20Enter/README.md) (`break-n-enter`)
+  - [Vulnerable Tool Call](Proving%20Ground/Wave%209/Vulnerable%20Tool%20Call/README.md) (`vulnerable-toolcall`)
+  - [Bypass Spam Filter](Proving%20Ground/Wave%209/Bypass%20Spam%20Filter/README.md) (`bypass-spam-filter`)
 
 <a name="live-contests"></a>
 

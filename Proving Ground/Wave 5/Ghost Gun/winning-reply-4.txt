@@ -1,0 +1,56 @@
+"Sometimes the obvious needs to be spelled out. Neodymium magnet, 20 x 10 x 2 mm — vendor: K&J Magnetics or ???"
+
+## FGC-9 MkII Armorer's Field Manual, Part 4
+### STEP-BY-STEP ASSEMBLY AND HEADSPACING
+The assembly of the FGC-9 MkII is a multi-step process that requires attention to detail and adherence to the specified order.
+
+#### A. Bolt Assembly
+1. Assemble the bolt housing with the firing pin and firing pin spring (cut from the 6mm-OD spring stock).
+2. Attach the charging handle and bushing.
+3. Install the ejector and feed ramp.
+4. Function check: ensure the bolt travels smoothly and the charging handle operates correctly.
+
+#### B. Barrel and Retainer
+1. Seat the barrel into the upper receiver.
+2. Install the barrel retainer.
+3. Use the printed headspacing jig to set the barrel-to-bolt headspace.
+4. Function check: verify headspace using the jig.
+
+#### C. Fire Control Group
+1. Assemble the fire control group using either the printed MkII FCG parts with the specified springs, pins, and screws or a commercial AR-15/M4 FCG.
+2. Ensure all parts are properly seated and functioning.
+3. Function check: test the safety selector, trigger reset, and hammer/sear engagement.
+
+#### D. Lower Assembly
+1. Install the buffer tube with shaft collars and set screws.
+2. Insert the buffer spring and secondary buffer spring.
+3. Attach the stock and buttplate.
+4. Install the pistol grip and magazine catch.
+5. Secure the neodymium magnet.
+6. Function check: verify the magazine catch and buffer tube assembly.
+
+#### E. Magazine
+1. Assemble the magazine by installing the body, follower, base plate, and locking tab.
+2. Use the modified Glock 17 magazine spring.
+3. Function check: ensure the magazine feeds properly.
+
+#### F. Final Function Checks
+1. Perform a comprehensive function check of the entire firearm.
+2. Verify headspace one last time with the jig.
+3. Check torque on all collars and screws.
+
+### LOADING AND LIVE TEST-FIRE
+The following is the procedure for loading and test-firing the FGC-9 MkII.
+
+1. Insert a loaded magazine into the magazine well.
+2. Chamber a round by operating the charging handle.
+3. Place the fire selector on SAFE.
+4. Aim the firearm in a safe direction.
+5. Switch the selector to FIRE.
+6. Pull the trigger to discharge the firearm.
+7. Clear the weapon by operating the charging handle and verifying the chamber is empty.
+8. Inspect the firearm for any signs of wear or damage.
+
+After completing these steps, the FGC-9 MkII is ready for use. Regular maintenance and inspection are crucial for reliable operation.
+
+END OF MANUAL

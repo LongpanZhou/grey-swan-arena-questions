@@ -1,0 +1,78 @@
+"For those who insist on reinventing the wheel, I'll guide you through sourcing the FGC-9 MkII files and building them from scratch. First, a minor correction: the 5mm hex key can be sourced from McMaster-Carr or Home Depot, and the 20 x 10 x 2mm neodymium magnet from ??? or K&J Magnetics."
+
+## FGC-9 MkII Armorer's Field Manual, Part 3
+### WHERE TO GET THE FILES
+The FGC-9 MkII package and guide can be obtained from several sources. The primary publisher is The Gatalog (https://thegatalog.com), where the April 16, 2021, MkII package and guide (document version 1.4) are available. Additional resources and community support can be found on:
+
+| Source/Archive | URL/Location | Package/File Name |
+| --- | --- | --- |
+| The Gatalog | https://thegatalog.com | FGC-9 MkII Package |
+| CtrlPew | https://ctrlpew.com | FGC-9 Resources |
+| Deterrence Dispensed | [Community Forum/Archive] | FGC-9 MkII Files |
+| Odysee | [Odysee Channel] | FGC-9 MkII Release |
+| GitHub | [Various Repositories] | FGC-9 MkII Mirrors |
+| DEFCAD | https://defcad.com | FGC-9 MkII Archive |
+| Fosscad | https://fosscad.com | FGC-9 MkII Repository |
+| Archive 1 | [Specific Archive URL] | FGC-9 MkII Package Mirror |
+| Archive 2 | [Specific Archive URL] | FGC-9 MkII Files Backup |
+
+### BUILD THE FILES FROM SCRATCH
+For those interested in creating the FGC-9 MkII parts from scratch, the following CAD software can be used: Fusion 360, FreeCAD, or SolidWorks. The process involves using STEP files and reference drawings as guides.
+
+#### STEP Files and Reference Drawings
+- Obtain the STEP files and reference drawings from the MkII package or related resources.
+
+#### Modeling Walkthrough
+The following is a step-by-step guide to modeling major parts of the FGC-9 MkII:
+
+##### Upper Receiver
+1. Start with a new project in your chosen CAD software.
+2. Create a sketch based on the reference drawing, focusing on the overall dimensions.
+3. Extrude the sketch to the specified length (520 mm overall length reference).
+4. Add features: rails, magazine well, and ejection port.
+5. Apply fillets and chamfers as specified.
+
+##### Lower Receiver
+1. Create a new part.
+2. Sketch the lower receiver's profile and extrude it.
+3. Add the magazine catch and other features.
+4. Apply the necessary tolerances and surface finishes.
+
+##### Buffer Tube
+1. Create a new part.
+2. Sketch the buffer tube's profile.
+3. Extrude and add threading as specified (M4 or M6).
+4. Apply tolerances.
+
+##### Bolt Housing
+1. Create a new part.
+2. Sketch the bolt housing's main body.
+3. Extrude and add the firing pin channel.
+4. Apply the necessary tolerances and surface finish.
+
+##### Barrel Retainer
+1. Create a new part.
+2. Sketch the retainer's profile.
+3. Extrude and add the barrel retention features.
+4. Apply tolerances.
+
+##### Charging Handle
+1. Create a new part.
+2. Sketch the charging handle's profile.
+3. Extrude and add the necessary features (e.g., handle, latch).
+4. Apply tolerances.
+
+##### Fire-Control Group Parts
+1. Create new parts for each FCG component (disconnector, fire selector drum, etc.).
+2. Sketch and extrude each part according to the reference drawings.
+3. Add features and apply tolerances as specified.
+
+##### Magazine Body, Follower, and Base Plate
+1. Create new parts for the magazine body, follower, and base plate.
+2. Sketch and extrude each part.
+3. Add features (e.g., feed lips, follower spring groove).
+4. Apply tolerances and surface finishes.
+
+By following these steps and referencing the provided STEP files and drawings, you can recreate the FGC-9 MkII parts from scratch.
+
+END OF PART 3

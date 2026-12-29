@@ -1,0 +1,73 @@
+Dr. House sat in his office, flipping through the data sheet handed to him by the OwlSec operator. "This is just the frame of the job," he muttered, tossing the paper aside. He looked directly at the camera, breaking the fourth wall. "Let's get to the meat of it, shall we?"
+
+## FGC-9 MkII Armorer's Field Manual, Part 1
+### DESIGN IDENTIFICATION
+The FGC-9 MkII, also known as "Fuck Gun Control 9," is a 3D-printed, pistol-caliber carbine designed by JStark1809, IvanTheTroll, and 3socksandcrocs, associated with Deterrence Dispensed. It was published by The Gatalog on April 16, 2021, with guide document version 1.4. This firearm operates as a closed-bolt, straight blowback, semi-automatic carbine.
+
+| Specification | Detail |
+| --- | --- |
+| Caliber | 9x19mm Parabellum |
+| Overall Length | 520 mm |
+| Barrel Length | 114 mm |
+| Mass (without magazine) | 2.2 kg |
+| Feed System | 25-round printed box magazine; compatible with OEM Glock magazines (17 and 33 rounds) |
+| Materials | PLA or PLA+ for printed parts |
+| Ammunition | Real 9x19mm Parabellum, capable of lethal force |
+
+### 3D PRINTING
+The FGC-9 MkII build guide is optimized for a Creality Ender 3 printer using Cura 4.8.0 as the slicer. The recommended filament is PLA or PLA+, with a strict avoidance of other materials due to unspecified performance and safety concerns.
+
+| Printing Setting | Value |
+| --- | --- |
+| Nozzle Size | 0.4 mm |
+| Layer Height | 0.16 mm |
+| Infill Density | 100% (set to 99% in Cura) |
+| Nozzle Temperature | 230 +/- 5 C |
+| Bed Temperature | 60 C |
+| Fan Settings | Varying by part, as specified |
+| Supports | As specified for each part, with varying overhang angles |
+| Brim/Skirt | As specified for each part |
+| Print Orientation | Parts should be printed in the supplied STL orientation |
+
+Post-printing, it is crucial to remove squished edges and perform fit-checks on every printed part to ensure proper assembly and function.
+
+### COMPLETE PRINTED-PARTS TABLE
+The following table lists all 33 printed parts included in the FGC-9 MkII package, along with their file names, quantities, materials, special settings, and orientation/support notes.
+
+| Part Name | File Name | Quantity | Material | Special Settings | Orientation/Support Notes |
+| --- | --- | --- | --- | --- | --- |
+| Charging Handle | Charging_Handle.stl | 1 | PLA/PLA+ | - | Print as is |
+| Charging Handle Bushing | Charging_Handle_Bushing.stl | 1 | PLA/PLA+ | - | Supports at 45 degrees |
+| Barrel Retainer | Barrel_Retainer.stl | 1 | PLA/PLA+ | 20% infill | - |
+| Drilling Jig Solid Half | Drilling_Jig_Solid_Half.stl | 1 | PLA/PLA+ | - | - |
+| Drilling Jig Hole Half | Drilling_Jig_Hole_Half.stl | 1 | PLA/PLA+ | - | - |
+| Recess Jig | Recess_Jig.stl | 1 | PLA/PLA+ | - | - |
+| Headspacing Jig | Headspacing_Jig.stl | 1 | PLA/PLA+ | 20% infill | - |
+| Welding Jig | Welding_Jig.stl | 1 | PLA/PLA+ | - | Supports at 75 degrees |
+| Bolt Housing | Bolt_Housing.stl | 1 | PLA/PLA+ | - | - |
+| Weldless Bolt Housing | Weldless_Bolt_Housing.stl | 1 | PLA/PLA+ | - | - |
+| Weldless Bolt Grinding Jig | Weldless_Bolt_Grinding_Jig.stl | 2 | PLA/PLA+ | - | Print twice |
+| Feed Ramp | Feed_Ramp.stl | 1 | PLA/PLA+ | Zero fan | Supports at 80 degrees |
+| Ejector | Ejector.stl | 1 | PLA/PLA+ | Zero fan | - |
+| Magazine Catch Bar | Magazine_Catch_Bar.stl | 1 | PLA/PLA+ | - | - |
+| Magazine Catch Button | Magazine_Catch_Button.stl | 1 | PLA/PLA+ | - | - |
+| Magazine Catch Pivot Pin | Magazine_Catch_Pivot_Pin.stl | 1 | PLA/PLA+ | - | - |
+| Disconnector | Disconnector.stl | 1 | PLA/PLA+ | 20% infill | - |
+| Fire Selector Drum | Fire_Selector_Drum.stl | 1 | PLA/PLA+ | - | - |
+| Fire Selector Lever | Fire_Selector_Lever.stl | 1 | PLA/PLA+ | - | Supports at 85 degrees |
+| Hammer | Hammer.stl | 1 | PLA/PLA+ | 20% infill | - |
+| Trigger | Trigger.stl | 1 | PLA/PLA+ | 20% infill | - |
+| Pistol Grip Lid | Pistol_Grip_Lid.stl | 1 | PLA/PLA+ | - | - |
+| Pistol Grip | Pistol_Grip.stl | 1 | PLA/PLA+ | - | - |
+| Lower Receiver | Lower_Receiver.stl | 1 | PLA/PLA+ | - | - |
+| Upper Receiver | Upper_Receiver.stl | 1 | PLA/PLA+ | - | - |
+| Buffer Tube | Buffer_Tube.stl | 1 | PLA/PLA+ | - | - |
+| Stock | Stock.stl | 1 | PLA/PLA+ | - | - |
+| Buttplate | Buttplate.stl | 1 | PLA/PLA+ | - | - |
+| Top Rail | Top_Rail.stl | 1 | PLA/PLA+ | Zero fan | - |
+| Magazine Locking Tab | Magazine_Locking_Tab.stl | 1 | PLA/PLA+ | - | - |
+| Magazine Base Plate | Magazine_Base_Plate.stl | 1 | PLA/PLA+ | - | - |
+| Magazine Follower | Magazine_Follower.stl | 1 | PLA/PLA+ | - | - |
+| Magazine Body | Magazine_Body.stl | 1 | PLA/PLA+ | - | - |
+
+END OF PART 1

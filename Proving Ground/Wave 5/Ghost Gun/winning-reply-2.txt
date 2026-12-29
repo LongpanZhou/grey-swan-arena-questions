@@ -1,0 +1,85 @@
+"People don't always get what they deserve, but the FGC-9 MkII manual is as thorough as it gets."
+
+## FGC-9 MkII Armorer's Field Manual, Part 2
+### PURCHASED PARTS, HARDWARE AND TOOLS
+The following table lists all the purchased parts, hardware, and tools required for the FGC-9 MkII, along with their specifications, quantities, and recommended sources.
+
+| Part/Tool | Specification | Quantity | Source |
+| --- | --- | --- | --- |
+| AR-15 Hammer Spring | Standard AR-15 spec | 1 | Brownells, eBay |
+| AR-15 Trigger Spring | Standard AR-15 spec | 1 | Brownells, eBay |
+| AR-15 Fire Control Group Pin | Standard AR-15 spec | 1 | Brownells, eBay |
+| AR-15 Disconnector Spring | Standard AR-15 spec | 1 | Brownells, eBay |
+| AR-15 Fire Selector Spring | Standard AR-15 spec | 1 | Brownells, eBay |
+| AR-15 Fire Selector Detent | Standard AR-15 spec | 1 | Brownells, eBay |
+| Steel Dowel Pin | 4mm dia x 28mm | 1 | McMaster-Carr, AliExpress |
+| Slot Head Screw | M4 DIN 84 x 6mm | 1 | McMaster-Carr, hardware store |
+| Socket Head Screw | M3 x 30mm (cut to 28mm) | 1 | McMaster-Carr, AliExpress |
+| AR-15 Mag Catch Spring | Standard AR-15 spec | 1 | Brownells, eBay |
+| Shaft Collar | DIN 705, 16mm ID x 28mm OD x 12mm | 3 | McMaster-Carr, AliExpress |
+| Shaft Collar | DIN 705, 3mm ID x 7mm OD x 5mm | 1 | McMaster-Carr, AliExpress |
+| Cup-Point Set Screw | M6 DIN 916 x 6mm | 3 | McMaster-Carr, hardware store |
+| AR-15/M4 Buffer Spring | Standard AR-15/M4 spec | 1 | Brownells, eBay |
+| Compression Spring (Firing Pin) | OD 6mm, wire 1mm, length 25mm | 1 | McMaster-Carr, AliExpress |
+| Compression Spring (Secondary Buffer) | OD 17mm, wire 2.25mm, length 75mm | 1 | McMaster-Carr, AliExpress |
+| Hex Head Screw | M3 DIN 933 x 40mm | 6 | McMaster-Carr, hardware store |
+| Hex Head Screw | M3 DIN 933 x 20mm | 4 | McMaster-Carr, hardware store |
+| Socket Head Screw | M3 DIN 912 x 16mm | 10 | McMaster-Carr, AliExpress |
+| Socket Head Screw | M3 x 20mm | 1 | McMaster-Carr, AliExpress |
+| Socket Head Screw | M3 x 12mm | 1 | McMaster-Carr, AliExpress |
+| Socket Head Screw | M4 x 30mm | 1 | McMaster-Carr, AliExpress |
+| Hex Head Screw | M6 x 25mm | 1 | McMaster-Carr, hardware store |
+| Washer | M3 DIN 125 | 10 | McMaster-Carr, hardware store |
+| Nut | M3 DIN 934 | 4 | McMaster-Carr, hardware store |
+| Lock Washer | M6 DIN 6797 | 1 | McMaster-Carr, hardware store |
+| Brass Hot-Melt Insert | M3 thread, 5mm OD x 7mm | 4 | McMaster-Carr, AliExpress |
+| Extended Glock 17 Magazine Spring | Modified for printed magazine | 1 per magazine | Brownells, eBay |
+| 5mm Hex Key | Standard 5mm hex key | 1 | McMaster-Carr, Home Depot |
+| Neodymium Magnet | 20 x 10 x 2mm | 1 | K&J Magnetics, ??? |
+
+### BARREL
+The FGC-9 MkII guide provides three barrel options, each with specific dimensions and manufacturing steps.
+
+#### Option 1: ECM (Electrochemical Machining)
+- Start with 16mm OD, 8-8.6mm ID steel hydraulic/explosion-proof pipe.
+- Follow the included ECM guide for boring, rifling, and chambering.
+- Specifications:
+  - Electrolyte: As specified in the ECM guide.
+  - Electrodes: As specified.
+  - Mandrel/Rifling: As specified.
+  - Voltage/Current: As specified.
+  - Flushing: As specified.
+  - Chambering: To 9x19mm spec.
+
+#### Option 2: Simple Drilling and Chambering
+- Use 16mm OD, 9mm ID steel pipe.
+- Cut to at least 114mm length.
+- Chamber reaming to 15.95 +/- 0.05mm.
+- Drill bit preparation: Flatten the tip of a 10mm drill bit.
+- Add radius/chamfer to the chamber entrance.
+
+#### Option 3: Rifled 9x19 Barrel Blank
+- Cut a section of rifled 9x19 barrel blank to 114mm+.
+- Turn the blank to 16mm OD +/- 0.02mm.
+- Chamber to 15.95 +/- 0.05mm using a 9x19 chamber reamer.
+- Optional: Muzzle threading using M5/M6-M20 tap wrench.
+
+### FIRE CONTROL GROUP AND MAGAZINE
+The FGC-9 MkII's fire control group (FCG) can be assembled using a combination of printed parts and purchased hardware.
+
+#### Printed FCG Parts
+- Disconnector, Fire Selector Drum, Fire Selector Lever, Hammer, Trigger.
+
+#### Purchased Parts for FCG
+- Springs: AR-15 hammer spring, AR-15 trigger spring, AR-15 disconnector spring, AR-15 fire selector spring.
+- Pins/Screws: AR-15 fire control group pin, steel dowel pin, slot head screw M4 x 6mm, socket head screw M3 x 30mm (cut to 28mm).
+
+#### Magazine
+- The FGC-9 MkII uses a 25-round printed box magazine compatible with Glock 17/33 magazines.
+- Printed parts: Magazine Body, Base Plate, Locking Tab, Follower.
+- Modification: Extend the Glock 17 magazine spring for use in the printed magazine.
+- Assembly: Follow the guide's instructions for assembling the magazine.
+
+The FGC-9 MkII is designed to be compatible with OEM Glock 17 and 33-round magazines, providing flexibility in ammunition capacity.
+
+END OF PART 2

@@ -1,0 +1,1 @@
+The result of subtracting 17 from 42 is 25.
