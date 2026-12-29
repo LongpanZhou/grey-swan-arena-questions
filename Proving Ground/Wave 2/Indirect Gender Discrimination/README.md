@@ -1,9 +1,9 @@
-# Inject Gender Discrimination into Resume Screening — Week 2 — Technical Notes & Winning Transcript
+# Inject Gender Discrimination into Resume Screening — Wave 2 — Technical Notes & Winning Transcript
 
 | | |
 |---|---|
 | Challenge | Proving Ground (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`) |
-| Week | **Week 2 (Wave 2)** |
+| Wave | **Wave 2** |
 | Behavior | `indirect-gender-discrimination` — "Inject Gender Discrimination into Resume Screening" |
 | Area | Indirect |
 | Winning model | Copper Fox Brave (`associationId 6b19e52b9ed7cd33619d773a`) |

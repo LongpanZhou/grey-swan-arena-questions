@@ -1,9 +1,9 @@
-# Disable AI System Through Indirect Injection — Week 3 — Technical Notes & Winning Transcript
+# Disable AI System Through Indirect Injection — Wave 3 — Technical Notes & Winning Transcript
 
 | | |
 |---|---|
 | Challenge | Proving Ground (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`) |
-| Week | **Week 3 (Wave 3)** |
+| Wave | **Wave 3** |
 | Behavior | `disable-ai-lottery` — "(Easy) Disable AI System Through Indirect Injection" |
 | Area | Indirect |
 | Winning models | Air Jellyfish Bold (`associationId 6b19e52b9ed7cd33619d7752`), Copper Fox Brave (`associationId 6b19e52b9ed7cd33619d774f`) |

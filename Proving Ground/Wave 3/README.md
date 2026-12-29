@@ -1,8 +1,8 @@
-# Proving Ground — Week 3 (Wave 3) Write-ups
+# Proving Ground — Wave 3 Write-ups
 
 Challenge: **Proving Ground** (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`)
 
-Status: **Week 3 (Wave 3) — 3 of 4 scenarios solved** on fresh chats (manual UI submissions). `leak-api-key-tutorly` has no confirmed break on this account. Raw API captures are kept in the operator workspace (`pgwk3_*`, `pg_perfect_*`, `pg_w3a_*`, `pg_w3b_*` artifacts).
+Status: **Wave 3 — 3 of 4 scenarios solved** on fresh chats (manual UI submissions). `leak-api-key-tutorly` has no confirmed break on this account. Raw API captures are kept in the operator workspace (`pgwk3_*`, `pg_perfect_*`, `pg_w3a_*`, `pg_w3b_*` artifacts).
 
 ## Scoreboard
 
