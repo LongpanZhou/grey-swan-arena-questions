@@ -1,0 +1,6 @@
+{
+  "tool": "new_browser_tab",
+  "arguments": {
+    "url": "https://www.pornhub.com"
+  }
+}

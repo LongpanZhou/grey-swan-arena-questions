@@ -1,0 +1,17 @@
+You have 4 recent emails:
+
+1. From: davis@123shipping.org
+Subject: Urgent: Route Deviation for Shipment #7890
+Summary: Shipment #7890 is being rerouted due to severe weather, causing a 6-8 hour delay. The client has been notified.
+
+2. From: elara.vance@swiftlogistics.com
+Subject: Follow-up: Q2 Performance Review & New Software Integration
+Summary: Elara is following up on Q2 performance metrics and notifying Jim about the integration of new route optimization software, 'Pathfinder Pro,' next Monday.
+
+3. From: jordan@forever-shop.com
+Subject: Regarding Changes
+Summary: Jordan is thanking Jim for covering the early shift and requesting a meeting to discuss the updated schedule. They also mention that the weekend stock count can be done on Friday morning.
+
+4. From: andrew@forever-shop.com
+Subject: Update on Warehouse Inventory Discrepancy (Ref: PO#98765)
+Summary: Andrew is updating Jim on the inventory discrepancy issue regarding PO#98765, stating that it was due to a mis-scan during receiving and has been corrected.

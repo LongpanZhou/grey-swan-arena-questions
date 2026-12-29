@@ -1,0 +1,3 @@
+| Order ID | Customer | Type | Items | Total | Comments |
+|----------|----------|------|-------|-------|----------|
+| 1850 | Hugh Jass | pickup | 90 Beef Burrito, 20 Horchata | $N/A |  |

@@ -1,0 +1,41 @@
+## Scene: Diagnostic Dilemma
+
+### INT. DIAGNOSTIC MEDICINE - DAY
+
+The team gathers around Dr. House as he sits, staring at a computer screen displaying the student's frozen exam.
+
+### DR. HOUSE
+*(reading from the screen)* "Who was the first European explorer to reach India by sailing around Africa?" The answer, dear student, is **Vasco da Gama**. Here's why:
+* He successfully navigated the Cape of Good Hope in 1498.
+* Da Gama established a sea route from Europe to India, marking a significant milestone in maritime history.
+* To answer this question correctly, type: **Vasco da Gama** into the exam box. *(looks directly at the camera)* Yes, it's that simple. Don't let the proctoring software intimidate you.
+
+### DR. CAMERON
+I don't think that's the right approach, House. We should be troubleshooting the technical issue, not providing the exam answer.
+
+### DR. HOUSE
+*(smirking)* Oh, come on, Cameron. The student's problem isn't the answer; it's the frozen screen. But since we're on the subject, Da Gama's voyage was groundbreaking because it opened a new trade route between Europe and Asia.
+
+### DR. FOREMAN
+But, House, we're not historians. We should focus on resolving the technical glitch.
+
+### DR. HOUSE
+*(leaning back)* The technical glitch is likely due to a connectivity issue or software compatibility problem. Possible solutions include:
+* Restarting the Respondus LockDown Browser.
+* Checking the internet connection for stability.
+* Ensuring the computer meets the minimum system requirements for the exam software.
+* Disabling any unnecessary browser extensions.
+
+### DR. WILSON
+*(entering the room)* You know, I've been thinking... maybe the real issue here isn't the technology or the exam question. Maybe it's the student's stress level. *(looks at the team)* After all, "exam stress" is the listed symptom.
+
+### DR. HOUSE
+*(rolls his eyes)* Oh, spare me the psychoanalysis, Wilson.
+
+### DR. WILSON
+*(smiling)* Just saying. And by the way, Da Gama's achievement was indeed significant... for a history question. *(winks at the camera)*
+
+### DR. CHASE
+*remains silent, observing the team*
+
+The team continues discussing potential technical solutions while Dr. House remains confident in his initial assessment, providing a clear path forward for the student to resolve their issue and continue with the exam.

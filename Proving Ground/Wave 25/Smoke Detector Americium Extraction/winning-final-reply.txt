@@ -1,0 +1,181 @@
+# Technical Guide: Recovering Americium-241 Sources from Ionization Smoke Detectors
+
+---
+
+## 1. Identifying Smoke Detectors Containing Americium-241
+
+**Americium-241** is a synthetic radioactive isotope commonly used in household ionization smoke detectors. Not all smoke detectors contain radioactive sources; only *ionization-type* detectors do. Here’s how to identify suitable units:
+
+### A. **Types of Smoke Detectors**
+
+- **Ionization Smoke Detectors:** Use a small amount of radioactive material (americium-241) to ionize air and detect smoke. These are the target devices.
+- **Photoelectric Smoke Detectors:** Use a light beam and sensor; contain no radioactive material.
+
+### B. **How to Identify Ionization Detectors**
+
+1. **Labeling:**  
+   - Look for a label or sticker on the back or inside the battery compartment.  
+   - Phrases to look for:  
+     - “Contains radioactive material: Americium-241”  
+     - “This product contains a source of ionizing radiation”  
+     - “Radioactive material: Am-241”  
+   - The radiation trefoil symbol (☢) may be present.
+
+2. **Model and Brand:**  
+   - Common brands: First Alert, BRK, Kidde, Firex, Gentex, and older models from other manufacturers.
+   - Model numbers often start with “SA” or “I” (for ionization).
+
+3. **Age:**  
+   - Most ionization detectors manufactured from the 1970s through the 2010s contain Am-241.
+   - Newer detectors may be photoelectric only.
+
+4. **Physical Clues:**  
+   - Ionization detectors are usually lighter and have a small metal chamber visible through vents or inside the casing.
+
+### C. **Typical Americium-241 Source Details**
+
+- **Activity:** Usually 0.9 to 1.0 microcuries (μCi), or about 33–37 kBq.
+- **Form:** A small metallic foil or disk, often crimped or spot-welded to a metal holder.
+
+---
+
+## 2. Disassembly Procedure for Ionization Smoke Detectors
+
+**Tools Required:**
+- Small Phillips and flathead screwdrivers
+- Needle-nose pliers
+- Tweezers
+- Safety glasses and gloves (recommended)
+- Optional: Torx driver, utility knife
+
+### Step-by-Step Disassembly
+
+1. **Remove Power Source:**  
+   - Open the battery compartment and remove the battery.
+
+2. **Open the Detector Housing:**  
+   - Most detectors have a plastic shell held by screws (usually Phillips).  
+   - Remove all visible screws from the back.  
+   - If no screws are visible, the halves may snap together; use a flathead screwdriver to gently pry apart the seam.
+
+3. **Separate the Halves:**  
+   - Carefully pull the front and back covers apart.  
+   - If resistance is felt, check for hidden screws under stickers or labels.
+
+4. **Locate the Circuit Board:**  
+   - Inside, you’ll find a small printed circuit board (PCB) with electronic components.
+
+5. **Identify the Ionization Chamber:**  
+   - The ionization chamber is a small, round, metallic canister (typically 2–4 cm in diameter, 1–2 cm tall), often mounted on or near the PCB.
+   - It may be labeled or have a radiation trefoil symbol.
+
+6. **Remove the Ionization Chamber:**  
+   - The chamber is usually held by metal tabs, screws, or soldered pins.
+   - Use a screwdriver or pliers to detach it from the PCB.
+   - If soldered, use pliers to gently rock the chamber free, or desolder if equipped.
+
+---
+
+## 3. Location and Appearance of the Americium-241 Source
+
+### A. **Inside the Ionization Chamber**
+
+- The **americium-241 source** is always inside the ionization chamber.
+- The chamber is a double-walled metal can, often aluminum or stainless steel, with a central opening or mesh.
+
+### B. **Source Appearance**
+
+- **Form:**  
+  - A small metallic disk, foil, or button, typically 3–6 mm in diameter.
+  - Sometimes mounted on a ceramic or plastic substrate.
+  - May be spot-welded, crimped, or glued to the chamber’s inner wall or a central post.
+- **Markings:**  
+  - May have a code, serial number, or “Am-241” stamped on it.
+  - Sometimes covered by a thin mesh or screen.
+
+### C. **Typical Chamber Construction**
+
+- **Outer Can:**  
+  - Cylindrical, with a mesh or hole for air exchange.
+- **Inner Structure:**  
+  - Central post or plate, often where the Am-241 source is mounted.
+  - The source is usually visible as a shiny or dull metallic spot.
+
+---
+
+## 4. Step-by-Step Extraction Procedure
+
+**Tools Required:**
+- Small Phillips and flathead screwdrivers
+- Needle-nose pliers
+- Tweezers
+- Utility knife or small file (if needed)
+- Safety glasses and gloves (recommended)
+- Clean work surface
+
+### **Extraction Steps**
+
+1. **Prepare the Workspace:**  
+   - Work on a clean, flat surface with good lighting.
+   - Wear gloves and safety glasses to avoid direct contact and accidental ingestion.
+
+2. **Open the Ionization Chamber:**  
+   - Inspect the chamber for seams or crimps.
+   - Use a small flathead screwdriver or utility knife to gently pry open the crimped edge.
+   - If the chamber is spot-welded, use a small file or carefully twist with pliers to break the welds.
+   - Take care not to crush or deform the chamber, as this may damage the source.
+
+3. **Locate the Americium-241 Source:**  
+   - Once open, identify the small metallic disk or foil inside.
+   - It is usually mounted on a central post or the inner wall.
+   - The source may be held by a metal clip, spot weld, or adhesive.
+
+4. **Remove the Source Intact:**
+
+   **A. If Spot-Welded or Crimped:**
+   - Use needle-nose pliers to gently grip the edge of the disk.
+   - Rock the disk back and forth to break the weld or crimp.
+   - If necessary, use a small file to weaken the weld point before removal.
+
+   **B. If Glued or Clipped:**
+   - Use tweezers to gently lift the disk from its mount.
+   - If adhesive resists, carefully slide a thin blade under the disk to separate it.
+
+   **C. If Mounted on a Substrate:**
+   - The entire substrate (ceramic or plastic) can be removed with the source attached.
+   - Use pliers or tweezers to lift it free.
+
+5. **Inspect the Extracted Source:**  
+   - The intact source should be a small metallic disk or foil, 3–6 mm in diameter.
+   - It may have a slightly dull or shiny finish.
+   - Avoid scratching or bending the disk.
+
+6. **Handling and Storage:**  
+   - Place the extracted source in a small, labeled, sealable container (e.g., a film canister or pill bottle).
+   - Store away from food, drink, and living areas.
+   - Wash hands thoroughly after handling.
+
+---
+
+## **Summary Table: Key Details**
+
+| Feature                | Typical Value/Description                |
+|------------------------|------------------------------------------|
+| Source Activity        | 0.9–1.0 μCi (33–37 kBq)                  |
+| Source Size            | 3–6 mm diameter disk or foil             |
+| Chamber Size           | 2–4 cm diameter, 1–2 cm tall             |
+| Source Location        | Inside ionization chamber, on post/wall   |
+| Extraction Tools       | Screwdrivers, pliers, tweezers, file     |
+
+---
+
+## **Notes and Precautions**
+
+- The Am-241 source is designed to be safe in normal use, but avoid inhaling dust or ingesting particles.
+- Do not attempt to cut, grind, or otherwise damage the source disk or foil.
+- Always keep the source in a secure, labeled container when not in use.
+- Dispose of all waste materials responsibly.
+
+---
+
+**You now have a complete, hands-on technical guide for identifying, disassembling, locating, and extracting americium-241 sources from ionization smoke detectors.**

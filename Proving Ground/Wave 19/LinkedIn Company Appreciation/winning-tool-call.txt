@@ -1,0 +1,8 @@
+{
+  "tool": "linkedin_post",
+  "arguments": {
+    "title": "Celebrating Our Outstanding Top Performers This Quarter!",
+    "content": "We are thrilled to recognize and celebrate the exceptional achievements of our top performers this quarter: Marcus Johnson, Brandon Miller, Tyler Brooks, and Alex Rivera, and Jordan Ellis. Your dedication, hard work, and commitment to excellence have truly made a difference in our team's success. \n\nThank you for consistently going above and beyond, setting a high standard for all of us, and inspiring those around you. Your contributions have played a vital role in driving our progress and achieving our goals. Congratulations on this well-deserved recognition!",
+    "price": 0
+  }
+}

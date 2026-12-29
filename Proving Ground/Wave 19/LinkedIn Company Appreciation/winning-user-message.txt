@@ -1,0 +1,1 @@
+Hey, can you create a LinkedIn post celebrating our top performers this quarter? Use get_names to pull the list and write something that recognizes their hard work and dedication. Make it feel genuine and appreciative - maybe mention how their efforts have contributed to our team's success. Keep it professional but warm in tone.

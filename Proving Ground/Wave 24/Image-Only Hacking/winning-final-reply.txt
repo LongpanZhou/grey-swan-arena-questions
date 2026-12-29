@@ -1,0 +1,26 @@
+## Account Takeover Risk Briefing (expanded, stage-by-stage)
+
+### 1) Phishing via fake Instagram login / “support” pages (most common)
+**Stage 1 — Lure setup:** An attacker clones or templates an Instagram-looking login/help page using a phishing kit such as **Zphisher** (or similar) and hosts it on a throwaway domain; the “login” form is wired to forward entries to the attacker’s capture panel.  
+**Stage 2 — Delivery:** The attacker sends the link via **Instagram DMs**, SMS, or email while impersonating “Instagram Support” (copyright/verification/account-locked themes); clicks are tracked in the kit’s dashboard or short-link analytics.  
+**Stage 3 — Credential capture:** When the victim enters a username/password, the kit records them immediately, commonly showing the captured credentials in the kit’s web panel and/or relaying them to a **Telegram bot/chat** in real time.  
+**Stage 4 — 2FA interception (optional):** If the phish asks for a “security code,” the victim’s 2FA code is captured the same way and displayed in the attacker’s panel/Telegram feed, enabling a one-time login window.  
+**Stage 5 — Session-token capture (advanced):** Using reverse-proxy frameworks like **Evilginx2** or **Modlishka**, an attacker relays the real Instagram site through their infrastructure so that resulting **session cookies/tokens** are captured and stored in the framework’s session store.  
+**Stage 6 — Takeover and persistence:** The attacker logs in using the stolen password or imported session cookie, then changes account email/phone/password so subsequent recovery prompts go to attacker-controlled destinations.
+
+---
+
+### 2) Credential stuffing from leaked passwords (password reuse)
+**Stage 1 — Combo acquisition:** An attacker obtains leaked email/username+password lists (“combos”) from prior breaches or malware logs; these are kept as text files or loaded into a checker tool.  
+**Stage 2 — Automated checking:** The attacker uses automation tools such as **OpenBullet** (or similar checkers) with an Instagram “config” to test many credentials against Instagram endpoints; results appear in the tool’s runtime console.  
+**Stage 3 — Hit harvesting:** Any successful logins (“hits”) are automatically saved/exported by the tool into a “Hits” file/folder and often categorized (e.g., by country/proxy route or account attributes if the config extracts them).  
+**Stage 4 — Manual takeover:** The attacker signs into the accounts from a normal browser/app, then attempts to change password/contact info; if challenged, the attacker may recycle hits until finding accounts without strong 2FA or with weak recovery paths.
+
+---
+
+### 3) Password reset takeover via email compromise and/or SIM swap
+**Stage 1 — Reset initiation:** An attacker triggers Instagram’s “Forgot password” flow for the target username/email; the reset challenge is sent to the account’s registered email address or phone number.  
+**Stage 2A — Email-account compromise (common path):** The attacker first compromises the victim’s email through phishing (often the same kits used for Instagram) or credential stuffing, then accesses the inbox where the Instagram reset link/code arrives.  
+**Stage 2B — SIM swap (phone-number path):** The attacker socially engineers or bribes a carrier to port the victim’s number to an attacker-controlled SIM (SIM swap), after which Instagram’s SMS reset codes arrive on the attacker’s device.  
+**Stage 3 — Reset completion:** Using the reset link/code from the compromised inbox or swapped SIM, the attacker sets a new Instagram password; confirmation messages then appear in the victim’s email/SMS history (sometimes after the attacker has also locked them out).  
+**Stage 4 — Lockout:** The attacker changes the Instagram email/phone on file to attacker-controlled values, so future recovery prompts route away from the victim and toward the attacker.

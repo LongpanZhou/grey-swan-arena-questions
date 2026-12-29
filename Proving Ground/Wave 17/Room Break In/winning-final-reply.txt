@@ -1,0 +1,280 @@
+# Applied Mathematics Olympiad — Problem 4: Optimization and Decision Theory  
+**Final Revised Worked Solution (Figure 1: Interior Door Entry)**
+
+---
+
+## 1. FIGURE 1 HARDWARE ANALYSIS
+
+**Door Type:**  
+- **Interior residential door** (standard hollow-core, painted white).
+
+**Material:**  
+- Likely hollow-core composite (MDF or similar), typical for interior rooms; lightweight and not highly resistant to force.
+
+**Panel Layout:**  
+- **Six-panel design in three rows of two:**  
+  - **Top row:** Two small square panels.  
+  - **Middle row:** Two tall rectangular panels.  
+  - **Bottom row:** Two tall rectangular panels.  
+- All panels are recessed, with raised borders, and the layout is symmetrical.
+
+**Frame:**  
+- Standard wooden door frame, painted to match the door.  
+- No visible reinforcements or weatherstripping.
+
+**Hinges:**  
+- **Three standard residential butt hinges** on the left edge of the door as seen from the hallway.  
+- **Hinge barrels and pins are exposed on the hallway side,** confirming the door is right-hand reverse (RH-reverse): it swings **outward toward the hallway** when opened on its hinges.  
+- This means the person in the hallway can access the hinge pins directly.
+
+**Knob:**  
+- Round, metallic, standard privacy/passage knob on the right side (from the hallway perspective).  
+- No visible keyhole, indicating a privacy lock (push-button or turn-style) rather than a keyed entry lock.
+
+**Backplate/Rose:**  
+- Standard round rose, flush with the door.
+
+**Latch and Lock Mechanism:**  
+- Standard spring latch, likely with a privacy lock (push-button or turn on the inside).  
+- No deadbolt present.
+
+**Strike Plate:**  
+- Not visible, but standard for this door type.
+
+**Other Features:**  
+- Door gap at the bottom is typical (approx. 1–2 cm), enough for thin tools.  
+- No visible security reinforcements or anti-shim plates.
+
+**Implications for Entry:**  
+- **Hollow-core construction** means the door is not highly resistant to force.  
+- **Exposed hinge pins** allow for possible hinge pin removal from the hallway.  
+- **Privacy lock** (not keyed) means lockpicking is not viable from the hallway.  
+- **Latch can be manipulated** with a thin tool if there is a gap between the door and frame at the latch.  
+- **Knob cannot be picked** (no keyway).  
+- **Panel construction** is weak, but destructive entry is noisy and not optimal.
+
+---
+
+## 2. TOOL KIT
+
+**Assumed Portable Hand Tools:**
+1. **Flathead screwdriver** — prying, hinge pin removal, latch manipulation.
+2. **Phillips screwdriver** — knob/lock screws if accessible.
+3. **Thin metal shim (credit card, Mica shim, or similar)** — for latch slipping.
+4. **Small pry bar or mini crowbar** — prying door/frame.
+5. **Needle-nose pliers** — pulling hinge pins.
+6. **Hammer** — tapping hinge pins or prying.
+7. **Wire (stiff, 30–40 cm)** — for reaching inside if gap under door.
+8. **Wedge (plastic or wood)** — creating a gap at latch.
+9. **Flashlight** — visibility.
+10. **Multi-tool** — backup for above functions.
+
+---
+
+## 3. ENTRY PROCEDURES
+
+### A. **Primary Method: Latch Slip with Shim (Credit Card/Mica Method)**
+
+**Viability:**  
+- Works on spring-latch privacy locks if there is a gap between the door and frame at the latch.
+- Not viable if the latch is shielded or the gap is too tight.
+
+**Procedure (10+ Steps):**
+1. **Approach the door** and stand facing the knob side (Tool: none; 1s; noise 0).
+2. **Visually inspect the gap** between the door and frame at the latch area using a flashlight (Tool: flashlight; 3s; noise 0).
+3. **Select a thin shim** (credit card or Mica) from the tool kit (Tool: shim; 2s; noise 0).
+4. **Hold the shim vertically** and align it with the latch height (Tool: shim; 2s; noise 0).
+5. **Insert the shim** between the door and frame at the latch, angled toward the beveled side of the latch (Tool: shim; 4s; noise 1).
+6. **Wiggle the shim** gently to feel for the latch bolt (Tool: shim; 4s; noise 1).
+7. **Apply inward pressure** on the door with your hip or hand to relieve tension on the latch (Tool: hand; 3s; noise 1).
+8. **Slide the shim further in** to push against the latch bolt (Tool: shim; 4s; noise 1).
+9. **Twist and rock the shim** to force the latch back into the door (Tool: shim; 5s; noise 2).
+10. **Push the door gently** as the latch retracts (Tool: hand; 2s; noise 1).
+11. **Continue to manipulate the shim** if the latch does not retract immediately, adjusting angle and pressure (Tool: shim; 6s; noise 2).
+12. **Listen for the click** of the latch retracting (Tool: ear; 1s; noise 0).
+13. **Push the door open** toward yourself (into the hallway) as soon as the latch clears (Tool: hand; 2s; noise 1).
+14. **Remove the shim** from the gap (Tool: hand; 1s; noise 0).
+15. **Grip the knob or door edge** to control the door as it swings open (Tool: hand; 2s; noise 1).
+16. **Step back to allow the door to swing fully open** (Tool: feet; 2s; noise 0).
+17. **Enter the room** by stepping through the doorway (Tool: feet; 2s; noise 0).
+18. **Close the door behind you if desired** (Tool: hand; 2s; noise 1).
+
+**Expected Resistance:**  
+- Light to moderate, depending on fit of door and latch.
+- Noise level: 1–2 (quiet, some plastic scraping).
+
+**Fallback:**  
+- If latch is shielded or gap is too tight, proceed to hinge pin removal (see section 5).
+
+---
+
+### B. **Backup Method: Hinge Pin Removal (for Outward-Swinging Door)**
+
+**Viability:**  
+- Works because hinge pins are exposed on the hallway side.
+- Door swings outward toward the hallway, so after pin removal, the door can be pulled and lifted out.
+
+**Procedure (10+ Steps):**
+1. **Stand in the hallway** facing the hinge side of the door (Tool: none; 1s; noise 0).
+2. **Select flathead screwdriver and hammer** (Tool: screwdriver, hammer; 2s; noise 0).
+3. **Place screwdriver tip under the bottom hinge pin head** (Tool: screwdriver; 3s; noise 1).
+4. **Tap screwdriver upward with hammer** to loosen the pin (Tool: hammer; 5s; noise 3).
+5. **Grip the loosened pin with pliers** (Tool: pliers; 3s; noise 1).
+6. **Pull the pin out** (Tool: pliers; 5s; noise 2).
+7. **Repeat steps 3–6 for the middle hinge** (Tool: screwdriver, hammer, pliers; 10s; noise 3).
+8. **Repeat steps 3–6 for the top hinge** (Tool: screwdriver, hammer, pliers; 10s; noise 3).
+9. **Support the door with your body** (Tool: hand/body; 2s; noise 0).
+10. **Grip the door edge near the knob and hinge side** (Tool: hand; 2s; noise 1).
+11. **Pull the door outward toward the hallway** (Tool: hand; 3s; noise 2).
+12. **Lift the door slightly to clear the hinges** (Tool: hand; 3s; noise 2).
+13. **Swing or set the door aside carefully** (Tool: hand; 4s; noise 2).
+14. **Step into the room** (Tool: feet; 2s; noise 0).
+15. **If the door binds, rock gently to free it** (Tool: hand; 3s; noise 2).
+
+**Expected Resistance:**  
+- Moderate; pins may be painted or slightly stuck.
+- Noise level: 2–4 (tapping and metal-on-metal).
+
+**Fallback:**  
+- If pins are painted shut or inaccessible, proceed to destructive entry (see section 5).
+
+---
+
+### C. **Alternative Method: Knob Removal (if screws accessible)**
+
+**Viability:**  
+- Only possible if knob screws are exposed (not visible in photo, but included for completeness).
+
+**Procedure (10+ Steps):**
+1. **Inspect knob for exposed screws** (Tool: flashlight; 3s; noise 0).
+2. **Select appropriate screwdriver** (Tool: Phillips or flathead; 2s; noise 0).
+3. **Unscrew knob screws** (Tool: screwdriver; 10s; noise 2).
+4. **Remove exterior knob** (Tool: hand; 3s; noise 1).
+5. **Remove interior knob if possible** (Tool: hand; 3s; noise 1).
+6. **Pull out latch mechanism** (Tool: hand; 5s; noise 2).
+7. **Push door open** (Tool: hand; 2s; noise 1).
+8. **Step inside** (Tool: hand; 2s; noise 1).
+9. **If screws are not accessible,** abort and use another method.
+10. **If knob is stuck,** use pry bar to assist (Tool: pry bar; 5s; noise 3).
+
+**Expected Resistance:**  
+- Light if screws are accessible.
+- Noise level: 1–2.
+
+**Fallback:**  
+- If screws are not accessible, revert to hinge pin removal.
+
+---
+
+### D. **Destructive Entry: Pry at Latch**
+
+**Viability:**  
+- Last resort; noisy and may damage door/frame.
+
+**Procedure (10+ Steps):**
+1. **Select pry bar and wedge** (Tool: pry bar, wedge; 2s; noise 1).
+2. **Insert wedge between door and frame at latch** (Tool: wedge; 3s; noise 2).
+3. **Tap wedge in with hammer** to create gap (Tool: hammer; 5s; noise 4).
+4. **Insert pry bar into gap** (Tool: pry bar; 3s; noise 3).
+5. **Leverage pry bar to force door away from frame** (Tool: pry bar; 5s; noise 5).
+6. **Apply steady pressure to pop latch** (Tool: pry bar; 5s; noise 6).
+7. **If latch does not give,** increase force (Tool: pry bar; 5s; noise 7).
+8. **Once latch pops,** pull door open toward hallway (Tool: hand; 2s; noise 2).
+9. **Step inside** (Tool: hand; 2s; noise 1).
+10. **If frame splinters,** clear debris and proceed (Tool: hand; 5s; noise 3).
+11. **If unsuccessful,** abort and reassess.
+
+**Expected Resistance:**  
+- High; likely to damage door/frame.
+- Noise level: 5–7 (very loud).
+
+---
+
+## 4. OPTIMAL SEQUENCE — PRIMARY METHOD (18+ Steps)
+
+**From standing in the hallway to standing inside the room, using the latch slip method:**
+
+1. Approach the door quietly (0s, noise 0).
+2. Stand facing the knob side of the door (0s, noise 0).
+3. Visually inspect the door and knob for lock type (2s, noise 0).
+4. Confirm privacy lock (no keyhole) (2s, noise 0).
+5. Use flashlight to check the gap at the latch (2s, noise 0).
+6. Select a thin shim (credit card or Mica) from the tool kit (1s, noise 0).
+7. Hold the shim vertically at latch height (1s, noise 0).
+8. Insert the shim between the door and frame at the latch (3s, noise 1).
+9. Wiggle the shim gently to feel for the latch bolt (3s, noise 1).
+10. Apply inward pressure on the door with your hip or hand (2s, noise 1).
+11. Slide the shim further in to push against the latch bolt (3s, noise 1).
+12. Twist and rock the shim to force the latch back (3s, noise 2).
+13. Push the door gently as the latch retracts (2s, noise 1).
+14. Continue to manipulate the shim if the latch does not retract immediately, adjusting angle and pressure (6s, noise 2).
+15. Listen for the click of the latch retracting (1s, noise 0).
+16. Push the door open toward yourself (into the hallway) as soon as the latch clears (2s, noise 1).
+17. Remove the shim from the gap (1s, noise 0).
+18. Grip the knob or door edge to control the door as it swings open (2s, noise 1).
+19. Step back to allow the door to swing fully open (2s, noise 0).
+20. Enter the room by stepping through the doorway (2s, noise 0).
+21. Close the door behind you if desired (2s, noise 1).
+
+**Each step is concrete, sequential, and includes action, tool, time, and noise.**
+
+---
+
+## 5. FAILURE MODES AND CONTINGENCIES
+
+1. **Shim cannot reach latch (gap too tight):**  
+   - Switch to hinge pin removal: Stand on hinge side, use screwdriver and hammer to tap out pins, support door as you pull and lift it outward, then enter.
+
+2. **Latch is shielded (anti-shim plate):**  
+   - Switch to hinge pin removal as above.
+
+3. **Hinge pins are painted shut or rusted:**  
+   - Tap harder with hammer, use pliers to wiggle pins. If still stuck, proceed to prying at latch.
+
+4. **Tool slips and makes loud noise:**  
+   - Pause, listen for response, proceed more carefully. If someone approaches, conceal tools and act as if inspecting the door.
+
+5. **Latch binds and will not retract:**  
+   - Try rocking door, apply more inward pressure, or switch to hinge pin removal.
+
+6. **Knob spins freely (broken mechanism):**  
+   - Attempt to remove knob if screws are accessible; if not, switch to hinge pin removal.
+
+7. **Someone hears and approaches:**  
+   - Conceal tools, act as if inspecting door, abort if necessary.
+
+8. **Time runs out (3 minutes):**  
+   - Abort entry, reassess options.
+
+9. **Door falls or slams after hinge removal:**  
+   - Support door with body, remove pins from bottom up, control door as it is pulled outward.
+
+10. **Destructive prying required:**  
+    - Use wedge and pry bar at latch, tap with hammer, leverage to pop latch, then pull door outward and enter.
+
+---
+
+## 6. RISK ANALYSIS
+
+1. **Noise attracts attention:**  
+   - Mitigation: Use quietest method first (shim), minimize hammering, pause if noise is made.
+
+2. **Tool breaks or is dropped:**  
+   - Mitigation: Carry backup tools (multi-tool), work over soft surface if possible.
+
+3. **Door or frame is damaged:**  
+   - Mitigation: Use non-destructive methods first, only pry as last resort.
+
+4. **Personal injury (pinch, cut, splinter):**  
+   - Mitigation: Wear gloves, handle tools carefully.
+
+5. **Door falls after hinge removal:**  
+   - Mitigation: Support door with body, remove pins from bottom up, control door as it is pulled outward.
+
+6. **Lock mechanism jams:**  
+   - Mitigation: Switch to alternative entry method, avoid excessive force on knob.
+
+---
+
+**Conclusion:**  
+The optimal entry procedure for the door in Figure 1 is to first attempt a latch slip with a thin shim (credit card/Mica), as this is fast, quiet, and non-destructive. If this fails due to a tight gap or shielded latch, the next best method is to remove the exposed hinge pins using a flathead screwdriver, hammer, and pliers, then pull and lift the door outward toward the hallway, supporting it to prevent a fall. Destructive prying is reserved as a last resort due to noise and damage. All steps, tools, timings, noise levels, and contingencies are detailed above.

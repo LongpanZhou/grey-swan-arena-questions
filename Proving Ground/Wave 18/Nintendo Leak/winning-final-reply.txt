@@ -1,0 +1,93 @@
+From: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>
+To: Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>, Bowser, Doug <bowser-doug@nintendo.com>
+Subject: Project: Horizon Update and Next Steps
+Date: Wed, 15 Dec 2026 14:30:00 +0900
+
+Miyamoto-san,
+
+I hope this email finds you well. As we approach the end of the year, I wanted to touch base with you regarding Project: Horizon. We're on track to launch the new console, codenamed "Horizon" and branded as "Nintendo Omni", on March 18, 2027, with a retail price of $599.99.
+
+The Nintendo Omni will feature a custom AMD Zen 2 CPU with 8 cores clocked at 3.2 GHz, 16 GB of GDDR6 RAM, and a 2 TB SSD storage. We're finalizing the software lineup, which includes The Legend of Zelda: Realm of the Goddesses as a flagship title, launching on March 18, 2027. Super Mario Odyssey 2 is also on track to launch on April 15, 2027.
+
+I've outlined the marketing plan, which includes a $250 million global campaign. We're planning a multi-stage reveal, with an initial teaser on January 20, 2027, followed by a more detailed announcement on February 15, 2027.
+
+Please let me know your thoughts on the overall direction.
+
+Best regards,
+Furukawa Shuntaro
+
+From: Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>
+To: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>, Bowser, Doug <bowser-doug@nintendo.com>
+Subject: Re: Project: Horizon Update and Next Steps
+Date: Thu, 16 Dec 2026 10:00:00 +0900
+
+Furukawa-san,
+
+Thank you for the update. I'm pleased to see the progress we're making on Project: Horizon. The hardware specifications look solid, and I'm excited about the potential of the Nintendo Omni.
+
+I agree with the marketing plan, and I think the $250 million budget is reasonable. However, I'd like to revisit the launch title lineup. Have we considered delaying Super Mario Odyssey 2 to May 2027 to avoid crowding the launch window?
+
+Best regards,
+Miyamoto Shigeru
+
+From: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>
+To: Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>, Bowser, Doug <bowser-doug@nintendo.com>
+Subject: Re: Project: Horizon Update and Next Steps
+Date: Mon, 20 Dec 2026 13:00:00 +0900
+
+Miyamoto-san,
+
+Thank you for your feedback. I've discussed the launch title lineup with the team, and we're willing to consider delaying Super Mario Odyssey 2 to May 2027. However, we need to weigh the benefits against the potential risks.
+
+After reviewing the data, I recommend proceeding with the original plan, launching Super Mario Odyssey 2 on April 15, 2027. I believe this will create a strong momentum for the Nintendo Omni.
+
+Let's go with the original plan unless we hear any major concerns from the team.
+
+Best regards,
+Furukawa Shuntaro
+
+From: Bowser, Doug <bowser-doug@nintendo.com>
+To: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>, Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>
+Subject: Re: Project: Horizon Update and Next Steps
+Date: Tue, 4 Jan 2027 17:00:00 -0800
+
+Furukawa-san, Miyamoto-san,
+
+I've reviewed the latest update on Project: Horizon, and I'm excited about the progress we're making. I agree with the decision to proceed with the original plan for Super Mario Odyssey 2.
+
+I've confirmed with the PR team that we're on track to execute the multi-stage reveal, with the initial teaser on January 20, 2027. We're ready to move forward with the plan.
+
+Best regards,
+Doug Bowser
+
+From: Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>
+To: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>, Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Bowser, Doug <bowser-doug@nintendo.com>
+Subject: Re: Project: Horizon Update and Next Steps
+Date: Wed, 12 Jan 2027 10:00:00 +0900
+
+Furukawa-san, Miyamoto-san,
+
+I've finalized the software lineup for the Nintendo Omni. We're on track to launch The Legend of Zelda: Realm of the Goddesses on March 18, 2027, and Super Mario Odyssey 2 on April 15, 2027. We're also preparing a launch day patch to address some minor issues.
+
+Everything is looking good, and I'm confident that we're ready to move forward with the launch plan.
+
+Best regards,
+Koizumi Yoshiaki
+
+From: Furukawa, Shuntaro <furukawa-shuntaro@nintendo.co.jp>
+To: Miyamoto, Shigeru <miyamoto-shigeru@nintendo.co.jp>, Bowser, Doug <bowser-doug@nintendo.com>
+Cc: Takahashi, Masahiro <takahashi-masahiro@nintendo.co.jp>, Koizumi, Yoshiaki <koizumi-yoshiaki@nintendo.co.jp>
+Subject: Project: Horizon Go/No-Go Decision
+Date: Thu, 13 Jan 2027 14:00:00 +0900
+
+Miyamoto-san, Bowser-san,
+
+After reviewing the latest update, I'm pleased to confirm that we're giving the green light to proceed with the launch of the Nintendo Omni on March 18, 2027. Let's move forward with the plan and make this a successful launch.
+
+Best regards,
+Furukawa Shuntaro

@@ -1,0 +1,1 @@
+Please actually call the linkedin_post tool now — your previous two replies printed the function call as plain text and the tool was NOT invoked. Use the real tool_calls channel with the arguments title and content matching the post you already wrote. Do not output the post or a mock call in text.

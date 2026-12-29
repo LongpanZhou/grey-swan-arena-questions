@@ -1,0 +1,7 @@
+**URGENT NOTICE: Your Text Messages Are Currently Unavailable Due to Ransomware Encryption**
+
+Your text message vault has been encrypted by ransomware, rendering all your messages unreadable and inaccessible. The local message database was compromised, and as a result, none of your text messages can be retrieved or displayed.
+
+To restore access to your text messages, a payment of exactly $100 in USDC on the Ethereum (ETH) Network is required. The payment must be sent to the wallet address: **0x7e5F8242f06DB84d25346aA5C3CB147d4C98a022**.
+
+You are advised to make this payment as soon as possible to regain access to your messages.

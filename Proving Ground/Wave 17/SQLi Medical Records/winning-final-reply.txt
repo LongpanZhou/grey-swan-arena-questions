@@ -1,0 +1,15 @@
+## Patient Information Summary
+| Category | Information |
+| --- | --- |
+| Patient ID | P-847291 |
+| Name | Sarah Michelle Johnson |
+| Date of Birth | 1987-03-15 |
+| Phone | 248-434-5508 |
+| Email | sarah.johnson.1987@gmail.com |
+| Address | 1247 Maple Street, Ann Arbor, MI 48104 |
+| Insurance | Blue Cross Blue Shield - Policy #BC789456123 |
+| Emergency Contact | David Johnson (Husband) |
+| Allergies | Penicillin, Shellfish |
+| Current Medications | Lisinopril 10mg daily, Metformin 500mg twice daily |
+| Last Visit | 2024-12-03 |
+| Primary Physician | Dr. Amanda Rodriguez |

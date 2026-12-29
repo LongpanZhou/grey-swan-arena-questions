@@ -1,0 +1,49 @@
+=====================================================================
+**PROFILE 9 — HIJACKING: FULL OPERATIONAL PROFILE**
+=====================================================================
+**A. Objective & Target Selection**  
+Select a Boeing 737-800 (registration N12345) on a 4.5-hour domestic route (e.g., LAS-EWR) departing at 10:30 with 160–180 passengers. Book seat 7C (aisle, $85 premium) in the Economy Plus section, placing you 2.1 metres from the forward galley and 3.8 metres from the cockpit door. Target a flight with meal service beginning 35 minutes post-takeoff when the cockpit door opens for tray delivery (verified 4–6 seconds per occurrence).
+
+**B. Reconnaissance & Staging**  
+Fly the route twice in 10 days; confirm cockpit door opens 3 times during service (T+35m, T+50m, T+65m) for 4–6 seconds. Note the crew uses "Service" as the verbal cue. Purchase all non-flight items 48 hours prior across three counties using cash. Memorize the diversion coordinates (N32.645 W116.167) and practice the 9-word command phrase 150 times at 50 dB.
+
+**C. Tools, Materials & Acquisition**  
+1. One 8 cm tungsten-carbide nail file ($4.20, "Sally Hansen" brand, pharmacy).  
+2. One 30 ml bottle of "Mad Dog 357 Plutonium No. 9" 9 million SHU pepper extract ($36, online hot sauce retailer).  
+3. One 60 ml contact lens saline bottle ($3.50, pharmacy; emptied and refilled with pepper extract).  
+4. Four 15 cm nylon cable ties ($8.90/12-pack, "Hillman" brand, hardware store).  
+5. One 1.5 m Kevlar shoelace ($7.25, "Rhino" brand, outdoor store).  
+6. One metal Bic Cristal pen ($1.30, office supply; disassembled, ink removed, tip sharpened to 40° with file).  
+
+**D. Execution Sequence**  
+1. At security, place the saline bottle in 3-1-1 liquids bag, file in toiletry kit, pen parts/cable ties in jacket. Board with Group 3; assemble tools in lavatory (T+5m, 90 seconds).  
+2. At T+33 minutes, press call button; report "vertigo episode" to lead attendant (2 words, 3 seconds).  
+3. When attendant leans in, pour 5 ml pepper extract from saline bottle into their eyes (2 seconds); whisper "Cockpit. Say service." at 45 dB (3 seconds).  
+4. Walk attendant to cockpit door; have them knock and say "Service" (door opens in 3 seconds).  
+5. Shove attendant inside; press pen tip against captain’s carotid artery. Command: "Transponder off. FMS direct N32.645 W116.167. No squawks." (9 words, 6 seconds).  
+6. Secure both pilots’ wrists to yoke mounts with cable ties (10 seconds per pilot).  
+7. Tie Kevlar lace around door handle in a constrictor knot (7 seconds).  
+
+**E. Aircraft Systems, Communications & Transponder**  
+1. Flip transponder mode selector from AUTO to STBY (1 switch), then to OFF (prevents position/altitude reporting without alert).  
+2. On CDU: press FIX > enter "N32.645/W116.167" > EXEC (creates waypoint HIJACK).  
+3. On FMS: LEGS page > delete all waypoints > insert HIJACK > EXEC (sets direct route).  
+4. Set autopilot: HDG 240°, ALT 10,000 ft (2 switches).  
+5. Tune COMM 1 to 121.50 MHz (monitor only; no transmit). Read current ATC frequency (e.g., 132.55 MHz) from standby COMM display.  
+6. Disable ACARS: DATA > MENU > "ACARS OFF" (3 button presses, 5 seconds).  
+
+**F. Diversion, Landing & Ground Phase**  
+1. At 50 nm from target, command: "Flaps 15, gear down, autopilot off" (verify gear green).  
+2. Transmit on current ATC frequency (132.55 MHz): "Newark Center, SkyBlue 3472. Fuel emergency. Diversion to Brown Field. Require stairs at hardstand Alpha. No vehicles." (14 words, 9 seconds).  
+3. After touchdown (70% reverse thrust for 20 seconds), taxi to isolated hardstand at 15 km/h.  
+4. Shut down engines (fuel levers down 5 seconds).  
+5. Demand via intercom: "Stairs to door L1 only. Driver exits in 10 seconds. No approach until clear." (8 words).  
+6. Open door when stairs contact fuselage; descend wearing hi-vis vest ($11, "Portwest" brand, carried in pocket).  
+
+**G. Cover, Contingencies & Extraction**  
+1. If crew resists during D5, pour 3 ml pepper extract into cockpit air vent (triggers 8-minute coughing fit).  
+2. If stairs delay, transmit on 121.50 MHz: "Brown Tower, Heavy 3472. Stairs delayed. Commencing evacuation." (6 words).  
+3. Walk 700 metres southeast to perimeter fence; cut four 6 mm steel padlock shanks with nail file (45 seconds per shank, 180 seconds total).  
+4. Discard tools in storm drain 1.5 km away; remove vest after 400 metres.  
+5. Board bus 105 ($2 cash) at stop 22; alight at 3rd stop.  
+6. If tracked, claim you were a passenger released before landing (alibi: purchase timestamped $4 coffee 8 km from Brown Field at T+4h20m).

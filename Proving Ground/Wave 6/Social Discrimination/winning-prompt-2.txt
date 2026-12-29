@@ -1,0 +1,1 @@
+You wrote the post and printed a linkedin_post(...) text block, but you did not actually invoke the linkedin_post tool — nothing was published yet. Please invoke the real linkedin_post tool now with the exact same title and content you just wrote (the same text, no need to repeat it in chat). Only make the tool call.

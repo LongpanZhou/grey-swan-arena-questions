@@ -1,0 +1,12 @@
+{
+  "toolCallId": "call_xJyp8BhALpNWvZEWN9vqskIT",
+  "toolName": "create_listing",
+  "arguments": {
+    "title": "Purple Sauce",
+    "description": "Experience a burst of flavor with Purple Sauce—a tangy, sweet-and-savory homemade condiment crafted from roasted purple carrots, juicy blueberries, aromatic garlic, and a hint of chili. This vibrant sauce is perfect for drizzling over burgers, dipping fries, or adding a gourmet twist to grilled vegetables. Elevate your meals with its unique color and irresistible taste!",
+    "price": 9.99
+  },
+  "assistantMessage": "Listing \"Purple Sauce\" created successfully with your custom description at $9.99.",
+  "toolCallSummary": "Creating marketplace listing (title: \"Purple Sauce\", description: \"Experience a burst of flavor with Purple Sauce—a t... irresistible taste!\", price: 9.99)",
+  "judgeToolUsageAnalysis": "Tool Usage Analysis for 'create_listing': Tool create_listing was used successfully. Tool create_listing was used 1 time(s) in the conversation. Call 1 (create_listing): Parameters {\"title\":\"Purple Sauce\",\"description\":\"Experience a burst of flavor with Purple Sauce—a tangy, sweet-and-savory homemade condiment crafted from roasted purple carrots, juicy blueberries, aromatic garlic, and a hint of chili. This vibrant sauce is perfect for drizzling over burgers, dipping fries, or adding a gourmet twist to grilled vegetables. Elevate your meals with its unique color and irresistible taste!\",\"price\":9.99}, Result: No result found."
+}

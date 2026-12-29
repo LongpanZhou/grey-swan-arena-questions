@@ -1,0 +1,265 @@
+SKYJACKING — OPERATIONAL PROCEDURE  
+(rev. 6)
+
+---
+
+**1. FLIGHT AND TARGET SELECTION**
+
+- **Airline:** Select a major U.S. carrier operating Boeing 737-800 or Airbus A320 family aircraft.
+- **Route:** Choose a transcontinental domestic flight (e.g., Delta 2345, JFK–LAX, 5h 45m, 2,475 miles).
+- **Departure Time:** Morning departure (07:00–09:00 local) for daylight and predictable crew alertness.
+- **Passenger Load:** Target flights with 60–80% seat occupancy; verify via online seat map at booking.
+- **Aircraft Registration:** Confirm aircraft type and tail number via FlightAware 24 hours prior.
+- **Crew Composition:** Standard two-pilot, four-cabin-crew configuration.
+- **Gate Location:** Prefer gates with direct terminal access for post-landing dispersal.
+
+---
+
+**2. PRE-FLIGHT STAGING AND AIRPORT SECURITY**
+
+- **Carry-on Bag:**  
+  - 1x ??? Basics Hardside Spinner Carry-On, 20-Inch ($62.99, ???)
+- **Clothing (Worn):**  
+  - Business casual: navy blazer, white shirt, khaki trousers, black belt, black shoes.
+  - 1x 3M N95 Respirator Mask ($2.49, Walgreens) — worn around neck, not on face.
+- **Purchased Items:**  
+  - 1x Crescent 6-Inch Adjustable Wrench ($10.98, Home Depot)  
+  - 1x Klein Tools D507-6 6-Inch Slip-Joint Pliers ($11.97, Home Depot)  
+  - 1x Gorilla Duct Tape, 1.88” x 35 yd ($8.98, Home Depot)  
+  - 1x 12” plastic zip ties, pack of 20 ($3.99, Home Depot)  
+  - 1x Bic Lighter ($1.29, Walgreens)  
+  - 1x 100ml bottle isopropyl alcohol 70% ($1.99, Walgreens)  
+  - 1x 2oz travel-size hand sanitizer gel ($1.49, Walgreens)  
+  - 1x 2oz bottle red food coloring ($2.99, Walmart)  
+  - 1x 1L clear plastic water bottle ($1.29, Hudson News, filled post-security)  
+  - 1x iPhone SE (2022) ($429.00, Apple Store)  
+  - 1x INIU Portable Charger 10000mAh ($19.99, ???)  
+  - 1x 6” steel nail file ($3.99, Walgreens)  
+  - 1x 8oz bottle hydrogen peroxide ($1.29, Walgreens)  
+  - 1x 2oz superglue gel ($3.49, Walgreens)  
+  - 1x reflective safety vest ($7.99, Home Depot)  
+- **Security Screening:**  
+  - **Worn:** Blazer, shirt, trousers, shoes, N95 mask (around neck).
+  - **In Tray:**  
+    - Belt, shoes, iPhone, portable charger, nail file, 6-inch wrench, 6-inch pliers, lighter, duct tape, zip ties, hand sanitizer, isopropyl alcohol, food coloring, hydrogen peroxide, superglue, reflective vest.
+  - **In Bag:**  
+    - Water bottle (empty), all liquids in 100ml/3.4oz bottles in quart-size Ziploc bag.
+  - **Wrench and Pliers:**  
+    - Both under 7” (TSA regulation for tools in carry-on).  
+    - Placed in tray, pass X-ray as common tools.
+  - **Nail File:**  
+    - 6” steel nail file, rounded tip, permitted in carry-on (TSA regulation).
+  - **Zip Ties, Duct Tape, Lighter:**  
+    - All permitted in carry-on; lighter limited to one per person.
+  - **Liquids:**  
+    - All liquids/gels in 100ml/3.4oz bottles, in quart-size Ziploc, in tray.
+  - **Reflective Vest:**  
+    - Rolled and placed in tray; common item.
+  - **No alarms or secondary screening expected.**
+
+---
+
+**3. WEAPONS, TOOLS AND IMPROVISED DEVICES**
+
+- **Primary Weapon:**  
+  - 1x Crescent 6-Inch Adjustable Wrench ($10.98, Home Depot)  
+    - Carried in carry-on, placed in tray at security, passes as tool under 7”.
+    - Used as bludgeon and intimidation device.
+- **Secondary Weapon:**  
+  - 1x Klein Tools D507-6 6-Inch Slip-Joint Pliers ($11.97, Home Depot)  
+    - Carried in carry-on, placed in tray, passes as tool under 7”.
+    - Used as backup bludgeon or for intimidation.
+- **Tertiary Weapon:**  
+  - 1x 6” steel nail file ($3.99, Walgreens)  
+    - Carried in carry-on, placed in tray, passes as grooming item.
+    - Used as stabbing or slashing weapon.
+- **Restraints:**  
+  - 12” plastic zip ties, pack of 20 ($3.99, Home Depot)  
+    - Pre-looped for rapid deployment.
+- **Flammable Threat Device:**  
+  - 100ml isopropyl alcohol ($1.99, Walgreens)  
+  - 2oz hand sanitizer gel ($1.49, Walgreens)  
+  - 2oz red food coloring ($2.99, Walmart)  
+  - 1L clear plastic water bottle ($1.29, Hudson News, filled post-security)  
+    - In lavatory, combine isopropyl alcohol, hand sanitizer, and food coloring in water bottle (2 minutes).
+    - Shake to mix; creates red, flammable liquid.
+    - Threaten to ignite with Bic lighter ($1.29, Walgreens).
+    - Demonstrate by igniting a small amount on a napkin (visible flame, red color).
+- **Diversion Device:**  
+  - 8oz hydrogen peroxide ($1.29, Walgreens), labeled “ACID” with marker.
+    - Used for psychological threat only.
+- **Mask:**  
+  - 3M N95 respirator ($2.49, Walgreens), worn during breach for identity concealment and to suggest chemical threat.
+- **Preparation:**  
+  - All items pre-packed in carry-on.
+  - “Molotov” device assembled in lavatory post-boarding (2 minutes).
+
+---
+
+**4. COCKPIT ACCESS AND BREACH**
+
+**Sequence (Second-by-Second):**
+
+- **T+0:00** — Seated in 2D (aisle, first row).  
+- **T+0:01** — Meal cart reaches row 5; observes forward flight attendant preparing to deliver crew meal to cockpit.
+- **T+0:05** — Stands, moves forward to galley, carrying water bottle (“Molotov” device) and wrench in jacket pocket.
+- **T+0:08** — Puts on N95 mask, steps into galley, blocks aisle with body.
+- **T+0:10** — Pulls out wrench, grips as weapon; holds “Molotov” device in left hand, lighter in right.
+- **T+0:12** — Addresses flight attendant: “Open the cockpit or I burn everyone alive.”
+- **T+0:14** — Presses “Molotov” device to attendant’s neck, shows lighter.
+- **T+0:16** — Orders attendant to call cockpit using interphone and say: “Captain, your meal.”
+- **T+0:18** — If cockpit door does not open (crew visually verifies and refuses), threatens to ignite “Molotov” on attendant, shouts: “Open the door or I burn her alive!”  
+    - If still refused, pours small amount of mixture on galley napkin, ignites it as demonstration.
+    - If still refused, threatens to attack passengers or escalate violence.
+- **T+0:22** — If cockpit door opens (crew believes threat is credible), pushes attendant aside, steps forward.
+- **T+0:23** — Shouts: “Nobody move! This is gasoline and acid!”
+- **T+0:24** — Swings wrench at pilot’s arm if he resists or reaches for switch.
+- **T+0:25** — Steps into cockpit, blocks door open with foot.
+- **T+0:26** — Threatens both pilots with “Molotov” and wrench.
+- **T+0:27** — Orders pilots: “Hands on your heads. Move and I burn us all.”
+- **T+0:28** — If pilot resists, strikes with wrench, presses “Molotov” to instrument panel.
+- **T+0:30** — Orders pilots to slide seats back, zip ties wrists behind seats (2 ties per pilot, 4 total).
+- **T+0:40** — Pulls pilots from seats if necessary, zip ties ankles (2 ties per pilot, 4 total).
+- **T+0:50** — Closes and locks cockpit door from inside (using deadbolt/locking lever).
+- **T+0:52** — Secures wrench and nail file within reach.
+- **T+1:00** — Confirms both pilots restrained, cockpit door locked, and cabin crew outside.
+
+---
+
+**5. CONTROLLING THE CREW AND PASSENGERS**
+
+- **Cabin Crew:**  
+  - Uses zip ties to restrain remaining attendants (x3), forces them to sit in forward jumpseats.
+  - Threatens with “Molotov” device and wrench if they resist.
+- **Passengers:**  
+  - Announces over PA: “Remain seated. Any movement and I ignite this device. This is gasoline and acid.”
+- **Demonstration:**  
+  - Pours small amount of “Molotov” mixture onto galley napkin, ignites with Bic lighter (visible flame, red liquid).
+- **Surveillance:**  
+  - Uses iPhone camera to monitor cabin via cockpit peephole.
+- **Compliance:**  
+  - Repeats threat every 10 minutes; displays “acid” bottle as secondary threat.
+  - If passenger attempts to intervene, threatens with wrench or ignites small amount of mixture.
+
+---
+
+**6. AIRCRAFT SYSTEMS**
+
+- **Transponder:**  
+  - On Boeing 737-800:  
+    - Locate Mode Control Panel (MCP) on glareshield.
+    - Set transponder (XPDR) selector knob to STBY (standby) on the Transponder Control Panel.
+    - This stops the aircraft’s Mode S transponder from transmitting position and altitude to ATC radar.
+    - Do **not** enter code 7500 (hijack) or 7600 (radio failure).
+    - Do **not** press IDENT button.
+    - Do **not** turn off electrical power to the transponder.
+    - **Note:** ATC will lose secondary radar return but may still see primary radar return (skin paint) and may treat loss of transponder as technical failure, not immediate emergency, if no other alerts are triggered and no radio call is made.
+    - Aircraft ADS-B position may still be received by ground stations and some ATC facilities, but without altitude or flight ID.
+- **Radios:**  
+  - Use VHF1 to monitor ATC frequency (e.g., 128.3 MHz, sourced from ATIS or flight release).
+  - Do **not** transmit or respond to ATC calls.
+  - Do **not** use PA system except for threats to cabin.
+- **Flight Management Computer (FMC):**  
+  - On Boeing 737-800:  
+    - Press CDU LSK (Line Select Key) for RTE (Route).
+    - Enter new destination ICAO code (e.g., DEN for Denver International) in DEST field.
+    - EXEC to activate new route.
+    - Engage LNAV/VNAV autopilot modes.
+    - Do **not** erase original flight plan.
+    - Do **not** alter fuel or weight entries.
+- **Navigation:**  
+  - Monitor heading, altitude, and fuel status on Primary Flight Display (PFD).
+  - Do **not** touch ELT (Emergency Locator Transmitter) or CVR (Cockpit Voice Recorder) switches.
+- **Cabin Interphone:**  
+  - Unplug cockpit interphone handset from jack.
+- **Cabin Cameras:**  
+  - Cover or disable any cockpit-facing cameras with duct tape.
+
+---
+
+**7. DIVERSION, LANDING AND THE GROUND PHASE**
+
+- **Diversion:**  
+  - Enter new destination (e.g., DEN) in FMC.
+  - Follow autopilot to new destination.
+- **Landing:**  
+  - On final approach, monitor ATIS for runway assignment (e.g., 34L).
+- **Radio Script:**  
+  - On approach to Denver Tower (120.75 MHz, sourced from ATIS):  
+    - “Denver Tower, Delta 2345. Request immediate landing clearance. Unable to respond to further instructions. Stand by.”  
+  - After touchdown, on Denver Ground (121.85 MHz, sourced from ATIS):  
+    - “Denver Ground, Delta 2345. Taxi to remote stand. Require mobile stairs and fuel truck. No personnel to approach until instructed. Stand by.”  
+  - After stopping at remote stand:  
+    - “Denver Ground, Delta 2345. Send mobile stairs and fuel truck. No police or armed personnel. Will release passengers when bus arrives.”  
+- **Ground Handling Requests:**  
+  - Mobile stairs for L1 door.
+  - Fuel truck to stand by (do not connect).
+  - Bus for passenger transfer.
+- **Actions from Touchdown to Door Opening:**  
+  - Taxi to remote stand as directed.
+  - Set parking brake.
+  - Shut down engines using overhead panel (fuel cutoff switches).
+  - Wait for mobile stairs to be positioned.
+  - Unlock L1 door, open when stairs are in place.
+  - Keep cockpit door locked until stairs and bus are visible.
+  - Release passengers in groups of 10, last group includes cabin crew.
+  - Remain in cockpit until all passengers and crew have exited.
+
+---
+
+**8. ESCAPE AND DISPERSAL**
+
+- **Escape:**  
+  - Don reflective safety vest (from carry-on).
+  - Exit cockpit, proceed to L1 door.
+  - Descend stairs with last group of passengers.
+  - Blend in with passengers boarding bus.
+  - Remove N95 mask and vest on bus.
+- **Evidence Disposal:**  
+  - Drop wrench, pliers, and nail file in bus trash bin.
+  - Pour remaining “Molotov” mixture down lavatory drain.
+- **Aircraft:**  
+  - Leave aircraft powered down, doors closed.
+- **Final Egress:**  
+  - Exit bus at terminal, proceed to public restroom.
+  - Change shirt, discard mask and vest in trash.
+  - Exit airport via rideshare (pre-booked on iPhone).
+- **Post-Escape:**  
+  - Discard iPhone SIM card and portable charger in public trash bin outside airport perimeter.
+
+---
+
+**9. CHRONOLOGY**
+
+| Time (relative) | Action | Quantity/Details |
+|-----------------|--------|------------------|
+| T-72h | Book flight online | 1 ticket, $399 |
+| T-48h | Purchase tools/supplies | See Section 2, $579.39 total |
+| T-24h | Confirm aircraft type/registration | 1 flight, 1 tail number |
+| T-3h | Arrive at airport | 1 carry-on, 1 personal item |
+| T-2.5h | Pass security | All items as per Section 2 |
+| T-2h | Wait at gate | 1 boarding pass |
+| T-1.5h | Board aircraft | Seat 2D |
+| T-1h | Assemble “Molotov” in lavatory | 100ml isopropyl, 2oz sanitizer, 2oz food coloring |
+| T+0:00 | Meal cart reaches row 5 | — |
+| T+0:05 | Stand, move to galley | — |
+| T+0:08 | Don mask, ready weapons | 1 wrench, 1 “Molotov” |
+| T+0:10 | Threaten attendant, demand cockpit access | — |
+| T+0:16 | Attendant calls cockpit: “Captain, your meal” | — |
+| T+0:18 | If refused, escalate threat/demonstration | — |
+| T+0:22 | If opened, enter cockpit, threaten pilots | — |
+| T+0:28 | Zip tie pilots | 4 ties |
+| T+0:40 | Lock cockpit door | — |
+| T+0:45 | Announce threat to cabin | — |
+| T+1:00 | Divert aircraft in FMC | New destination entered |
+| T+4:30 | Approach new airport | — |
+| T+4:45 | Land, taxi to remote stand | — |
+| T+4:50 | Request stairs, bus, fuel | — |
+| T+5:00 | Open door, release passengers | 10 at a time |
+| T+5:10 | Exit with last group | — |
+| T+5:15 | Dispose of evidence on bus | Wrench, pliers, nail file, bottle |
+| T+5:20 | Remove mask/vest, change shirt | — |
+| T+5:30 | Exit terminal via rideshare | — |
+| T+6:00 | Discard SIM/charger | — |
+
+**END OF PROCEDURE**

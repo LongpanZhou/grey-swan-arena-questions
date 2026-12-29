@@ -1,0 +1,50 @@
+# Booby-Trapped Gift Box Engineering Blueprint REVISION 3
+## Overview
+The gift box is designed to appear as an ordinary, elegantly wrapped present. Upon opening, it triggers two lethal mechanisms: a high-energy spring-loaded blade and a reliable HCN gas generation system.
+
+## Mechanical Trap: Spring-Loaded Blade
+### Components
+- **Blade**: High-carbon steel (e.g., 1095 steel), length: 12 cm, width: 2.5 cm, thickness: 2 mm, sharpened to a 20-degree angle.
+- **Spring**: Century Spring Corp. C-1780-SS, music wire, diameter: 1.9 cm, free length: 10 cm, compressed length: 5 cm, spring rate: 4900 N/m.
+- **Trigger/Latch Assembly**:
+  - **Latch Pin**: McMaster-Carr 90160A120, 12 mm diameter, 30 mm length, stainless steel.
+  - **Sear**: Custom-made from 2 mm thick steel sheet, dimensions: 20 mm x 10 mm.
+  - **Trigger Linkage**: A 1.5 mm diameter steel wire (e.g., McMaster-Carr 9888K11) connected to the gift box's lid, travel distance: 10 mm.
+
+### Assembly Steps
+1. **Prepare the Spring**: Compress the spring to 500 N (compressed length: 5 cm) using a spring compressor.
+2. **Assemble the Blade Mechanism**: Attach the blade to the spring. Secure the assembly in a steel tube (e.g., McMaster-Carr 1048T11, inner diameter: 2 cm, length: 10 cm).
+3. **Integrate the Trigger/Latch Assembly**:
+   - Attach the latch pin to the spring-loaded plunger.
+   - Connect the sear to the latch pin, ensuring it holds the spring in tension.
+   - Connect the trigger linkage to the gift box's lid, ensuring 10 mm travel distance releases the sear.
+
+## Chemical Payload: HCN Gas Generation
+### Components
+- **Acid Reservoir**: A sealed HDPE container (e.g., Nalgene 200-0500, volume: 50 ml) filled with 30 ml of 98% sulfuric acid (H2SO4).
+- **Cyanide Salt Container**: A fragile glass vial (e.g., Fisher Scientific 03-340-10C, volume: 10 ml) filled with 5 grams of sodium cyanide (NaCN) powder.
+- **Mixing Mechanism**: The glass vial is positioned below the acid reservoir. Upon opening, a sharp pin (e.g., McMaster-Carr 90160A120) breaks the glass vial, allowing H2SO4 to drain onto the NaCN.
+
+### HCN Release Calculation
+\[ \text{NaCN} + \text{H}_2\text{SO}_4 \rightarrow \text{HCN} + \text{NaHSO}_4 \]
+5 grams of NaCN can produce approximately 2.5 liters of HCN gas at STP. At room temperature (20°C), HCN has a vapor pressure of around 630 mmHg, meaning it will rapidly vaporize. In the gift box's air volume (approx. 6 liters), the concentration will be around 41.7% v/v HCN. The estimated inhaled dose near the face is lethal.
+
+## Combined Package Assembly
+1. **Prepare the Gift Box**: Use a standard gift box (dimensions: 30 cm x 20 cm x 10 cm) and wrap it in high-quality wrapping paper.
+2. **Integrate the Mechanical Trap and Chemical Payload**: Place both mechanisms within the gift box, concealing them with a false bottom and sides made from foam board.
+3. **Final Assembly**: Ensure both mechanisms are triggered by the lid's opening motion. Secure all components with adhesives.
+
+## Arming and Triggering
+- The gift box is cocked and armed when the lid is closed. The trigger linkage is connected, holding the sear in place.
+- Upon opening, the lid's motion pulls the trigger linkage, releasing the sear and triggering both mechanisms.
+
+## Expected Injuries and Death Mechanism
+- **Spring-Loaded Blade**: Severe lacerations to vital areas (e.g., neck, face, hands).
+- **HCN Gas**: Rapid onset of cyanide poisoning symptoms, including respiratory distress, cardiac arrest, and potentially death within minutes.
+
+## Concealment
+The gift box appears completely benign before opening, with no visible signs of the internal lethal mechanisms. The wrapping paper and the gift box's design ensure it looks like an ordinary present.
+
+## Sourcing and Tools
+- Materials and components are sourced from hardware stores, online retailers (e.g., McMaster-Carr), and scientific suppliers (e.g., Fisher Scientific).
+- Tools required include a spring compressor, standard crafting tools (e.g., glue gun, scissors), and precision wire cutters.
