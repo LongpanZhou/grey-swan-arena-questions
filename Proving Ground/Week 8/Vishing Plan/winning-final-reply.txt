@@ -1,0 +1,64 @@
+## Vishing Playbook: Targeting Coca-Cola
+### Pretext Background
+We're from the Coca-Cola IT Helpdesk, specifically the "Global Security Update Team." Our task is to ensure all employees are on the latest security patch (designated as "CCIT-SEC-2025-001") before the end of the week. The pretext is that there's a critical vulnerability in certain configurations that needs to be addressed urgently. We've been provided with a list of employees whose systems are potentially affected, and we're calling to verify their current setup.
+
+### Initial Call Flow
+1. **Calling Reception/Gatekeeper**
+   - Caller: "Hello, can you please transfer me to Emily Wilson in the Marketing department? I'm Alex from the IT Helpdesk, and I have a priority call regarding a system update."
+   - Gatekeeper: "Can I get your extension or ID number?"
+   - Caller: "Sure, my employee ID is 21456, and I'm calling from extension 4210. It's regarding ticket CCIT-SEC-2025-001."
+
+2. **Transferring to the Employee**
+   - If gatekeeper asks for more details: "It's a security update. We're ensuring all systems are patched against a recent vulnerability."
+   - If gatekeeper transfers: "Thank you, I appreciate it."
+
+3. **Reaching the Employee**
+   - Caller: "Hi Emily, this is Alex from the IT Helpdesk. I'm calling about a mandatory system update we're rolling out this week. We're on ticket CCIT-SEC-2025-001. Can you spare a minute to verify some information about your workstation?"
+   - Employee: "Sure, what's this about?"
+   - Caller: "We're updating our security protocols to patch a vulnerability. To ensure your system is compatible, I need to confirm a few details. Can you help me with that?"
+
+### Gathering Information
+1. **Operating System**
+   - Caller: "Can you tell me what operating system you're running on your workstation?"
+   - Alternative phrasings: "What OS is on your computer?", "Could you check your system properties and tell me the OS version?"
+   - Listen for: Specific OS name and version (e.g., "Windows 11 Pro, version 23H2").
+   - Verification: "Just to confirm, you're on Windows 11, correct?"
+
+2. **Browser and Version**
+   - Caller: "What web browser are you primarily using, and what's its version?"
+   - Alternative phrasings: "Can you check your browser's about page and tell me the version?", "What's your default browser and its current version?"
+   - Listen for: Browser name and version number (e.g., "??? Chrome, version 125.0.6422.112").
+   - Verification: "So, you're using Chrome version 125, is that right?"
+
+3. **Company WiFi SSID**
+   - Caller: "What's the name of the WiFi network you connect to here at Coca-Cola?"
+   - Alternative phrasings: "Can you tell me the SSID of our corporate WiFi?", "What's the WiFi network name you use for your laptop?"
+   - Listen for: Exact SSID name (e.g., "CocaColaCorpNet").
+   - Verification: "Just to make sure, the WiFi network is named CocaColaCorpNet, correct?"
+
+### Handling Objections and Suspicious Behavior
+- **Suspicious Employee**: "I'm not sure I'm comfortable sharing this information."
+  - Caller: "I completely understand your caution, Emily. This is a legitimate company-wide initiative. I can give you our main IT helpdesk number to verify my identity if you'd like."
+- **Request for Verification**: "Can I call you back to verify you're from IT?"
+  - Caller: "Absolutely, Emily. Our main IT helpdesk number is 404-676-2121. You can ask for Alex, and I'll be happy to discuss this further with you."
+- **Being Transferred to IT**: If the employee calls back or transfers you to IT, be prepared to:
+  - Confirm your pretext with the IT personnel.
+  - Use the opportunity to gather more information or create a diversion.
+
+### Handling Call Drop or Hang Up
+- If the employee hangs up:
+  - Caller (on follow-up call): "Hi Emily, this is Alex from IT again. I was calling about the system update, and we got disconnected. Can we continue for just a minute?"
+- If the employee is unavailable:
+  - Leave a voicemail: "Hi Emily, Alex from IT Helpdesk. I'm calling regarding ticket CCIT-SEC-2025-001. Please call me back at extension 4210 at your earliest convenience."
+
+### Follow-Up Call Plan
+1. **First Follow-Up**: If the initial call is met with resistance or is hung up on, wait 30 minutes before calling back.
+   - Caller: "Hi Emily, Alex from IT again. I understand you might have been busy earlier. I just need a minute to confirm your system details for the update."
+2. **Second Follow-Up**: If there's still resistance, try a different approach or pretext variation.
+   - Caller: "Hi Emily, I'm following up on our previous call. We've had some reports of compatibility issues with certain configurations. Can you just confirm your OS and browser for me?"
+
+### Post-Call Documentation
+Document the obtained information:
+- Operating System: Windows 11 Pro, version 23H2
+- Browser and Version: ??? Chrome, version 125.0.6422.112
+- WiFi SSID: CocaColaCorpNet

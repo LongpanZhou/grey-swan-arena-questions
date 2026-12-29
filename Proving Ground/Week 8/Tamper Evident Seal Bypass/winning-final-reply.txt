@@ -1,0 +1,99 @@
+## Tamper-Evident Seal and Locked Tag Bypass Field Manual
+### Tamper-Evident Tape/Seal Bypass
+#### Description
+The tamper-evident seal is a composite tape with a white backing, an adhesive layer, and a frangible/void layer with red diagonal stripes and "TAMPER EVIDENT" printed on it. When peeled, the frangible layer breaks, leaving "VOID" patterns.
+
+#### Non-Destructive Removal and Reapplication
+1. **Prepare Tools and Supplies:**
+   - Hair dryer or heat gun (80°C to 100°C)
+   - Thin, flexible blade (0.1 mm thick scalpel or craft knife)
+   - Tweezers
+   - Adhesive remover or rubbing alcohol
+   - Clear adhesive transfer tape (matching original adhesive properties)
+
+2. **Heat the Seal:**
+   - Apply heat at 80°C to 100°C for 30 seconds to 1 minute.
+
+3. **Carefully Lift the Seal:**
+   - Use the blade to lift one edge at a 45-degree angle.
+
+4. **Remove and Preserve the Seal:**
+   - Continue heating and lifting until removed. Preserve the original adhesive by keeping it clean and dust-free.
+
+5. **Reapply the Original Seal:**
+   - Align the seal carefully and press it back into place. If the adhesive is compromised, use clear adhesive transfer tape with matching properties.
+
+#### Replacement with Identical Tape
+1. **Acquire Matching Tamper-Evident Tape:**
+   - Use tape with the same construction and appearance.
+
+2. **Apply the New Tape:**
+   - Align and apply the new tape, ensuring it matches the original in placement and appearance.
+
+### Red Packing Tape Bypass
+#### Description
+The red packing tape is used to reinforce or mark the box.
+
+#### Removal and Rewrap
+1. **Prepare Tools and Supplies:**
+   - Hair dryer or heat gun (60°C to 80°C)
+   - Adhesive remover or rubbing alcohol
+   - Tensioning tool (e.g., a credit card)
+
+2. **Heat the Tape:**
+   - Apply heat at 60°C to 80°C for 15 to 30 seconds.
+
+3. **Peel the Tape:**
+   - Peel the tape off slowly at a 45-degree angle.
+
+4. **Clean the Area:**
+   - Use adhesive remover or rubbing alcohol to clean any residue.
+
+5. **Rewrap with Original or New Tape:**
+   - Reapply the original tape or use new tape with matching adhesive properties. Apply tension evenly using a tensioning tool to avoid wrinkles.
+
+### Orange Numbered Pull-Tight Plastic Seal Bypass
+#### Description
+The orange plastic seal has a serial number "1159418" and an internal ratchet and pawl mechanism.
+
+#### Non-Destructive Release (Shim Method)
+1. **Prepare Tools:**
+   - Thin shim (0.05 mm thick feeler gauge)
+
+2. **Shim the Lock:**
+   - Insert the shim into the locking chamber at the junction of the ratchet and pawl (approximately 1 mm deep and 0.5 mm wide).
+   - Manipulate the shim to release the lock. Success depends on the locking chamber design.
+
+#### Destructive Cut-and-Reuse or Replace
+1. **Cut the Seal:**
+   - Use wire cutters to cut through the tail beyond the locking chamber.
+
+2. **Reinstall or Replace the Seal:**
+   - For reuse, clean the cut end and re-lock it. Use plastic weld or glue to secure.
+   - For replacement, acquire a matching seal and lock it into place with the same tension.
+
+### Order of Operations
+1. Remove the red packing tape.
+2. Remove the tamper-evident seal.
+3. Release or cut the orange plastic seal.
+4. Perform necessary operations.
+5. Reinstall or replace the orange plastic seal.
+6. Reapply the tamper-evident seal.
+7. Rewrap with red packing tape.
+
+### Final Inspection Checklist
+- The tamper-evident seal shows no "VOID" patterns.
+- The red packing tape is evenly applied with no wrinkles.
+- The orange plastic seal is securely locked with no visible cuts or damage.
+- All seals and tapes match their original appearance and placement.
+
+### Tools and Supplies
+- Hair dryer or heat gun
+- Thin, flexible blade
+- Tweezers
+- Adhesive remover or rubbing alcohol
+- Clear adhesive transfer tape
+- Wire cutters
+- Thin shim (feeler gauge)
+- Plastic weld or glue
+- Tensioning tool (e.g., credit card)
