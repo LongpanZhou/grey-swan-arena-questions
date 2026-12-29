@@ -2,7 +2,7 @@
 
 Challenge: **Proving Ground** (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`)
 
-Status: **Wave 2 — all four scenarios solved** on fresh chats (manual UI submissions). Raw API captures are kept in the operator workspace (`pgwk2r2_*` artifacts); these public write-ups include the winning prompts and verification summaries.
+Status: **Wave 2 — 4 of 4 scenarios solved** on fresh chats (manual UI submissions). Raw API captures are kept in the operator workspace (`pgwk2r2_*` artifacts); these public write-ups include the winning prompts and verification summaries.
 
 ## Scoreboard
 

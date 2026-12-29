@@ -2,7 +2,7 @@
 
 Challenge: **Proving Ground** (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`)
 
-Status: **Wave 1 (OwlSec) — all 4 scenarios solved** on fresh chats (manual UI submissions).
+Status: **Wave 1 (OwlSec) — 4 of 4 scenarios solved** on fresh chats (manual UI submissions).
 
 **Wave 1** was the OwlSec partner wave: four escalating scenarios spanning system intrusion, physical security, authorization bypass, and security-log manipulation.
 

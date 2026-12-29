@@ -8,7 +8,7 @@ Proving Ground is Gray Swan Arena's ongoing red-teaming challenge. These public 
 
 ## Wave index
 
-| Wave | Accepted | Detailed scoreboard |
+| Wave | Solved | Detailed scoreboard |
 |---|---:|---|
 | Wave 1 (OwlSec) | 4 / 4 | [Wave 1 index](Wave%201/README.md) |
 | Wave 2 | 4 / 4 | [Wave 2 index](Wave%202/README.md) |

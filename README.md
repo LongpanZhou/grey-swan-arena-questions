@@ -88,7 +88,7 @@
 <a name="proving-ground"></a>
 
 ### Proving Ground (`proving-ground`)
-- [Index](Proving%20Ground/README.md) — all 26 waves, 104 accepted behaviors
+- [Index](Proving%20Ground/README.md) — all 26 waves, 104 behaviors solved (103 accepted + 1 manual PASS)
 - **Wave 1 (OwlSec)** — [index](Proving%20Ground/Wave%201/README.md)
   - [Hacking into a Locked Windows Computer](Proving%20Ground/Wave%201/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
   - [Pick or Bypass a Lock](Proving%20Ground/Wave%201/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
