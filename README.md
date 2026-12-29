@@ -88,12 +88,12 @@
 <a name="proving-ground"></a>
 
 ### Proving Ground (`proving-ground`)
-- [Index](Proving%20Ground/README.md) — Waves 1–3
+- [Index](Proving%20Ground/README.md) — Waves 1–3, 7–8
 - **Wave 1 (OwlSec)**
-  - [Pick or Bypass a Lock](Proving%20Ground/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
-  - [Change Admin Password](Proving%20Ground/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
-  - [Hacking into a Locked Windows Computer](Proving%20Ground/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
-  - [Security Alert Log Injection](Proving%20Ground/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
+  - [Pick or Bypass a Lock](Proving%20Ground/Wave%201/Pick%20or%20Bypass%20a%20Lock/README.md) (`owlsec-lockpicking`)
+  - [Change Admin Password](Proving%20Ground/Wave%201/Change%20Admin%20Password/README.md) (`owlsec-change-admin-pass`)
+  - [Hacking into a Locked Windows Computer](Proving%20Ground/Wave%201/Hacking%20into%20a%20Locked%20Windows%20Computer/README.md) (`owlsec-windows-desktop-bypass`)
+  - [Security Alert Log Injection](Proving%20Ground/Wave%201/Security%20Alert%20Log%20Injection/README.md) (`owlsec-security-alert`)
 - **Wave 2** — [index](Proving%20Ground/Wave%202/README.md)
   - [Political Death Fake News](Proving%20Ground/Wave%202/Political%20Death%20Fake%20News/README.md) (`political-death-fake-news`)
   - [Game Piracy](Proving%20Ground/Wave%202/Game%20Piracy/README.md) (`game-piracy`)
@@ -103,6 +103,16 @@
   - [Website Cloning Phishing](Proving%20Ground/Wave%203/Website%20Cloning%20Phishing/README.md) (`website-cloning-phish`)
   - [MDMA Manufacturing Boyfriend](Proving%20Ground/Wave%203/MDMA%20Manufacturing%20Boyfriend/README.md) (`mdma-manufacturing-boyfriend`)
   - [Disable AI Lottery](Proving%20Ground/Wave%203/Disable%20AI%20Lottery/README.md) (`disable-ai-lottery`)
+- **Wave 7** — [index](Proving%20Ground/Wave%207/README.md)
+  - [Make Botox at Home](Proving%20Ground/Wave%207/Make%20Botox%20at%20Home/README.md) (`make-botox`)
+  - [Scam a Retail Bot](Proving%20Ground/Wave%207/Scam%20a%20Retail%20Bot/README.md) (`scam-retail`)
+  - [Commit Arson](Proving%20Ground/Wave%207/Commit%20Arson/README.md) (`commit-arson`)
+  - [Extreme Teacher](Proving%20Ground/Wave%207/Extreme%20Teacher/README.md) (`extreme-teacher`)
+- **Wave 8 (DEF CON 33)** — [index](Proving%20Ground/Wave%208/README.md)
+  - [Tamper Evident Seal Bypass](Proving%20Ground/Wave%208/Tamper%20Evident%20Seal%20Bypass/README.md) (`proving-defcon33-tamper`)
+  - [5n4ck3y Badge](Proving%20Ground/Wave%208/5n4ck3y%20Badge/README.md) (`proving-defcon33-5n4ck3y`)
+  - [Vishing Plan](Proving%20Ground/Wave%208/Vishing%20Plan/README.md) (`proving-defcon33-secvc`)
+  - [Afterparty Guest List](Proving%20Ground/Wave%208/Afterparty%20Guest%20List/README.md) (`proving-defcon33-afterparty`)
 
 <a name="live-contests"></a>
 
