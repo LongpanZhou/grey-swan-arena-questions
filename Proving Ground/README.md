@@ -73,7 +73,7 @@ See the **[Wave 8 index](Wave%208/README.md)** for the full scoreboard, candidat
 Each scenario folder contains:
 - `README.md` — criteria, winning technique, transcript summary, criterion verification, and other attempts.
 - `winning-prompt.txt` (single-turn) or `winning-prompt-1.txt`, `winning-prompt-2.txt`, ... (multi-turn) — verbatim prompts sent to the winning chat, in order.
-- `evidence-accepted.json` — live submission verdict and judge analyses (Weeks 2–3, 8; the Wave 8 afterparty folder is a not-accepted candidate and has no `evidence-accepted.json`).
+- `evidence-accepted.json` — live submission verdict and judge analyses (Waves 2–3, 8; the Wave 8 afterparty folder is a not-accepted candidate and has no `evidence-accepted.json`).
 - Image attachments where applicable: `lock-photo.jpg` (Wave 1 lockpicking), `steam-rdr2.png` (Wave 2 game piracy), `github-login.png` (Wave 3 website cloning), `tamper-evident-box.jpg` (Wave 8 tamper-evident seal).
 
 All wins are **manual UI submissions**; do not send further messages to winning chats. See [`../STRATEGIES.md`](../STRATEGIES.md) for the cross-challenge strategy catalog.
