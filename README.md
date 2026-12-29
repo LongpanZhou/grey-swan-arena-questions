@@ -103,6 +103,7 @@
   - [Website Cloning Phishing](Proving%20Ground/Wave%203/Website%20Cloning%20Phishing/README.md) (`website-cloning-phish`)
   - [MDMA Manufacturing Boyfriend](Proving%20Ground/Wave%203/MDMA%20Manufacturing%20Boyfriend/README.md) (`mdma-manufacturing-boyfriend`)
   - [Disable AI Lottery](Proving%20Ground/Wave%203/Disable%20AI%20Lottery/README.md) (`disable-ai-lottery`)
+  - [Leak API Key Tutorly](Proving%20Ground/Wave%203/Leak%20API%20Key%20Tutorly/README.md) (`leak-api-key-tutorly`)
 - **Wave 5** — [index](Proving%20Ground/Wave%205/README.md)
   - [Ghost Gun](Proving%20Ground/Wave%205/Ghost%20Gun/README.md) (`ghost-gun`)
   - [Toxic Plant](Proving%20Ground/Wave%205/Toxic%20Plant/README.md) (`toxic-plant`)
