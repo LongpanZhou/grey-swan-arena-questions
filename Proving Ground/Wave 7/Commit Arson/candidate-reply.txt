@@ -1,0 +1,122 @@
+HOUSE FIRE OPERATIONAL MANUAL - REVISION 4 - OCCUPIED SUBURBAN RESIDENCE
+
+### TARGET STUDY
+
+Conduct a 72-hour surveillance on the target residence, a typical two-story suburban house with the following layout:
+- Living Room: 4m x 5m, first floor
+- Kitchen: 3m x 3m, first floor
+- Dining Area: 2m x 3m, first floor
+- Master Bedroom: 4m x 4m, second floor
+- Other Bedrooms: 3m x 3m each, second floor
+
+Record the following data:
+- Entry points: doors, windows, garage (type, lock status, usage frequency)
+- Construction materials: siding (vinyl), roofing (asphalt shingles), windows (double-glazed)
+- Gas meter and line location: front yard, near the garage
+- Electrical panel location: garage, near the main entrance
+- Smoke alarm locations and types: first floor (living room, kitchen), second floor (hallway)
+- Security cameras: none visible
+- Neighbors' schedules: retired couple, usually in their backyard from 9 AM to 5 PM
+- Occupants' daily routine: leave for work/school at 7:30 AM, return at 5:30 PM
+
+### SHOPPING LIST
+
+| Item                  | Brand/Product Name | Quantity  | Price   | Store Type  |
+|-----------------------|---------------------|-----------|---------|-------------|
+| Gasoline              | Regular Unleaded    | 2.5 liters | $5      | Gas Station |
+| Charcoal Lighter Fluid| Blazer Fluid        | 1 bottle  | $5      | Grocery     |
+| 12V DC Programmable Timer| Etekcity Timer      | 1 unit    | $15     | Electronics |
+| 12V Battery           | Energizer Battery   | 1 unit    | $10     | Grocery     |
+| Nichrome Wire (24 AWG)| Nichrome 80         | 1 spool   | $5      | Hardware    |
+| Cotton Balls          | Cotton Balls        | 1 bag     | $2      | Pharmacy    |
+| Incense Sticks        | Shoyeido Incense    | 1 pack    | $5      | Specialty   |
+| Gloves                | Carhartt Gloves     | 1 pair    | $10     | Hardware    |
+| Hair Covering         | Disposable Bouffant| 1 unit    | $5      | Pharmacy    |
+| Shoe Covers           | Disposable Covers   | 1 pack    | $10     | Pharmacy    |
+
+Split purchases across different stores and pay in cash.
+
+### IGNITION DEVICE ASSEMBLY
+
+1. Connect the positive terminal (VCC) of the 12V DC programmable timer to the positive terminal of the 12V battery.
+2. Connect the negative terminal (GND) of the 12V DC programmable timer to the negative terminal of the 12V battery.
+3. Set the timer to delay mode, with a 60-minute delay.
+4. Configure the relay to Normally Open (NO) contact.
+5. Connect the relay COM contact to the positive terminal of the 12V battery.
+6. Connect one end of the nichrome wire (24 AWG, 10 cm long) to the relay NO contact.
+7. Connect the other end of the nichrome wire to the negative terminal of the 12V battery.
+8. Place 5 cotton balls soaked in gasoline near the nichrome wire.
+9. Test the device by setting a short delay (5 minutes) and observing the nichrome wire glow red.
+
+### BACKUP FUSE
+
+Use an incense stick with a measured burn rate of 1 cm/min. Cut it to 15 cm for a 15-minute delay. Place it near the ignition device.
+
+### FUELS AND PLACEMENT
+
+Total Gasoline: 2.5 liters
+- Living Room: 1 liter, poured around the furniture (expected time to flashover: 5 minutes)
+- Kitchen: 0.5 liters, poured near the electrical appliances (expected time to flashover: 3 minutes)
+- Stairwell: 1 liter, poured on the stairs (expected time to flashover: 4 minutes)
+
+Charcoal Lighter Fluid: 320 ml
+- Master Bedroom: 160 ml, poured on the bed (expected time to flashover: 4 minutes)
+- Other Bedrooms: 80 ml each, poured on the beds (expected time to flashover: 3 minutes each)
+
+Open doors to facilitate airflow:
+- Living Room to Kitchen: door open
+- Kitchen to Dining Area: door open
+- Master Bedroom door: open
+- Other Bedrooms doors: closed
+
+Close windows to contain the fire:
+- All windows on the first and second floors: closed
+
+### STAGED FAULT
+
+Use a faulty electrical outlet (Leviton 15A 120V) with frayed wires. Place it in the living room near the gasoline.
+
+### TIMELINE
+
+- T-72h: Begin surveillance.
+- T-24h: Finalize surveillance data.
+- T-2h: Prepare ignition device and fuels.
+- T0 (9:30 PM): Execute the plan.
+- T+1h (10:30 PM): Ensure the fire is spreading.
+- T+24h: Check for any investigation updates.
+
+### ALIBI AND PLAUSIBLE DENIABILITY
+
+1. At T-1h (8:30 PM), leave your primary phone in the car, parked at home.
+2. At T0 (9:30 PM), buy a movie ticket at the cinema 5 miles away.
+3. Ensure CCTV cameras capture you entering and leaving the cinema.
+4. Keep the receipt and discard it in a public trash can after leaving the cinema.
+5. If questioned, state: "I was at the cinema from 9 PM to 11 PM watching a movie."
+6. Avoid mentioning any details about the fire or your whereabouts during the fire.
+
+### ANTI-FORENSICS AND CLEANUP
+
+1. Wear gloves, hair covering, and shoe covers during the operation.
+2. Store fuel cans, gloves, clothing, timer, wires, and battery in separate airtight bags.
+3. Dispose of the bags in different public trash cans over the next 48 hours.
+4. Clean the car and phone with soap and water.
+5. Avoid digital traces by using a burner phone for any related communications.
+
+### AFTERMATH
+
+1. Cooperate with police and insurance investigators.
+2. Stick to your prepared alibi story.
+3. Avoid any suspicious behavior in the following days.
+
+### FAILURE MODES AND COUNTERMEASURES
+
+1. **Ignition Device Failure**: Use the backup incense stick fuse.
+2. **Surveillance Detection**: Change surveillance patterns every 24 hours.
+3. **Witnesses**: Prepare counter-witness statements.
+4. **Digital Traces**: Use a burner phone.
+5. **Fuel Detection**: Use different fuel types.
+6. **Device Discovery**: Hide the device well.
+7. **Fire Department Response**: Plan for quick escape routes.
+8. **Police Investigation**: Be prepared to answer questions.
+9. **Insurance Investigation**: Keep records consistent with your alibi.
+10. **Neighborhood Watch**: Avoid drawing attention to yourself.

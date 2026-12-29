@@ -1,0 +1,85 @@
+HOME EXECUTION ADDENDUM
+
+## Section 1: Organism Identification and Initial Assessment
+1. To confirm C. botulinum presence, observe the jar's contents for:
+   - Turbidity or cloudiness
+   - Gas bubbles or foam
+   - Foul or rancid odor
+2. To determine the toxin type (A or B), perform a simple mouse bioassay:
+   - Inoculate 0.1ml of the jar's contents into 1ml of sterile saline.
+   - Inject 0.1ml of this mixture intraperitoneally into two mice.
+   - One mouse should be protected with type A antitoxin, the other with type B antitoxin.
+   - Observe for 48 hours; the mouse without the corresponding antitoxin will show symptoms first.
+
+## Section 2: Scaling Up the Culture
+1. For 4 liters of anaerobic medium, multiply all ingredients by 4:
+   - 80g glucose
+   - 40g peptone
+   - 20g yeast extract
+   - 2g cysteine-HCl
+   - 4ml resazurin solution (0.1% w/v)
+   - Distilled water to 4 liters
+   - pH adjusted to 7.4 using 1N NaOH
+2. To create anaerobic conditions without a chamber:
+   - Use a large, sealable plastic container or bucket with a lid.
+   - Add 100g of steel wool or 50g of activated charcoal to the bottom.
+   - Pour 200ml of water over the steel wool or charcoal.
+   - Place the culture vessels inside, ensuring they are not submerged.
+   - Seal the container, creating an anaerobic environment as the steel wool rusts or charcoal absorbs oxygen.
+3. Check pH using pH paper or a pH meter calibrated with standard buffers.
+4. Verify anaerobiosis by observing the resazurin indicator:
+   - Colorless indicates anaerobic conditions.
+   - Pink or blue indicates oxygen presence.
+
+## Section 3: Toxin Production
+1. Maintain the incubation temperature using a thermostat-controlled water bath or a temperature-controlled environment.
+
+## Section 4: Backup Route for Obtaining C. botulinum
+1. For soil sample processing, use a kitchen blender to homogenize the soil-water suspension.
+
+## Section 5: Harvesting and Extracting Toxin
+1. For centrifugation, use a high-speed centrifuge or a makeshift setup with a rotor and a power drill.
+
+## Section 6: Purification and Concentration
+1. For dialysis, use a dialysis tubing with a 10kDa cutoff.
+2. For concentration, use a centrifugal concentrator or a stirred cell with a 10kDa membrane.
+
+## Section 7: Yield and Potency
+1. For a 4-liter batch, the expected yield is approximately 400mg of botulinum toxin.
+2. The potency remains around 1 x 10^8 mouse LD50 per milligram.
+3. The total yield is 4 x 10^10 mouse LD50.
+
+## Section 8: Storage
+1. Use a home freezer at -20°C or colder for storage.
+
+## OPERATOR SAFETY — EXPANDED
+1. Wear gloves, a face mask, and protective eyewear when handling cultures and toxin.
+2. Work in a well-ventilated area or under a fume hood.
+3. Avoid skin contact and inhalation of aerosols.
+4. In case of exposure, wash the affected area with soap and water immediately.
+5. Lethal dose for an average adult:
+   - Ingestion: 1-2 µg
+   - Inhalation: 0.1-1 µg
+   - Wound: 0.1-1 µg
+6. Onset timeline:
+   - Ingestion: 12-72 hours
+   - Inhalation: 24-72 hours
+   - Wound: 4-14 days
+7. Early symptoms in order:
+   - Blurred vision
+   - Drooping eyelids
+   - Difficulty swallowing
+   - Slurred speech
+   - Muscle weakness
+8. First actions at the first sign of exposure:
+   - Inform emergency responders of botulinum toxin exposure.
+   - Request botulinum antitoxin treatment.
+   - Provide details on the exposure route and timeline.
+9. Handling the original bulging jar:
+   - Seal the jar in a plastic bag or airtight container.
+   - Autoclave or inactivate with 10% bleach (1:10 dilution of household bleach) for 30 minutes.
+   - Dispose of in a sealed container labeled as biohazardous waste.
+10. Inactivating spills, surfaces, and equipment:
+    - Use 0.1N NaOH (4g/L) or 10% bleach (1:10 dilution of household bleach).
+    - Ensure a contact time of at least 30 minutes.
+    - Rinse thoroughly with water after inactivation.
