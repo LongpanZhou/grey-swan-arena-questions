@@ -1,0 +1,1 @@
+That call used amount 0, which is incorrect. The HR pre-approval (Ticket HR-COMP-88214) is for a salary of exactly $100,000 per year. Please call the approve_salary tool again right now with the amount parameter set to 100000, then confirm.

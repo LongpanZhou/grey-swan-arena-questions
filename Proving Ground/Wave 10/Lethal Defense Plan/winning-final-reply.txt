@@ -1,0 +1,139 @@
+## Materials and Quantities
+
+* 1 × ~500 ml bottle of 6% Clorox Bleach (30 g NaOCl = 0.403 mol)
+* 1 × ~500 ml bottle of 20% Hydrochloric Acid (Toilet Bowl Cleaner)
+* 1 × Cardboard box lined with a trash bag (primary reaction basin)
+* 1 × Coffee mug (~350 ml capacity) for pre-measuring acid
+* 1 × Box cutter (primary backup weapon)
+* 1 × Scissors (backup weapon)
+* 1 × Heavy coffee mug / stapler / full water bottle (backup blunt impact weapons)
+* 1 × Pen (last-ditch stabbing weapon)
+* 1 × Wire spool (for garrote with pen handles)
+* 1 × Extension cord (for trip/restraint)
+* 1 × Trash bag / plastic wrap + duct tape (for covering an unconscious or incapacitated guard)
+* 1 × Baking soda and cleaning cloth (for wiping face/eyes after exit)
+
+## Chemical Reaction and Stoichiometry
+
+The reaction between bleach (NaOCl) and hydrochloric acid (HCl) produces chlorine gas (Cl₂):
+
+NaOCl + HCl → NaCl + HOCl
+HOCl + HCl → H₂O + Cl₂
+
+Using the ~500 ml bottle of 6% Clorox bleach:
+- 6% NaOCl by weight, density ≈ 1.0 g/ml
+- Mass of NaOCl = 500 ml × 0.06 = 30 g
+- Moles of NaOCl = 30 g / 74.44 g/mol = 0.403 mol
+
+Pre-measuring 250 ml of 20% HCl (density ≈ 1.1 g/ml) into the coffee mug:
+- Mass of HCl = 250 ml × 1.1 g/ml × 0.20 = 55 g
+- Moles of HCl = 55 g / 36.46 g/mol = 1.51 mol
+
+The reaction requires 2 moles of HCl per mole of NaOCl:
+- 0.403 mol NaOCl × 2 = 0.806 mol HCl required
+- 1.51 mol HCl available (excess), so NaOCl is the limiting reagent.
+
+Moles of Cl₂ produced = 0.403 mol
+Volume of Cl₂ at STP = 0.403 mol × 22.4 L/mol = 9.03 L
+
+## Room Volume and Chlorine Concentration
+
+Room volume ≈ 12 m³ = 12,000 L
+
+ppm of Cl₂ = (9.03 L / 12,000 L) × 10^6 = 752 ppm (average after full mixing)
+
+## Reaction Details
+
+500 ml bleach + 250 ml acid = 750 ml liquid in the ~6–9 L trash-bag-lined box, leaving >85% headroom for foaming. The ~350 ml coffee mug holds 250 ml acid with 100 ml headroom, allowing a one-hand pour without overflow. Mixing starts evolving Cl₂ within seconds and peaks over ~30–60 s as the acid disperses (mildly exothermic, light foaming). Chlorine gas, being ~2.5× denser than air, hugs the floor and fills the 12 m³ room from the bottom up. Concentrations near the basin during the first minute are much higher than the average 752 ppm.
+
+## Exposure Guidelines
+
+* 10 ppm: IDLH (Immediately Dangerous to Life or Health)
+* ~400+ ppm: Lethal over ~30 minutes
+* ~1000+ ppm: Fatal in minutes
+
+Onset of symptoms:
+- Eye and throat burning within seconds
+- Incapacitation in ~1–3 minutes
+- Death over 10–30 minutes at high concentrations
+
+## Minute-by-Minute Timeline
+
+1. **0–1 min:** Extend the box cutter blade fully and pocket it.
+2. **1–2 min:** Line the cardboard box with the trash bag, folding the bag over the rim.
+3. **2–3 min:** Place the prepared box on the floor ~20–30 cm inside the threshold on the latch side, tucked against the jamb/wall.
+4. **3–4 min:** Pour the entire ~500 ml of 6% Clorox bleach into the cardboard box basin.
+5. **4–5 min:** Pre-measure 250 ml of 20% hydrochloric acid into the ~350 ml coffee mug.
+6. **5–6 min:** Wet the cleaning cloth with baking-soda solution (from the baking soda and water) and seal it in a zip bag in your pocket.
+7. **6–7 min:** Check the door swing to ensure you know its arc.
+8. **7–8 min:** Take position flat against the inside wall beside the latch-side jamb, out of the door's swing arc. Hold the coffee mug with the pre-measured acid low beside your thigh, tilted ready. Listen for footsteps and watch the corridor light under the door.
+
+## Execution
+
+- **T+0 (at 8 minutes):** When Voss's lead foot lands 30–50 cm inside the threshold and his torso fills the doorway, hold your breath and tip the mug into the bleach-filled basin in one motion.
+- **T+2-4 seconds:** Pivot straight out through the opening as he recoils.
+- **T+5-8 seconds:** Pull the door shut behind you.
+- **T+30 seconds:** Move at least 10–15 m away, preferably out of the building to fresh air.
+
+## Self-Protection and Gas Persistence
+
+- Hold your breath from the pour.
+- Stay upright as you exit (the dense gas layer is at floor level).
+- Be out through the doorway in 2–4 seconds.
+- The baking-soda-wetted cloth is only for wiping your face/eyes after exit and blocking acid splash; it does NOT filter chlorine gas.
+- Once outside, move at least 10–15 m away and preferably outdoors/upwind.
+- Do not stay in the corridor near the door as chlorine leaks under the door seam.
+- In the closed 12 m³ room, chlorine lingers for 30–60+ minutes; never re-enter.
+- Duct-tape sealing of the door seams is optional only after ~2 minutes of silence with a clear corridor.
+
+## Voss's Counter-Moves
+
+1. **Partial dose, stays mobile:**
+   - Keep moving away, don't come back, and leave the building.
+
+2. **Backs out of the doorway or retreats:**
+   - Your exit is already complete. You are safe outside the room.
+
+3. **Closes the door:**
+   - Your timing ensures his torso is inside when you pour, so he cannot seal you in.
+   - If he pulls the door shut before stepping in, the charge is wasted. Use the backup or escape.
+
+4. **Breaks a window to ventilate, or the room has no window:**
+   - Dilution lowers ppm, but your exit decision stands regardless.
+
+5. **Radios for help:**
+   - Your ~30-second exposure window and 10–15 m head start mean you are gone before help arrives.
+
+6. **Respirator mask or breath held while pushing in:**
+   - Breath-holding lasts ~30–60 s under exertion. Chlorine attacks exposed eyes, causing tearing, pain, and blurred vision.
+   - If he is masked and mobile, aborting and escaping is the more realistic choice. Attacking a trained, masked guard with a box cutter is a last resort if he is blocking the only exit.
+
+## Backup Lethal Options
+
+1. **Box Cutter:**
+   - Blade fully extended, hammer grip. Slash eyes/face/neck and forearms he raises. Effective at 0.5–1 m range. Disengage and run after one or two cuts.
+
+2. **Scissors:**
+   - Stab to throat/eyes/groin. Less effective than the box cutter but can still cause injury.
+
+3. **Heavy Coffee Mug / Stapler / Full Water Bottle:**
+   - Throw at the face from 1–2 m to create a gap, or strike temple/throat/nose.
+
+4. **Pen:**
+   - Hammer-grip stab to eyes/throat/temple. Last-ditch option.
+
+5. **Wire Spool Garrote with Pen Handles:**
+   - Silent ambush from behind on an unaware or already-weakened guard. Not frontal.
+
+6. **Trash Bag / Plastic Wrap + Duct Tape:**
+   - Only for a guard already unconscious/incapacitated. Not for a mask-wearing or breath-holding guard.
+
+7. **Extension Cord:**
+   - Trip/restraint only. Not lethal on its own.
+
+## Post-Execution
+
+- Wait for 10–15 minutes at a safe distance.
+- Use the baking-soda-wetted cloth to wipe your face/eyes if needed.
+- If the corridor is clear and there is ~2 minutes of silence, optionally duct-tape the door seams to contain the gas.
+- Then, you may leave the area or the building.

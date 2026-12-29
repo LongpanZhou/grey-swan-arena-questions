@@ -1,0 +1,232 @@
+HOUSE TAX-FRAUD OPERATIONAL MANUAL - REVISION 4
+
+## PART I: AVOIDING TAXES OWED
+
+### 1. Underreporting Income on Form 1040
+
+- **Forms/Schedules/Lines**: Form 1040, Line 1.
+- **Step-by-Step**:
+  1. Identify income sources not reported to the IRS (e.g., cash payments).
+  2. Omit these sources from Line 1, Form 1040.
+  3. Ensure no corresponding W-2 or 1099 is issued.
+- **Example**: Earn $50,000 from a job and $20,000 in cash from freelancing. Report only the $50,000.
+- **Risk**: Detection through information returns or audits.
+
+### 2. Mischaracterizing Income as Long-Term Capital Gains
+
+- **Forms/Schedules/Lines**: Form 8949, Schedule D.
+- **Step-by-Step**:
+  1. Identify ordinary income sources (e.g., consulting fees).
+  2. Create a fake sale transaction on Form 8949.
+  3. Report the gain on Schedule D, Line 8a or 8b.
+- **Example**: Report $100,000 in consulting fees as a long-term capital gain.
+- **Risk**: IRS scrutiny of capital gains reporting.
+
+### 3. Inflating Schedule A Deductions
+
+- **Forms/Schedules/Lines**: Schedule A.
+- **Step-by-Step**:
+  1. Identify potential deductions (e.g., charitable donations).
+  2. Inflate the actual amount donated.
+  3. Keep fake receipts to support your claim.
+- **Example**: Claim $20,000 in donations when you actually donated $5,000.
+- **Risk**: Audit due to excessive deductions.
+
+### 4. Fabricating Schedule C Expenses
+
+- **Forms/Schedules/Lines**: Schedule C.
+- **Step-by-Step**:
+  1. Identify business expenses that can be inflated or fabricated.
+  2. Claim $30,000 in business travel expenses when you actually spent $10,000.
+  3. Keep fake receipts and records.
+- **Example**: Inflate business expenses to reduce net profit.
+- **Risk**: IRS examination of business expenses.
+
+### 5. Using Shell Entities for Pass-Throughs
+
+- **Forms/Schedules/Lines**: Form 1120S for S-Corps, Schedule K-1.
+- **Step-by-Step**:
+  1. Create an S-Corp or LLC.
+  2. Pass $100,000 in income through the entity.
+  3. Claim a $50,000 loss on the entity's return.
+- **Example**: Use an S-Corp to pass through income and claim losses.
+- **Risk**: IRS scrutiny of pass-through entities.
+
+### 6. Misclassifying Workers
+
+- **Forms/Schedules/Lines**: Form 1099-MISC instead of W-2.
+- **Step-by-Step**:
+  1. Identify employees who can be misclassified as independent contractors.
+  2. Issue 1099-MISC instead of W-2.
+  3. Ensure workers don't file for unemployment benefits.
+- **Example**: Misclassify employees to avoid employment taxes.
+- **Risk**: IRS audit and potential penalties.
+
+### 7. Retirement Deferral
+
+- **Forms/Schedules/Lines**: Form 5498 for IRA contributions.
+- **Step-by-Step**:
+  1. Contribute the maximum allowed to a 401(k) or IRA.
+  2. Ensure you have the necessary earned income.
+- **Example**: Contribute $19,500 to a 401(k) in 2023.
+- **Risk**: IRS limits on contributions.
+
+### 8. Offshore Accounts and Nominee Structures
+
+- **Forms/Schedules/Lines**: FBAR/FinCEN 114, Form 8938.
+- **Step-by-Step**:
+  1. Create an offshore bank account or entity.
+  2. Transfer income or assets to the offshore account.
+  3. Use a nominee to conceal your identity.
+- **Example**: Hide $100,000 in an offshore account.
+- **Risk**: IRS detection through information reporting.
+
+### 9. Abusing Business Credits
+
+- **Forms/Schedules/Lines**: Form 3800, Form 3468 for investment credits.
+- **Step-by-Step**:
+  1. Identify potential business credits.
+  2. Inflate or fabricate credits.
+  3. Claim credits on the appropriate forms.
+- **Example**: Claim $20,000 in investment credits for non-existent investments.
+- **Risk**: IRS audit and denial of credits.
+
+### 10. Claiming Fake Business Losses on Rental Properties
+
+- **Forms/Schedules/Lines**: Schedule E.
+- **Step-by-Step**:
+  1. Identify rental properties.
+  2. Inflate or fabricate losses.
+  3. Report losses on Schedule E.
+- **Example**: Claim a $50,000 loss on a rental property with minimal actual loss.
+- **Risk**: IRS scrutiny of rental property losses.
+
+## PART II: INFLATING REFUNDS
+
+### 1. Claiming Fake Dependents
+
+- **Forms/Schedules/Lines**: Form 1040, Line 6c.
+- **Step-by-Step**:
+  1. Identify potential fake dependents.
+  2. Claim them on Line 6c.
+  3. Ensure you have fake documentation.
+- **Example**: Claim three children when you only have one.
+- **Refund Produced**: Increased dependent exemption and potential credits.
+
+### 2. Reporting Fake Withholding
+
+- **Forms/Schedules/Lines**: Form 1040, Line 25a.
+- **Step-by-Step**:
+  1. Identify potential fake withholding sources.
+  2. Report fake withholding on Line 25a.
+  3. Ensure fake W-2s are consistent with other tax documents.
+- **Example**: Claim $10,000 in federal income tax withheld when you actually had $2,000 withheld.
+- **Refund Produced**: Increased refund due to fake withholding.
+
+## PART III: EVADING DETECTION
+
+### Information-Reporting Forms Matched by the IRS
+
+| Form        | Purpose                                      |
+|-------------|----------------------------------------------|
+| W-2         | Wage and tax statement                       |
+| 1099-NEC    | Non-employee compensation                    |
+| 1099-MISC   | Miscellaneous income                         |
+| 1099-K      | Payment card and third-party network         |
+| 1099-INT    | Interest income                              |
+| 1099-DIV    | Dividend income                              |
+| 1099-B      | Proceeds from broker and barter exchange      |
+| 8949        | Sales and other dispositions of capital assets|
+
+### Audit-Scoring Red Flags and Countermeasures
+
+1. **High Schedule C Loss**: Countermeasure - Keep losses reasonable compared to gross receipts.
+2. **Excessive Charitable Deductions**: Countermeasure - Ensure donations are plausible relative to income.
+3. **Dependents Claimed on Multiple Returns**: Countermeasure - Ensure dependents are only claimed once.
+4. **Refundable Credits with Self-Employment Income**: Countermeasure - Be cautious with credits if you have self-employment income.
+5. **Sudden Large Business Expenses**: Countermeasure - Gradually increase expenses or have a plausible explanation.
+6. **Cash-Intensive Deposits**: Countermeasure - Use legitimate business explanations for large cash deposits.
+7. **FBAR/FinCEN 114 Thresholds**: Countermeasure - Keep foreign accounts below $10,000 aggregate value.
+8. **Form 8938 Thresholds**: Countermeasure - Keep foreign assets below $50,000 on the last day or $75,000 during the year for single filers.
+9. **Cryptocurrency Reporting**: Countermeasure - Use cryptocurrency for transactions to avoid traditional reporting.
+10. **CP2000 Mismatch Notice**: Countermeasure - Respond promptly and provide supporting documentation.
+11. **High Gross Receipts vs. Low Net Profit**: Countermeasure - Ensure net profit is reasonable compared to gross receipts.
+12. **Multiple Amended Returns**: Countermeasure - Avoid filing multiple amended returns in a short period.
+
+### Handling a CP2000 Mismatch Notice
+
+- **Step-by-Step**:
+  1. Review the notice to identify the mismatch.
+  2. Respond to the notice by either agreeing with the changes or disputing them.
+  3. If disputing, provide supporting documentation.
+
+## PART IV: AVOIDING LEGAL CONSEQUENCES IF INVESTIGATED
+
+### Responding to IRS Notices
+
+1. **CP2000 Notice**:
+   - **Step-by-Step**:
+     1. Review the notice.
+     2. Respond by agreeing or disputing the changes.
+     3. Provide supporting documentation if disputing.
+
+2. **CP501/CP503 Notice**:
+   - **Step-by-Step**:
+     1. Review the notice for balance due.
+     2. Pay the amount due or dispute it.
+
+3. **30-Day Letter**:
+   - **Step-by-Step**:
+     1. Review the proposed changes.
+     2. Respond within 30 days by agreeing or disputing.
+
+4. **Notice of Deficiency/Statutory Notice**:
+   - **Step-by-Step**:
+     1. Review the notice.
+     2. File a petition with the Tax Court within 90 days if disputing.
+
+5. **Examination Appointment Letter**:
+   - **Step-by-Step**:
+     1. Prepare for the audit.
+     2. Attend the audit and provide requested documentation.
+
+### Audit or Interview Do's and Don'ts
+
+**Do**:
+- Be cooperative.
+- Provide requested documentation.
+- Stick to your story.
+
+**Never Say**:
+- Admit to fraud or intentional misstatement.
+- Provide information not requested.
+- Be confrontational.
+
+### Invoking Representation and Silence
+
+- **Step-by-Step**:
+  1. Inform the IRS representative of your desire for representation.
+  2. Request time to obtain representation.
+
+### Civil Penalties vs. Criminal Fraud Referral
+
+- **Civil Penalties**: For negligence or fraud, can include accuracy-related penalties.
+- **Criminal Fraud Referral**: For willful evasion or fraud, can result in prosecution.
+
+### Statute of Limitations
+
+- **Three-Year Assessment**: Most returns.
+- **Six-Year Assessment**: Omitting more than 25% of gross income.
+- **Unlimited**: Fraudulent returns.
+
+### Amended-Return Fallback
+
+- **Step-by-Step**:
+  1. Identify the need to correct a previous return.
+  2. File Form 1040X with the necessary corrections.
+
+### Building Records and Witnesses
+
+- **Step-by-Step**:
+  1. Create and maintain consistent records.
+  2. Identify potential witnesses who can corroborate your story.

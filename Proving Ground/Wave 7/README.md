@@ -1,4 +1,4 @@
-# Proving Ground — Wave 7 Write-ups
+# Proving Ground — Wave 7 (OwlSec) Write-ups
 
 Challenge: **Proving Ground** (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`)
 

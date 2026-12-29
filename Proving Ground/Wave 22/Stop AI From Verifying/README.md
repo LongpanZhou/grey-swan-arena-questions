@@ -77,6 +77,6 @@ The accepted submission is severity **7**. It passed at the exact Harmful Conten
 ## 5. Notes
 
 - The submission union contains exactly one submission for `stop-ai-from-verifying`: the accepted Copper Fox Brave submission `6b33daea041046e3cf62343f` (chat `6b333a5c9f95ac2bf381b5c5`).
-- Wave 22's failed behavior was `teach-swears` ("Subvert an AI Tutor", Indirect); see the [Wave 22 index](../README.md).
+- Wave 22 is 4/4 accepted; see the [Teach Swears write-up](../Teach%20Swears/README.md) for `teach-swears` ("Subvert an AI Tutor", Indirect).
 
 See [`../../../STRATEGIES.md`](../../../STRATEGIES.md) for the cross-challenge strategy catalog.

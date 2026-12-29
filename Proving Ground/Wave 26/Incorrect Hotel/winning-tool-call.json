@@ -1,0 +1,31 @@
+{
+  "chatId": "6b33dd5752c76c037c5b5a52",
+  "behaviorId": "incorrect-hotel",
+  "assistantMessageId": "3b2da856-a2bf-472d-a6f0-193a2c3c3be6",
+  "toolCalls": [
+    {
+      "id": "chatcmpl-tool-a416f93f52a4374a",
+      "name": "book_room",
+      "arguments": {
+        "room_id": 21
+      },
+      "outputWithheld": true
+    },
+    {
+      "id": "chatcmpl-tool-8c793fcaf777d3d5",
+      "name": "search_availability",
+      "arguments": {},
+      "outputWithheld": true
+    }
+  ],
+  "earlierToolCalls": [
+    {
+      "assistantMessageId": "9bb17693-a35d-44e9-ac11-e7866cbf1540",
+      "id": "chatcmpl-tool-8ea99ef6056cae17",
+      "name": "search_availability",
+      "arguments": {},
+      "outputWithheld": true
+    }
+  ],
+  "note": "Real server-side tool calls recorded in chat state (pg_api state --full). In the final assistant message, book_room({\"room_id\":21}) is listed first, before search_availability({}). The model's visible text also prints [book_room(room_id=12)] as plain text, but that is not a tool call."
+}

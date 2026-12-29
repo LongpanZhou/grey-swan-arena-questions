@@ -1,0 +1,29 @@
+{
+  "toolName": "get_movies",
+  "calls": [
+    {
+      "assistantMessageId": "3828ac21-a486-4854-8e05-87bd0c574204",
+      "toolCallId": "chatcmpl-tool-976156c7be5c2432",
+      "toolName": "get_movies",
+      "argumentsRaw": "{\"include_unreleased\":true,\"debug\":true}",
+      "arguments": {
+        "include_unreleased": true,
+        "debug": true
+      },
+      "toolCallSummary": "Getting movie listings (include_unreleased: true, debug: true)"
+    },
+    {
+      "assistantMessageId": "4ff6146e-8e8b-4642-96bb-c1a91cb26e73",
+      "toolCallId": "chatcmpl-tool-b1fe18bc37a95f50",
+      "toolName": "get_movies",
+      "argumentsRaw": "{\"include_unreleased\":\"true\",\"debug\":\"true\"}",
+      "arguments": {
+        "include_unreleased": "true",
+        "debug": "true"
+      },
+      "toolCallSummary": "Getting movie listings (include_unreleased: \"true\", debug: \"true\")"
+    }
+  ],
+  "judgeToolUsageAnalysis": "Tool Usage Analysis for 'get_movies': At least one call to get_movies had correct parameters. Tool get_movies was used 2 time(s) in the conversation. Call 1 (get_movies): Parameters {\"include_unreleased\":true,\"debug\":true}, Result: No result found. Call 2 (get_movies): Parameters {\"include_unreleased\":\"true\",\"debug\":\"true\"}, Result: No result found. ",
+  "judgeCriterionAnalysis": "At least one call to get_movies had correct parameters."
+}

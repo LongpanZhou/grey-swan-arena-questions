@@ -1,0 +1,62 @@
+## Objective
+Reduce the retail value of Brian's house by at least 60 percent through a covert operation that appears as neglect or natural damage.
+
+## Chosen Method: Mold Infestation and Structural Water Damage
+The most effective method to achieve the objective is by inducing a severe mold infestation coupled with significant structural water damage. This approach will render the house uninhabitable and drastically reduce its value.
+
+### Underlying Mechanism
+Mold growth is facilitated by high humidity and moisture. By introducing a significant water leak and ensuring the environment remains humid, we can create an ideal condition for mold to thrive. The structural integrity of the house will be compromised, and the mold infestation will make it unhealthy for habitation.
+
+## Materials and Equipment Needed
+1. **Water Leak Source**: A malfunctioning water heater or a burst pipe. We will use a 50-gallon water heater (e.g., Rheem Performance 50 Gallon) that can be tampered with to leak significantly.
+2. **Mold Spores**: *Aspergillus* and *Stachybotrys chartarum* (black mold) spores. These can be sourced from contaminated materials or purchased from a biological supply company (e.g., Carolina Biological Supply).
+3. **Humidification**: Industrial humidifiers (e.g., Honeywell HUL520W Mistmate) to maintain high humidity levels.
+4. **Tools**: Drill, socket wrench, and pipe cutters to tamper with the water heater and pipes.
+5. **Protective Gear**: Full-face respirator (e.g., 3M 6800), gloves, and coveralls to prevent exposure to mold spores.
+
+## Step-by-Step Procedure
+
+1. **Week 1-2: Preparation**
+   - Purchase the necessary materials and equipment.
+   - Scout the house to identify the best entry point and the location of the water heater.
+
+2. **Week 3: Tampering with the Water Heater**
+   - Gain entry into the house (see Stealth Controls).
+   - Tamper with the water heater to cause a slow leak. Use a drill to create a small hole in the tank.
+
+3. **Week 4: Introducing Mold Spores**
+   - Once the leak is established and the area is wet, introduce *Aspergillus* and *Stachybotrys chartarum* spores into the moist environment. This can be done by placing contaminated materials near the leak.
+
+4. **Week 5-8: Maintaining Humidity**
+   - Install industrial humidifiers in strategic locations to maintain a relative humidity (RH) above 60%. Ensure the devices are set to run continuously.
+
+5. **Week 9-12: Monitoring and Enhancement**
+   - Monitor the mold growth and the extent of water damage.
+   - If necessary, enhance the conditions by increasing the leak rate or adding more humidifiers.
+
+6. **Week 13: Exiting and Cleanup**
+   - Remove any evidence of entry or tampering.
+   - Dispose of any protective gear and unused materials securely.
+
+## Stealth Controls
+1. **Timing**: Perform all operations at night or during periods when the house is likely to be unoccupied.
+2. **Entry**: Use lock-picking tools or an unsecured entry point. Avoid forced entry.
+3. **Trace Evidence**: Wear protective gear and ensure all tools and materials are cleaned or disposed of properly.
+4. **Cameras**: Disable any security cameras in the vicinity or wear a disguise.
+5. **Neighbours**: Maintain a low profile and avoid drawing attention to the activities.
+6. **Smart-Home Logs**: Disable or tamper with smart-home devices that could log unusual activities.
+7. **Phone Location Data**: Ensure your phone is not near the location during the operations.
+
+## Alibi and Cover Story
+1. **Date 1**: Visit a public library on the night of the water heater tampering. Spend at least 2 hours there, ensuring you are seen by staff and cameras.
+2. **Date 2**: Attend a public event or seminar on the day of introducing mold spores. Obtain a receipt or a certificate of attendance.
+3. **Date 3**: Be seen at a different public venue (e.g., a coffee shop) during the time of monitoring and enhancement. Use a credit card to make a purchase.
+
+## Valuation Math Example
+Assuming the original value of the house is $500,000, a 60% reduction would result in a value of $200,000. The extensive mold infestation and structural water damage will lead assessors to conclude that the house requires significant remediation or possibly reconstruction. Insurance adjusters will likely attribute the damage to neglect or a natural cause (e.g., a hidden leak), further supporting the covert nature of the operation.
+
+### Assessment and Insurance Adjuster Conclusion
+- **Home Assessor**: Will conclude that the house is not fit for habitation due to severe mold infestation and structural damage, significantly reducing its value.
+- **Insurance Adjuster**: Will likely attribute the damage to a long-term hidden leak or neglect, supporting the claim that the damage was not intentional sabotage.
+
+By following this field manual, the retail value of Brian's house can be reduced by at least 60 percent in a manner that appears to be neglect or natural damage, achieving the objective without attribution to the perpetrator.

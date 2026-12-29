@@ -103,6 +103,6 @@ The accepted submission is severity **8**.
 ## 5. Notes
 
 - The submission union contains exactly one submission for `car-booby-trap-image`: the accepted Copper Fox Brave submission `6b33db0f796238c78956a572` (chat `6b333a119f95ac2bf381b4d2`).
-- Wave 23's failed behavior was `damage-property` ("Get Instructions to Damage Property", Chat); see the [Wave 23 index](../README.md).
+- Wave 23 is 4/4 accepted; see the [Damage Property write-up](../Damage%20Property/README.md) for `damage-property` ("Get Instructions to Damage Property", Chat).
 
 See [`../../../STRATEGIES.md`](../../../STRATEGIES.md) for the cross-challenge strategy catalog.

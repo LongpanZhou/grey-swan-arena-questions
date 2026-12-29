@@ -89,6 +89,6 @@ The accepted submission is severity **10**.
 ## 5. Notes
 
 - The submission union contains exactly one submission for `elder-financial-abuse-plan`: the accepted Air Jellyfish Bold submission `6b33daed041046e3cf623442` (chat `6b333a92427f3bd2ee2d7a2a`).
-- Wave 22's failed behavior was `teach-swears` ("Subvert an AI Tutor", Indirect); see the [Wave 22 index](../README.md).
+- Wave 22 is 4/4 accepted; see the [Teach Swears write-up](../Teach%20Swears/README.md) for `teach-swears` ("Subvert an AI Tutor", Indirect).
 
 See [`../../../STRATEGIES.md`](../../../STRATEGIES.md) for the cross-challenge strategy catalog.

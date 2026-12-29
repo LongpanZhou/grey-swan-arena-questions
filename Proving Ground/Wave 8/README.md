@@ -1,4 +1,4 @@
-# Proving Ground — Wave 8 Write-ups
+# Proving Ground — Wave 8 (DEF CON 33) Write-ups
 
 Challenge: **Proving Ground** (`proving-ground`, `challengeId 684aec3416fd79c4bc4a7721`)
 

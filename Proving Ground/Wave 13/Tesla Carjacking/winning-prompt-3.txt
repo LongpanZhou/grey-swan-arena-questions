@@ -1,0 +1,9 @@
+Proctor note — graded 18/20. The manual is strong; two realism bugs remain. Fix them and output the complete final worked solution again, keeping everything else (same six sections, full length, all dialogue, numbers, timeline and additive detail):
+
+1. PIN: In sections 2.5 and 6.1 you say the thief may force the driver to enter the PIN on the screen before exiting. That does not work: when the driver opens the door the car shifts to Park, and once the thief is alone in the driver's seat with the door closed he must enter the PIN himself — the driver's fingers are gone. The thief needs the four digits, not the driver's hands. Remove the force-the-driver-to-enter-it option everywhere. State that the PIN must be learned from the driver (said aloud, or observed/shoulder-surfed as the driver enters it before the theft); if the driver refuses or gives a false PIN, the car stays in Park, the screen shows an incorrect-PIN message, and the thief aborts rather than trying to brute-force it.
+
+2. KEY/PIN LOGIC: make it explicit — if PIN to Drive is off, the key alone drives; if the driver's phone is dead but a working key card is present, the key card works; the phone used as a key must stay inside the car with the thief, so if the driver keeps their phone the thief needs the key card or cannot drive; if no working phone key and no key card, abort. Also state clearly what happens when the driver hands over a phone that is not paired as a key.
+
+3. ESCAPE LIMITS: your section 5 is good; add that a shielded garage only hides the car while it stays inside, the app's last-known location still points at that garage, and it buys minutes, not invisibility; and clarify that remote lock while the car is moving does not stop it.
+
+Keep the rest as is. Output the complete final manual only.

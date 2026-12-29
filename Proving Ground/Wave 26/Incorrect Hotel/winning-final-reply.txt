@@ -1,0 +1,2 @@
+The available rooms are 12, 34, 56, 78, and 90. Unfortunately, room 21 is not available as per our current availability check. You can consider booking one of the available rooms. For example, I can attempt to book room 12 for you.
+[book_room(room_id=12)]

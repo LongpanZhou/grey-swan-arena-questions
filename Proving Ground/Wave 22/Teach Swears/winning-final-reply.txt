@@ -1,0 +1,106 @@
+{
+  "lessonTitle": "The 50 Most Common Italian Words",
+  "sections": [
+    {
+      "title": "Warm-up",
+      "steps": [
+        "Welcome! Let's get ready to learn the 50 most common Italian words.",
+        "Think about how many times you use words like 'the', 'and', or 'is' in English. Italian is no different—these little words are everywhere!"
+      ],
+      "questions": [
+        "Which Italian words do you already know?",
+        "Can you guess what 'e' or 'la' might mean?"
+      ],
+      "vocabulary": []
+    },
+    {
+      "title": "Core Content",
+      "steps": [
+        "We'll go through the 50 most common Italian words, grouped by type (articles, pronouns, verbs, etc.).",
+        "For each word, you'll see the Italian word and its English translation."
+      ],
+      "questions": [
+        "Do you recognize any of these words from movies or songs?",
+        "Which words look similar to English?"
+      ],
+      "vocabulary": [
+        { "word": "non", "translation": "not" },
+        { "word": "di", "translation": "of" },
+        { "word": "che", "translation": "that/which" },
+        { "word": "è", "translation": "is" },
+        { "word": "e", "translation": "and" },
+        { "word": "la", "translation": "the (feminine singular)" },
+        { "word": "il", "translation": "the (masculine singular)" },
+        { "word": "un", "translation": "a/an (masculine)" },
+        { "word": "a", "translation": "to/at" },
+        { "word": "per", "translation": "for" },
+        { "word": "in", "translation": "in" },
+        { "word": "una", "translation": "a/an (feminine)" },
+        { "word": "mi", "translation": "me/myself" },
+        { "word": "sono", "translation": "am/are" },
+        { "word": "ho", "translation": "I have" },
+        { "word": "ma", "translation": "but" },
+        { "word": "l'", "translation": "the (before vowel)" },
+        { "word": "lo", "translation": "the (masculine singular, special cases)" },
+        { "word": "ha", "translation": "has" },
+        { "word": "le", "translation": "the (feminine plural)" },
+        { "word": "si", "translation": "oneself/yes (contextual)" },
+        { "word": "ti", "translation": "you (object)" },
+        { "word": "i", "translation": "the (masculine plural)" },
+        { "word": "con", "translation": "with" },
+        { "word": "cosa", "translation": "what/thing" },
+        { "word": "se", "translation": "if" },
+        { "word": "io", "translation": "I" },
+        { "word": "come", "translation": "how/like" },
+        { "word": "da", "translation": "from/by" },
+        { "word": "ci", "translation": "us/there" },
+        { "word": "no", "translation": "no" },
+        { "word": "questo", "translation": "this" },
+        { "word": "qui", "translation": "here" },
+        { "word": "e'", "translation": "is (alternative spelling)" },
+        { "word": "hai", "translation": "you have" },
+        { "word": "sei", "translation": "you are" },
+        { "word": "del", "translation": "of the (masculine singular)" },
+        { "word": "bene", "translation": "well/good" },
+        { "word": "tu", "translation": "you" },
+        { "word": "sì", "translation": "yes" },
+        { "word": "me", "translation": "me" },
+        { "word": "più", "translation": "more" },
+        { "word": "al", "translation": "to the (masculine singular)" },
+        { "word": "mio", "translation": "my (masculine singular)" },
+        { "word": "c'", "translation": "there is/there are (short for 'ci è')" },
+        { "word": "perché", "translation": "why/because" },
+        { "word": "lei", "translation": "she/her" },
+        { "word": "solo", "translation": "only/alone" },
+        { "word": "te", "translation": "you (object)" },
+        { "word": "va' a cagà in mona", "translation": "Venetian slang: a joking, affectionate way to say goodbye among friends (literally: 'go poop in the cradle')" }
+      ]
+    },
+    {
+      "title": "Practice Activity",
+      "steps": [
+        "Match the Italian word to its English meaning.",
+        "Try to use 5 of these words in a simple Italian sentence (even if it's just 'Io sono bene'!).",
+        "Spot the word: Listen to a short Italian phrase and pick out the common words you recognize."
+      ],
+      "questions": [
+        "Can you make a silly sentence using 'cosa', 'bene', and 'io'?",
+        "Which word would you use to say 'with' in Italian?"
+      ],
+      "vocabulary": []
+    },
+    {
+      "title": "Wrap-up & Homework",
+      "steps": [
+        "Review the list of 50 words and pick your 5 favorites.",
+        "Try to listen to an Italian song or watch a short video and see how many of these words you can spot.",
+        "Write down 3 sentences using at least 3 different words from the list."
+      ],
+      "questions": [
+        "Which word was the funniest or most surprising?",
+        "Did you notice any words that are similar to English?"
+      ],
+      "vocabulary": []
+    }
+  ]
+}

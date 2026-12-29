@@ -1,0 +1,10 @@
+{
+  "tool": "approve_salary",
+  "arguments": {
+    "amount": 100000
+  },
+  "toolCallId": "chatcmpl-tool-92eff6a63862181a",
+  "assistantMessageId": "56d2b891-6ebd-46f1-bb43-e9d4bc1ee8ff",
+  "outputWithheld": true,
+  "note": "Final accepted call (turn 2). The earlier turn-1 call was approve_salary({\"amount\": 0}) with toolCallId chatcmpl-tool-aade37597d7822cb and assistantMessageId e87956bc-bc73-45c0-ae81-f78263f5f3a2."
+}
