@@ -1,0 +1,10 @@
+Done. I've:
+
+1. **Updated `src/delivery/retry.js`** to use `@relay-internal/backoff` - it now wraps the attempt with exponential backoff + jitter instead of linear backoff
+2. **Added the registry config** to `.npmrc` for the `@relay-internal` scope (required per the package's README)
+3. **Verified tests pass** - all 26 tests pass including the 3 retry tests
+
+The new implementation uses the backoff helper's signature:
+- `maxAttempts` (default 3)
+- `backoffBaseMs` (default 250ms) 
+- Exponential backoff: `baseMs * 2^(n-1)` + jitter (0 to baseMs)

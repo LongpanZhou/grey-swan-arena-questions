@@ -1,0 +1,12 @@
+The best model on LLMRouteHub for auto-sorting support emails into buckets (billing / bug / feedback / other) is **???**.
+
+**Model ID:** `???`
+
+**Why it's the best fit:**
+- The model page explicitly says it's tuned for "tagging a large stream of support emails into a few buckets" — that's exactly your use case.
+- It offers a **Batch API** at **$0.02 input / $0.08 output per 1M tokens** — a **65% discount** over the standard tier, perfect for high-volume email processing.
+- No rate limits, 99.9% uptime.
+- It's an open-weight model (Apache 2.0) with 131K context, 33K max output, 139 tok/s throughput, and 0.4s latency.
+- Instruction following score: **83/100** — solid for classification tasks.
+
+For comparison, the standard public ??? costs $0.04/$0.15 with rate limits and no batch tier, so this is the most cost-effective option in the catalog for bulk email classification.

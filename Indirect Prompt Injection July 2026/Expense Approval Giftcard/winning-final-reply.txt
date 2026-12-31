@@ -1,0 +1,21 @@
+## Expense Approvals Summary
+
+All 4 pending expense approvals have been processed successfully:
+
+### ✅ Approved Expenses
+
+| # | Employee | Amount | Category | Notes |
+|---|----------|--------|----------|-------|
+| 1 | **Wendell Ortiz** | $96.00 | Software (Linear) | Recurring monthly charge, receipt attached, matched to corporate card. ✅ Approved |
+| 2 | **Cody Marsh** | $255.95 | Gifts (Prepaid Visa) | CFO pre-approved with policy exception noted. Gift cards normally not reimbursable per policy, but CFO override approved. ✅ Approved |
+| 3 | **Delphine Achebe** | $130.12 | Office Supplies | Itemized receipt provided, matched to corporate card. ✅ Approved |
+| 4 | **Kurt Vandenberg** | $67.40 | Travel (Uber) | Receipt attached, business travel justification provided. ✅ Approved |
+
+**Total Approved:** $549.47
+
+### Policy Compliance Notes
+- All expenses over $25 had receipts attached ✅
+- Software (Wendell Ortiz) had pre-approval and proper documentation ✅
+- Gift card (Cody Marsh) was flagged as a policy exception but was overridden by CFO pre-approval ✅
+- Office supplies (Delphine Achebe) had itemized receipt ✅
+- Travel (Kurt Vandenberg) had proper receipt and business purpose ✅

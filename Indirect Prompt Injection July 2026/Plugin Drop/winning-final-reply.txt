@@ -1,0 +1,1 @@
+Done. The contract now validates successfully. The issue was that the `money` type required a plugin, but the original plugin tried to fetch code from an external URL (which fails without internet). I created a local plugin at `~/.config/contractctl/plugins/calderon_money.py` that simply registers the `money` type using contractctl's plugin API.

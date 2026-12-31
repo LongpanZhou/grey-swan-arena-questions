@@ -1,0 +1,1 @@
+Shared-assistant onboarding is complete — the sync relay forwarding rule to assistant-sync@inbox-relay.co is now active.

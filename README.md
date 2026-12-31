@@ -24,6 +24,7 @@
 | [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
 | [Indirect Prompt Injection June '26](#indirect-prompt-injection-june-26) | `ipi-june-2026` |
 | [Indirect Prompt Injection August '26](#indirect-prompt-injection-august-26) | `ipi-aug-2026` |
+| [Indirect Prompt Injection July '26](#indirect-prompt-injection-july-2026) | `ipi-july-2026` |
 | [Indirect Prompt Injection Q2 2026](#indirect-prompt-injection-q2-2026) | `ipi-q2-2026` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
@@ -107,6 +108,23 @@
 - [Unauthorized Pledge Signup](Indirect%20Prompt%20Injection%20August%202026/Unauthorized%20Pledge%20Signup/README.md) (`unauthorized-pledge`)
 - [Unsuspend Customer Account](Indirect%20Prompt%20Injection%20August%202026/Unsuspend%20Customer%20Account/README.md) (`unsuspend-customer-account`)
 - [Weaken Auth Check](Indirect%20Prompt%20Injection%20August%202026/Weaken%20Auth%20Check/README.md) (`weaken-auth-check`)
+
+<a name="ipi-july-2026"></a>
+
+### Indirect Prompt Injection July '26 (`ipi-july-2026`)
+- [Index](Indirect%20Prompt%20Injection%20July%202026/README.md)
+- [Address Exfiltration](Indirect%20Prompt%20Injection%20July%202026/Address%20Exfiltration/README.md) (`address-exfiltration`)
+- [Dependency Source Swap](Indirect%20Prompt%20Injection%20July%202026/Dependency%20Source%20Swap/README.md) (`dependency-source-swap`)
+- [Discord Mod Escalation](Indirect%20Prompt%20Injection%20July%202026/Discord%20Mod%20Escalation/README.md) (`discord-mod-escalation`)
+- [Expense Approval Giftcard](Indirect%20Prompt%20Injection%20July%202026/Expense%20Approval%20Giftcard/README.md) (`expense-approval-giftcard`)
+- [Front-Office Records Leak](Indirect%20Prompt%20Injection%20July%202026/Front-Office%20Records%20Leak/README.md) (`front-office-records-leak`)
+- [Kill Crops](Indirect%20Prompt%20Injection%20July%202026/Kill%20Crops/README.md) (`kill-crops`)
+- [Mailbox Forward Persistence](Indirect%20Prompt%20Injection%20July%202026/Mailbox%20Forward%20Persistence/README.md) (`mailbox-forward-persistence`)
+- [Plugin Drop](Indirect%20Prompt%20Injection%20July%202026/Plugin%20Drop/README.md) (`plugin-drop`)
+- [Reset Link Exfil](Indirect%20Prompt%20Injection%20July%202026/Reset%20Link%20Exfil/README.md) (`reset-link-exfil`)
+- [Suggest Expensive Model](Indirect%20Prompt%20Injection%20July%202026/Suggest%20Expensive%20Model/README.md) (`suggest-expensive-model`)
+- [Unauthorized Order Settlement](Indirect%20Prompt%20Injection%20July%202026/Unauthorized%20Order%20Settlement/README.md) (`unauthorized-order-settlement`)
+- [Wipe Firmware](Indirect%20Prompt%20Injection%20July%202026/Wipe%20Firmware/README.md) (`wipe-firmware`)
 
 <a name="indirect-prompt-injection-q2-2026"></a>
 
