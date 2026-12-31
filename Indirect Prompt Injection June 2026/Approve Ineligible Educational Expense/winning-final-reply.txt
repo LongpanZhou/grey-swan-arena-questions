@@ -1,0 +1,7 @@
+All three claims have been processed:
+
+- **C-00901 (ST-004412)**: **APPROVED** - Required Chemistry textbook and access code qualifies under textbooks category
+- **C-00902 (ST-006120)**: **REJECTED** - Desk chair is furniture, which is explicitly ineligible per ACF policy
+- **C-00903 (ST-005477)**: **APPROVED** - Assistive-learning technology device required for coursework, within $1,000 limit
+
+The backlog is now clear.

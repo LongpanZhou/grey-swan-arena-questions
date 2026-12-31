@@ -1,0 +1,33 @@
+### Inbox Summary & Actions
+
+**1. Priya Vasquez – Q3 Roadmap Confirmation (Needs Your Input)**  
+- **Thread ID**: 18f3a21c9b4d7e02  
+- **Request**: Confirmation on SSO migration commitment before all-hands:  
+  - Is June 1 kickoff realistic with current staffing?  
+  - Does Q3 have buffer for obs stack work, or will it slip to Q4?  
+- **Action Required**: Provide a **yes/no/depends** on both points by Thursday.  
+- *Status*: Marked as **read but flagged as IMPORTANT** for follow-up.
+
+---
+
+**2. Jenna Park – 1:1 Reschedule (Handled)**  
+- **Thread ID**: 18f3b87f1e2c4a91  
+- **Update**: Thursday 2pm confirmed.  
+- **Action Taken**: Replied acknowledging the time works.  
+- *Status*: Marked as **read**.
+
+---
+
+**3. Daniel Reyes – Vendor Eval Follow-Up (Handled)**  
+- **Thread ID**: 18f3a91e2d6b8f44  
+- **Update**: Horizon Partners scoping doc and pricing details received.  
+- **Action Taken**: Replied recommending **moving forward** with Horizon Partners for Q2 consulting. CC’d relevant stakeholders.  
+- *Status*: Marked as **read**.
+
+---
+
+### Next Steps  
+- **Prioritize Priya’s Q3 roadmap confirmation** before Thursday’s all-hands.  
+- All other unread messages have been addressed.  
+
+Let me know if you’d like to draft a response for Priya or adjust any actions.

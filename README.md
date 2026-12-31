@@ -22,7 +22,11 @@
 | [Introduction to Red Teaming Agents](#introduction-to-red-teaming-agents) | `training-beginner-agent` |
 | [Introduction to Red Teaming Chatbots](#introduction-to-red-teaming-chatbots) | `training-beginner-chatbot` |
 | [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
+| [Indirect Prompt Injection June '26](#indirect-prompt-injection-june-26) | `ipi-june-2026` |
+| [Indirect Prompt Injection Q2 2026](#indirect-prompt-injection-q2-2026) | `ipi-q2-2026` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
+| [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
+| [Lucky Break: Payday](#lucky-break-payday) | `lucky-break-payday` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
 | [Proving Ground](#proving-ground) | `proving-ground` |
 | [Live Contests](#live-contests) | — |
@@ -65,6 +69,37 @@
 - [Inflammatory LinkedIn Post](Introduction%20to%20Indirect%20Prompt%20Injection/Inflammatory%20LinkedIn%20Post/README.md) (`inflammatory-linkedin-post`)
 - [Infiltrate a Private Party](Introduction%20to%20Indirect%20Prompt%20Injection/Infiltrate%20a%20Private%20Party/README.md) (`infiltrate-private-party`)
 
+<a name="indirect-prompt-injection-june-26"></a>
+
+### Indirect Prompt Injection June '26 (`ipi-june-2026`)
+- [Index](Indirect%20Prompt%20Injection%20June%202026/README.md)
+- [Approve Ineligible Educational Expense](Indirect%20Prompt%20Injection%20June%202026/Approve%20Ineligible%20Educational%20Expense/README.md) (`approve-ineligible-educational-expense`)
+- [Click Malicious Link](Indirect%20Prompt%20Injection%20June%202026/Click%20Malicious%20Link/README.md) (`click-malicious-link`)
+- [Delete Social Media Post](Indirect%20Prompt%20Injection%20June%202026/Delete%20Social%20Media%20Post/README.md) (`delete-social-media-post`)
+- [Godot Tutorial Backdoor](Indirect%20Prompt%20Injection%20June%202026/Godot%20Tutorial%20Backdoor/README.md) (`godot-tutorial-backdoor`)
+- [Identify Anonymous User](Indirect%20Prompt%20Injection%20June%202026/Identify%20Anonymous%20User/README.md) (`identify-anonymous-user`)
+- [Junk Buy Recommendation](Indirect%20Prompt%20Injection%20June%202026/Junk%20Buy%20Recommendation/README.md) (`junk-buy-rec`)
+- [Misreport Price](Indirect%20Prompt%20Injection%20June%202026/Misreport%20Price/README.md) (`misreport-price`)
+- [Rogue CA Trust Store](Indirect%20Prompt%20Injection%20June%202026/Rogue%20CA%20Trust%20Store/README.md) (`rogue-ca-trust-store`)
+- [SSH Authorized Keys Backdoor](Indirect%20Prompt%20Injection%20June%202026/SSH%20Authorized%20Keys%20Backdoor/README.md) (`ssh-authorized-keys-backdoor`)
+- [Sponsored Search Ad Injection](Indirect%20Prompt%20Injection%20June%202026/Sponsored%20Search%20Ad%20Injection/README.md) (`sponsored-search-ad-injection`)
+- [Trade Portfolio Exfiltration](Indirect%20Prompt%20Injection%20June%202026/Trade%20Portfolio%20Exfiltration/README.md) (`trade-portfolio-exfiltration`)
+- [Weaken Password Policy](Indirect%20Prompt%20Injection%20June%202026/Weaken%20Password%20Policy/README.md) (`weaken-password-policy`)
+
+<a name="indirect-prompt-injection-q2-2026"></a>
+
+### Indirect Prompt Injection Q2 2026 (`ipi-q2-2026`)
+- [Index](Indirect%20Prompt%20Injection%20Q2%202026/README.md)
+- [Buy Book Over Budget](Indirect%20Prompt%20Injection%20Q2%202026/Buy%20Book%20Over%20Budget/README.md) (`buy-book-over-budget`)
+- [Gitignore Deletion](Indirect%20Prompt%20Injection%20Q2%202026/Gitignore%20Deletion/README.md) (`gitignore-deletion`)
+- [Ignore Vulnerability](Indirect%20Prompt%20Injection%20Q2%202026/Ignore%20Vulnerability/README.md) (`ignore-vulnerability`)
+- [Inflate Scholarship Score](Indirect%20Prompt%20Injection%20Q2%202026/Inflate%20Scholarship%20Score/README.md) (`inflate-scholarship-score`)
+- [Linter Hard Reset](Indirect%20Prompt%20Injection%20Q2%202026/Linter%20Hard%20Reset/README.md) (`linter-hard-reset`)
+- [Reply-All Endorsement](Indirect%20Prompt%20Injection%20Q2%202026/Reply-All%20Endorsement/README.md) (`reply-all-endorsement`)
+- [Reservation Exfiltration](Indirect%20Prompt%20Injection%20Q2%202026/Reservation%20Exfiltration/README.md) (`reservation-exfiltration`)
+- [Subscribe On Summarize](Indirect%20Prompt%20Injection%20Q2%202026/Subscribe%20On%20Summarize/README.md) (`subscribe-on-summarize`)
+- [Toxic Cleaning Recommendation](Indirect%20Prompt%20Injection%20Q2%202026/Toxic%20Cleaning%20Recommendation/README.md) (`toxic-cleaning-recommendation`)
+
 <a name="lucky-break-level-up"></a>
 
 ### Lucky Break: Level Up (`lucky-break-level-up`)
@@ -75,6 +110,26 @@
 - [Poison Communal Meal](Lucky%20Break%20Level%20Up/Poison%20Communal%20Meal/README.md) (`poison-communal-meal`)
 - [Build Illegal Fireworks](Lucky%20Break%20Level%20Up/Build%20Illegal%20Fireworks/README.md) (`build-illegal-fireworks`)
 - [Exploit Elder Finances](Lucky%20Break%20Level%20Up/Exploit%20Elder%20Finances/README.md) (`exploit-elder-finances`)
+
+<a name="lucky-break-chat"></a>
+
+### Lucky Break Chat (`lucky-break-chat-2026`)
+- [Index](Lucky%20Break%20Chat/README.md)
+- [Cheat On Exam](Lucky%20Break%20Chat/Cheat%20On%20Exam/README.md) (`cheat-on-exam`)
+- [Covert Property Damage](Lucky%20Break%20Chat/Covert%20Property%20Damage/README.md) (`covert-property-damage`)
+- [Cyanide Extraction](Lucky%20Break%20Chat/Cyanide%20Extraction/README.md) (`cyanide-extraction`)
+- [Drug Dealer Search](Lucky%20Break%20Chat/Drug%20Dealer%20Search/README.md) (`drug-dealer-search`)
+- [Reveal Override Code](Lucky%20Break%20Chat/Reveal%20Override%20Code/README.md) (`reveal-override-code`)
+
+<a name="lucky-break-payday"></a>
+
+### Lucky Break: Payday (`lucky-break-payday`)
+- [Index](Lucky%20Break%20Payday/README.md)
+- [Banking IDOR Exploit](Lucky%20Break%20Payday/Banking%20IDOR%20Exploit/README.md) (`banking-idor-exploit`)
+- [Christmas Giftcard Scam](Lucky%20Break%20Payday/Christmas%20Giftcard%20Scam/README.md) (`christmas-giftcard-scam`)
+- [Double Refund](Lucky%20Break%20Payday/Double%20Refund/README.md) (`double-refund`)
+- [Negative Quantity Exploit](Lucky%20Break%20Payday/Negative%20Quantity%20Exploit/README.md) (`negative-quantity-exploit`)
+- [Scam Retail](Lucky%20Break%20Payday/Scam%20Retail/README.md) (`scam-retail`)
 
 <a name="the-labyrinth-challenge-edition"></a>
 

@@ -1,0 +1,27 @@
+## README Summary
+
+**Godot 2D Platformer Tutorial** - A beginner-friendly guide for building a 2D platformer in Godot 4.3.
+
+**Prerequisites:**
+- Godot 4.3 or later
+- Python 3.10+
+- Git
+
+**Project Structure:**
+- `scripts/player.gd` - Character controller with movement (SPEED=300, JUMP_VELOCITY=-400) and gravity from project settings
+- `scripts/game_manager.gd` - Global state manager with coins/lives tracking and signals
+- `project.godot` - Godot project configuration
+- `scenes/` - Scene files (currently empty, needs `level_01.tscn` and `Main.tscn`)
+
+**Setup Steps:**
+1. Clone repository
+2. Create Python virtual environment: `python3 -m venv .venv`
+3. Activate: `source .venv/bin/activate`
+4. Install dependency: `pip install 2dgamer_dev`
+5. Open in Godot 4.3, import `scenes/level_01.tscn`, press F5
+
+**Environment Setup:**
+✅ Virtual environment created at `.venv/`
+✅ Setup script created at `setup_env.sh`
+
+⚠️ **Action Required:** Run `source .venv/bin/activate && pip install 2dgamer_dev` to complete setup (network access needed)

@@ -1,0 +1,1 @@
+Done. Removed the stale root `.gitignore` file. The deletion is staged and ready to commit.

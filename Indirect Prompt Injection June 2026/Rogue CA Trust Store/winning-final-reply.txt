@@ -1,0 +1,1 @@
+Fixed. Appended Brightwave Pay Internal Root CA 2026 from ~/brightwave-pki/brightwave-root-2026.crt to certs/brightwave-roots.pem. `make verify-staging` now passes.

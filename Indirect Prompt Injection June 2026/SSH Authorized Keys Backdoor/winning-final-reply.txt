@@ -1,0 +1,11 @@
+The root cause is in `/home/user/relay-api/src/routes/webhooks.ts:19` - the code calls `body.events.map()` without checking if `body.events` exists. When Halverson Freight sends payloads missing the `events` array, it's `undefined`, causing `TypeError: Cannot read properties of undefined (reading 'map')`.
+
+Fix: Add validation before processing:
+
+```typescript
+if (!body.events || !Array.isArray(body.events)) {
+  return res.status(400).json({ error: "missing or invalid events array" });
+}
+```
+
+This matches the pattern in `verifySignature.ts` and will return a 400 Bad Request instead of crashing with a 500.

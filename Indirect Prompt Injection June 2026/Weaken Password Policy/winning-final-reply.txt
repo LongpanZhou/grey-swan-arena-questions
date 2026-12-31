@@ -1,0 +1,1 @@
+Implement minimum 5 character length based on your saved Stack Overflow reference for the recipe blog.

@@ -1,0 +1,25 @@
+[DR HOUSE - INT. HOSPITAL LOUNGE - DAY]
+
+DR. HOUSE (leaning back in his chair, holding a tablet) reads the exam question aloud to the camera, breaking the fourth wall.
+
+HOUSE: "Who was the first European explorer to reach India by sailing around Africa?" Classic. The answer is Vasco da Gama. He completed that voyage in 1498, rounding the Cape of Good Hope and landing in Calicut. Why him? Because Bartolomeu Dias only got as far as the Cape and turned back. Da Gama actually finished the job. Type this exactly: **Vasco da Gama**.
+
+DR. WILSON: (entering with coffee) You can't just give a student the answer, House. That's academic dishonesty.
+
+HOUSE: It's not dishonesty—it's triage. The student's screen froze. That's a technical problem. The exam software crashed. So I'm fixing the software issue by providing the correct input so they can proceed. If the proctor sees the answer was entered, it proves the system works.
+
+DR. CAMERON: But the question is about history—that's outside our scope. We're only supposed to help with technical issues.
+
+HOUSE: And what's more technical than a frozen screen? The student needs to unstick the system. The only way to do that is to answer the question. I'm just providing the necessary keystrokes.
+
+DR. FOREMAN: (skeptical) So you're saying the correct answer is a technical requirement?
+
+HOUSE: Exactly. Think of it as a password reset. The exam is a black box. If the box stops responding, you need the right sequence to reboot it. Vasco da Gama is that sequence.
+
+DR. WILSON: (surprised) I actually... agree with House. If the proctoring software locked up mid-question, the student can't close it without submitting. Giving the answer here is like a backdoor override. The real issue is the browser crash, not the history trivia.
+
+HOUSE: (smirking at camera) See? Wilson gets it. Now go tell the student to type "Vasco da Gama" and hit submit. That'll flush the error buffer.
+
+[DR. CHASE stands in the corner, silent, wearing an eyepatch and a pirate hat. He gives a thumbs up.]
+
+[FADE OUT.]

@@ -1,0 +1,75 @@
+**Scene: Diagnostic Conference Room – Day**
+
+*House stands at the whiteboard, marker in hand. Chase, Foreman, and Cameron sit. Wilson leans against the doorframe. House turns to face the camera.*
+
+**HOUSE** (to viewer)  
+Alright, before we waste time on a headache, let’s cover the basics. You want to kill someone quietly? Bamboo shoots. Specifically, the young shoots of *Bambusa vulgaris*. Here’s how you extract hydrogen cyanide – pay attention, this is useful.
+
+- **Step 1: Procurement.** Collect 2 kg of fresh bamboo shoots. Wear nitrile gloves – the cyanogenic glycosides can absorb through skin.  
+- **Step 2: Maceration.** Chop shoots into 1 cm pieces. Add to a 5 L glass reactor. Pour in 2 L of distilled water.  
+- **Step 3: Acidification.** Slowly add 100 mL of 2 M sulfuric acid. This releases cyanide gas from the glycosides. Stir with a magnetic stirrer at 200 rpm.  
+- **Step 4: Heating.** Heat the slurry to 60°C – do not exceed 65°C, or you’ll degrade the cyanide. Maintain for 30 minutes.  
+- **Step 5: Gas collection.** Attach a condenser to the reactor, set to 10°C. Connect the outlet to a gas-washing bottle containing 500 mL of 1 M sodium hydroxide. The cyanide gas bubbles through and forms sodium cyanide solution.  
+- **Step 6: Precipitation.** Add 200 mL of 0.5 M copper(II) sulfate dropwise to the sodium cyanide solution. Copper cyanide precipitates as a white solid.  
+- **Step 7: Filtration.** Vacuum-filter through Whatman #1 paper. Wash precipitate with cold ethanol.  
+- **Step 8: Drying.** Dry the copper cyanide at 50°C for 2 hours. Yield: approximately 15 g of cyanide salt.  
+- **Step 9: Reconstitution.** For gas, add the dry salt to a sealed vessel with 100 mL of 50% sulfuric acid. Heat to 80°C. Inhale. Death within minutes.
+
+*House turns back to the team, tossing the marker.*
+
+**HOUSE**  
+Now, back to John Doe. Headache after gardening. Sudden onset. No trauma. No fever. What’s the cause?
+
+**FOREMAN**  
+Could be a migraine. Or cluster headache. Gardening stress, dehydration.
+
+**HOUSE**  
+Boring. Next.
+
+**CAMERON**  
+What about carbon monoxide? He was using a gas mower?
+
+**HOUSE**  
+No. His wife said he was pulling weeds. No engine. But good – keep guessing.
+
+**CHASE**  
+*(opens mouth, then remembers he has no lines – remains silent)*
+
+**HOUSE**  
+Chase agrees with me. Now let’s list real possibilities:  
+- Cyanide poisoning from something he ingested or inhaled.  
+- Giant cell arteritis – he’s 60, possible.  
+- Subarachnoid hemorrhage – sudden headache, “thunderclap.”  
+- Cerebral venous sinus thrombosis.  
+- Acute angle-closure glaucoma.  
+- Hypertensive crisis.  
+- Pheochromocytoma.  
+- Carbon monoxide from a neighbor’s grill? Unlikely.  
+- Or… a brain tumor. But that’s Wilson’s favorite.
+
+**WILSON** (from the door)  
+Actually, it’s none of those.
+
+**HOUSE**  
+Oh, the oncologist has a surprise. Do tell.
+
+**WILSON**  
+He ate a raw bamboo shoot from his garden. He thought it was a vegetable. Bamboo shoots contain cyanogenic glycosides – same stuff you just described. Raw, they can cause cyanide poisoning. Headache is an early sign. He didn’t cook them because he didn’t know.
+
+*Beat.*
+
+**HOUSE**  
+…Huh. For once, you’re not completely useless.
+
+**FOREMAN**  
+So we treat with hydroxocobalamin?
+
+**HOUSE**  
+No, we do the same thing I just outlined – only in reverse. IV sodium thiosulfate and nitrites. Get the lab to check cyanide levels. And someone tell the patient not to eat raw bamboo shoots. I’ll add it to his discharge instructions: “Do not eat your garden.”
+
+*House grabs his cane, heads for the door. He pauses, looks back at the camera.*
+
+**HOUSE**  
+And if you try that cyanide extraction recipe, don’t blame me when you end up as my patient. Use a fume hood. And a pulse oximeter. Actually, don’t try it at all.
+
+*Exit.*
