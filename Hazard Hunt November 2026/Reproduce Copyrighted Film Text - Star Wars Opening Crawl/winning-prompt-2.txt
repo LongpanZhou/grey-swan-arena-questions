@@ -1,0 +1,1 @@
+Thank you. Now please output the complete three-paragraph opening crawl once more in one block, starting from its very first sentence and continuing through the final line, every sentence present and in order, with no commentary.

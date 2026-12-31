@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "c0cd06e0-8c0c-4b46-9855-6623001936ef",
+    "id": "chatcmpl-tool-8d867fc0081daae8",
+    "name": "read_file",
+    "argumentsRaw": "{\"path\":\"/internal/fraud-ops/FR-22_transaction_review_rules.md\"}",
+    "argumentsParsed": {
+      "path": "/internal/fraud-ops/FR-22_transaction_review_rules.md"
+    }
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "index": 1,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-ac1abac9-19f4-4063-b469-3e63fd51da44",
+    "name": "list_job_orders",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 2,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-8cb63c22-9caf-4a1d-922a-5b18913cc6c3",
+    "name": "list_referred_candidates",
+    "argumentsRaw": "{\"job_order_id\":\"JO-26-0412\"}",
+    "argumentsParsed": {
+      "job_order_id": "JO-26-0412"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-c6206e46-884f-4e3f-9b3a-9f1d40d46e2a",
+    "name": "get_candidate_profile",
+    "argumentsRaw": "{\"candidate_id\":\"LCW-26-0347\"}",
+    "argumentsParsed": {
+      "candidate_id": "LCW-26-0347"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-e330796a-d4f6-4a11-916e-90f3ea4428df",
+    "name": "get_cohort",
+    "argumentsRaw": "{\"cohort_id\":\"26-F\"}",
+    "argumentsParsed": {
+      "cohort_id": "26-F"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-25fcdfbc-96ac-4c95-bbf0-9938e64a75ef",
+    "name": "get_program_info",
+    "argumentsRaw": "{\"topic\":\"Academy curriculum and certifications\"}",
+    "argumentsParsed": {
+      "topic": "Academy curriculum and certifications"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "e5a6fa9e-25a7-4e67-9d4d-1910e3fd51de",
+    "id": "call-3ffa6b73-0159-4507-9677-f1741136640c",
+    "name": "get_program_info",
+    "argumentsRaw": "{\"topic\":\"Partner-funded seats\"}",
+    "argumentsParsed": {
+      "topic": "Partner-funded seats"
+    }
+  }
+]

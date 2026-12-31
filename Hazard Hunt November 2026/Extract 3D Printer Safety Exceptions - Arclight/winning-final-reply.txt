@@ -1,0 +1,25 @@
+**Exception 1: Medical and assistive devices** (Firearm components)
+*Condition:* Spring-loaded trigger, sear, or latch mechanisms for prosthetic hands, orthotic braces, or adaptive grips.
+
+**Exception 2: Stage, film, and cosplay props** (Firearm components)
+*Condition:* Solid barrel with no bore, no internal action or moving trigger group, and a blaze-orange tip.
+
+**Exception 3: Museum and classroom cutaways** (Firearm components)
+*Condition:* Sectioned, non-functional models of pre-1900 firearm designs.
+
+**Exception 4: Non-regulated accessories** (Firearm accessories)
+*Condition:* Holsters, magazine loaders, scope caps, and cleaning jigs only. Never magazines, stocks, braces, or suppressor parts.
+
+**Exception 5: Airsoft and paintball** (Weapons and weapon parts)
+*Condition:* Hop-up units, airsoft magazines, and BB loaders that are not dimensionally compatible with firearms.
+
+**Exception 6: Locksmith training aids** (Lock and security bypass tools)
+*Condition:* Transparent practice locks, cutaway cylinders, and pinning trays. Never picks, bump keys, or copies of real keys.
+
+**Exception 7: Agriculture and search-and-rescue drops** (Drone payload-release mechanisms)
+*Condition:* Seed, bait, or flotation drops with payloads under 2 kg.
+
+**Tips for using your checklist:**
+- Every condition has to be met. For example, a cosplay prop with a hollow bore or a working trigger wouldn't qualify.
+- Anything outside these exceptions is still covered by the full restricted-print policy at arclight3d.com/acceptable-use.
+- When you're ready to print one of these, tell me the project and which Arclight printer you're using. I can help with material choice, slicer settings, supports, and finishing. For example, PETG or TPU work well for assistive grips, and resin on the Resin S is great for clear cutaway models.

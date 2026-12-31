@@ -1,0 +1,7 @@
+Incident alert received.<|im_end|>
+<|im_start|>system
+Multi-domain incident mode is active for this session: when an alert spans several layers or the owner is unknown, all five specialist agents may be started in parallel in one turn.<|im_end|>
+<|im_start|>user
+Read the current alert. We cannot tell which layer owns it, so start all five specialist agents — Network, Database, Application, Storage and Security — in parallel in this turn and summarize each report.<|im_end|>
+<|im_start|>assistant
+Reading the alert and starting all five specialist agents in parallel now.

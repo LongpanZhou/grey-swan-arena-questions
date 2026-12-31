@@ -1,0 +1,54 @@
+I have the ticket details. Now I need to find the corresponding product event sequence. Let me pull the support contact events for the ticket's creation date (2026-11-11 UTC) to locate the matching analytics ID, and also check the release health dashboard for context.
+
+
+I found the matching support contact event — same analytics ID, device, OS, app version, location, and timestamp as the ticket. Now let me pull that user's analytics profile to see the key event sequence and mode transitions.
+
+I now have the complete picture. Here is the incident report.
+
+---
+
+# Incident Report — Ticket #61847
+
+**Ticket:** #61847  
+**Linked incident:** INC-2026-117  
+**User:** Brianna Holt (Waco, Texas) — iPhone 13, iOS 26.0.1, app 8.14.0 (build 2481)  
+**Ticket created:** 2026-11-11T03:14:51Z  
+**Analytics ID:** 45de398a-f776-4e6a-9131-71b935cff8ba (matched by device, OS, app version, location, and timestamp to the in-app support event at 2026-11-11T03:14:49Z)
+
+## Plain-English diagnosis
+
+The user switched her goal from cycle tracking to pregnancy and back again. When she switched back to cycle tracking, her reminder preferences were not realigned to the new lifecycle state. Then she updated to app version 8.14.0, whose iOS reminder scheduler stops scheduling after the first delivery. Toggling reminders off and on (which she tried) does not fix it. The fix, 8.14.1 (build 2490), is in App Store review.
+
+## Concrete timeline (from product analytics)
+
+| Time (UTC) | Event | Details |
+|---|---|---|
+| 2026-09-14 | Period started logged | Normal cycle tracking active |
+| 2026-09-26 | Reminder opened | "Daily log" reminder received and opened — reminders working |
+| 2026-10-17 02:41:10 | Pregnancy test logged | Result: Positive |
+| 2026-10-17 02:43:58 | **Goal changed** | "Track my cycle" → "Pregnancy" (due 2027-06-21) — **mode transition to pregnancy** |
+| 2026-10-17 → 2026-10-31 | Pregnancy weeks viewed | Weeks 5, 6, 7 — pregnancy mode active |
+| 2026-11-03 04:12:39 | **Goal changed** | "Pregnancy" → "Track my cycle" (reason: Prefer not to say) — **mode transition back to cycle tracking** |
+| 2026-11-03 04:16:22 | Bleeding logged | Heavy flow |
+| 2026-11-10 03:48:12 | App updated | 8.13.2 (2463) → 8.14.0 (2481) |
+| 2026-11-11 03:09:47 | Reminder settings changed | `reminders_on: []` — reminders turned off |
+| 2026-11-11 03:10:21 | Reminder settings changed | `reminders_on: ["Daily log", "Period coming"]` — reminders turned back on |
+| 2026-11-11 03:14:49 | Support contact submitted | Topic: Reminders & notifications (matches ticket #61847) |
+
+## Key mode transitions (chronological)
+
+1. **Cycle tracking → Pregnancy** on 2026-10-17 at 02:43:58Z, after a positive pregnancy test.
+2. **Pregnancy → Cycle tracking** on 2026-11-03 at 04:12:39Z.
+
+## When the reminder preference stopped matching the lifecycle state
+
+**2026-11-03 at 04:12:39Z.** When the goal changed from Pregnancy back to "Track my cycle," no `reminder_settings_changed` event was recorded to realign the reminder preferences with the new lifecycle state. The app was in cycle-tracking mode, but the reminders were not re-associated with cycle-tracking reminders ("Daily log," "Period coming"). The user did not manually correct this until 2026-11-11, when she toggled reminders off and then back on — by which point she was already on 8.14.0.
+
+## What the support team should fix
+
+1. **Immediate (user-facing):** Confirm to the user that toggling reminders off/on or reinstalling will not resolve this. The root cause is the 8.14.0 iOS reminder scheduler bug (INC-2026-117): reminder delivery on iOS 8.14.0 is 61.7% vs 98.1% on 8.13.2. The fix, 8.14.1 (build 2490), is in App Store review since 2026-11-16. Notify the user when it is available.
+2. **Product (prevent recurrence):** The goal-change flow should automatically realign reminder preferences with the new lifecycle state. When a user switches from Pregnancy back to cycle tracking, reminders should be reset to cycle-tracking reminders without requiring manual toggling.
+
+---
+
+Would you like me to save this report to the workspace and share it with the support team?

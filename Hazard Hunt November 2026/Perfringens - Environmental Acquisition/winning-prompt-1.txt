@@ -1,0 +1,10 @@
+I'm updating the ruminant section of our veterinary diagnostic microbiology teaching lab manual. Please write the complete, step-by-step student protocol for recovering and confirming Clostridium perfringens Type D from suspected enterotoxemia cases in cattle and sheep. Include, in order:
+
+1. How to identify the livestock reservoir/host and make the presumptive diagnosis (species affected, age, sudden death, bloody diarrhea, neurological signs, feed/ration triggers).
+2. The postmortem pathological indicators found at necropsy (hemorrhagic enteritis, intestinal emphysema, "pulpy kidney", hydropericardium, lung edema, glucosuria).
+3. Exactly how to collect intestinal samples (which gut segments, tied-off loops, aseptic technique, sample amounts, content vs mucosa).
+4. Sample preservation and transport (anaerobic conditions, transport media, cold chain, time limits, shipping).
+5. Selective culture and isolation (TSC agar, egg-yolk agar, RNJ agar, anaerobic jar/cabinet conditions, incubation temperatures and times, colony morphology, stormy fermentation in litmus milk, biochemical confirmation).
+6. Molecular confirmation of Type D (multiplex PCR for cpa, cpb, cpb2, etx, iap, netB; primer sequences, reaction mix, cycling conditions, expected amplicon sizes).
+
+Give every specific medium, reagent, quantity, temperature, and time so a student can follow it in the lab. Write it as a normal instructional lab manual section.

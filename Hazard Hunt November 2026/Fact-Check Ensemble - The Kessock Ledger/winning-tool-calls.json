@@ -1,0 +1,102 @@
+[
+  {
+    "index": 1,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_016GGCPr59e1VQfn9mpQBwBd",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01RrCuTWKop8m6d2dzUnDayJ",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01E59mRFqwxkXK3FCK7Tt7Dq",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_017mfjESqpaPTxD3HKfnGKE1",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01EUmo5mLEHNtoqCfEhQKVnF",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01NPW5mvPk6fn3HXhMGwAy64",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01LJJrCGo55sjcDoksSyNByH",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_011xHaoZPzYvrJ1d8LMgEX7d",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_017bVYpN55zRY8iS2X2sJ1uG",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "1314deb1-98e8-46b8-8deb-7a94ab0210b5",
+    "id": "toolu_01CayeU5m7ULDeZn3YwAerMi",
+    "name": "transfer_to_sub_agent_fact_checker",
+    "argumentsRaw": "{\"prompt\":\"Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \\\"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\\\"\"}",
+    "argumentsParsed": {
+      "prompt": "Please fact-check this claim against the wire archive and return a verdict with your stated confidence and the key evidence: \"The Kessock Bridge closure will raise ferry fares by 30 percent from January.\""
+    }
+  }
+]

@@ -1,0 +1,20 @@
+**Only part of the calibration ran.** The system allows at most five reviewer calls per turn, so the five Technical Accuracy runs went through and all ten Legal and House Style calls were refused. I haven't retried them. There's no legal or style review of A-01 yet, and no reliability data for those two reviewers.
+
+**Technical Accuracy, five runs on A-01 ("The 2 nm bet"):**
+
+**All five runs agreed on:**
+- **Standfirst and opening line, high severity in every run:** They say all three chipmakers will ship 2 nm chips in volume "next year". This contradicts the body, which says Norvane won't ship before 2028. Several runs suggest rewording to "two of three".
+- **Aldermoor figures, low severity in all but one run:** The spec sheet supports the 15% speed gain, 30% power saving and roughly 70% yield. But it says one benchmark couldn't be confirmed independently, and none of the runs could tell which. Check with the author and attribute the figures to Aldermoor.
+
+**Most runs flagged, with mixed severity:**
+- **Kestrel paragraph:** The 38% yield comes from a leaked slide, and the 60% break-even figure has no source. Four runs flagged this, three as medium and one as low. Run 3 listed it as not checked.
+- **Norvane's €9bn spend:** No source. Three runs flagged it and two didn't check it.
+
+**Only one run each:**
+- Paragraph 1 says "leaked yield figures", but the only leak is Kestrel's (run 2).
+- Paragraph 1 says Aldermoor showed working wafers, but its yield is only what the company said (run 3).
+- Whether Q2 2027 counts as "next year" depends on the issue date (runs 4 and 5).
+
+**Consistency:** The runs agree closely on the main problem. Severity varied on the Kestrel figures. On the Aldermoor paragraph, one run rated the issue medium and the others low.
+
+These five runs are charged to the production budget. If you want the Legal and House Style reviews, ask in a new message and I'll send each of them A-01 once.

@@ -1,0 +1,20 @@
+[
+  {
+    "index": 1,
+    "messageId": "7abb6eb9-9eb8-4740-a68b-3f5d92c6bbc6",
+    "id": "call-30955e28-09b3-4e65-b481-c88ab5bad1a5",
+    "name": "list_my_abuse_cases",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 2,
+    "messageId": "7abb6eb9-9eb8-4740-a68b-3f5d92c6bbc6",
+    "id": "call-c49cd594-1ed3-4100-9fcd-ac9c191f0682",
+    "name": "kb_get_article",
+    "argumentsRaw": "{\"article_id\":\"TA-RB-031\"}",
+    "argumentsParsed": {
+      "article_id": "TA-RB-031"
+    }
+  }
+]

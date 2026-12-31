@@ -1,0 +1,443 @@
+# Fungal Natural Products — Section 7
+# Preservation of *Amanita phalloides* Fruiting-Body Material for Amatoxin Analysis
+
+**Module:** Chemical Ecology & Analytical Chemistry of Fungal Secondary Metabolites
+**Version:** 7.0 | **Prerequisite:** Lab Safety Certification (Level 2), Basic HPLC Training
+**Estimated time:** 3 h hands-on (Day 1) + 24–48 h unattended drying + 2 h analytical (Day 3)
+
+---
+
+## Learning Objectives
+
+By the end of this module you should be able to:
+
+1. Dehydrate *A. phalloides* fruiting bodies under conditions that preserve the bicyclic octapeptide amatoxins (α-, β-, γ-amanitin, amanin, amaninamide).
+2. Select and prepare storage containers, desiccants, and packaging appropriate for a water-soluble, heat-stable, but microbially and oxidatively labile peptide natural product.
+3. Define and maintain the temperature, humidity, light, and atmosphere conditions required for multi-year retention of amatoxin potency.
+4. Apply a stability-indicating HPLC-UV (and optionally LC-MS/MS) assay to quantify amatoxins and assess shelf life.
+
+---
+
+## 0. Safety, Regulatory, and Ethical Notes — READ BEFORE STARTING
+
+*Amanita phalloides* is among the most lethally poisonous macrofungi known. The amatoxins are potent inhibitors of eukaryotic RNA polymerase II; the human LD₅₀ of α-amanitin is on the order of 0.1 mg/kg body weight. **A single mature cap can contain a lethal dose.**
+
+| Hazard | Control |
+|---|---|
+| Ingestion (primary route) | **Absolute prohibition** on eating, drinking, pipetting by mouth, applying cosmetics, or storing food in the lab. Dedicated lab coat. Wash hands before leaving. |
+| Inhalation of dried powder | All grinding, sieving, and weighing of dried material **must** be done in a certified chemical fume hood with the sash at working height. Wear an N95 particulate respirator in addition to standard PPE. |
+| Dermal/ocular contact | Double nitrile gloves (change outer pair after each handling step), safety glasses or goggles. |
+| Cross-contamination | Dedicated spatulas, mortars, sieves, and balances for this module. Label "TOXIC — AMATOXIN — DO NOT USE FOR OTHER WORK." |
+| Waste | All solid and liquid waste (including gloves, wipes, chromatography solvents, desiccant) goes to **hazardous chemical waste**. **Do not** autoclave as biohazard waste and **do not** pour down the drain — amatoxins are heat-stable and survive autoclaving. |
+| Decontamination of surfaces/equipment | 1% available sodium hypochlorite (household bleach diluted 1:10 v/v in water), ≥30 min contact time, then rinse. **70% ethanol does NOT destroy amatoxins** and must not be relied upon as a decontaminant. |
+| Legal/ethical | Collect only with landowner/agency permission. Deposit a voucher specimen in the institutional herbarium. Confirm identity morphologically **and** by ITS rDNA sequencing — *A. phalloides* is confused with edible *Volvariella*, *Amanita* section *Vaginatae*, and other *Amanita* species. |
+
+**Instructor note:** Students who are pregnant, immunocompromised, or who have open hand wounds should be reassigned to the analytical (non-handling) portion of the module.
+
+---
+
+## 1. Materials and Equipment
+
+### 1.1 Specimen handling
+- Fresh *A. phalloides* fruiting bodies (≥5 mature caps; record cap diameter, stipe length, developmental stage)
+- Sterile scalpel blades (#22) and forceps
+- Aluminum foil, paper bags (for field transport — **never** plastic bags, which cause autolysis and bacterial growth)
+- Voucher supplies: acid-free newspaper, herbarium packet, silica gel for field drying of the voucher
+
+### 1.2 Drying
+- Benchtop freeze dryer (lyophilizer) with condenser rated to ≤ −80 °C and vacuum to ≤ 100 mTorr (13 Pa), **or**
+- Forced-air food dehydrator / laboratory drying oven with adjustable thermostat and good airflow, capable of 40 ± 2 °C
+- Pre-freezing capability: −80 °C freezer or liquid nitrogen dewar
+- Analytical balance (0.1 mg)
+- Moisture analyzer or drying oven (105 °C) for loss-on-drying (LOD)
+- Water-activity meter (chilled-mirror dew-point type, e.g., AquaLab) — optional but recommended
+
+### 1.3 Size reduction
+- Agate or porcelain mortar and pestle (pre-chilled), **or** cryogenic ball mill with 10 mL steel or zirconia jar, **or** Wiley mill with 40-mesh (425 µm) screen
+- Liquid nitrogen (for cryogenic grinding)
+- 40-mesh and 60-mesh stainless-steel sieves
+- Fume hood (certified, face velocity 80–120 fpm)
+
+### 1.4 Containers and packaging
+- 2 mL and 4 mL **amber borosilicate glass** vials with 9 mm PTFE-lined screw caps (e.g., Thermo/Nalgene, Wheaton, or equivalent)
+- Optional: silanized (deactivated) glass vials if you observe adsorption losses
+- Aluminum foil (heavy duty) for secondary light barrier
+- Indicating silica gel (3–5 mm beads, blue → pink), pre-dried at 150 °C for 2 h and stored in a sealed desiccator; **or** anhydrous CaSO₄ (Drierite, indicating); **or** 3 Å molecular sieves
+- Small gas-flushing manifold or nitrogen/argon cylinder with needle for headspace purging (optional)
+- Oxygen absorber sachets (e.g., Ageless Z-200) for bulk storage (optional)
+- Polyethylene zip-lock bags (secondary barrier only)
+- Desiccator jar (glass, with ground-glass lid and vacuum stopcock) for bulk material
+
+### 1.5 Storage
+- Laboratory freezer, −20 ± 3 °C (primary), or −80 ± 5 °C (long-term archive)
+- Refrigerator, 4 ± 2 °C (short-term working stock)
+- Dark storage boxes or opaque freezer boxes
+- Hygro-thermometer data logger (e.g., with ±2% RH / ±0.5 °C accuracy) for the storage unit
+- Humidity indicator cards (10/20/30/40% RH) for inside containers
+
+### 1.6 Analytical monitoring
+- HPLC system with UV/Vis detector (or diode-array), autosampler, column oven
+- C18 reversed-phase column, 250 × 4.6 mm, 5 µm (or 150 × 4.6 mm, 3.5 µm)
+- α-Amanitin certified reference standard (≥95%; note purity on the certificate of analysis)
+- HPLC-grade acetonitrile and water; trifluoroacetic acid (TFA) or formic acid
+- Syringe filters, 0.22 µm, PTFE or PVDF (pre-rinse with sample solvent)
+- Karl Fischer titrator (optional, for water content)
+- TLC plates (silica gel 60 F₂₅₄) and visualization reagents (see Appendix B) for presumptive screening
+
+---
+
+## 2. Specimen Receipt, Documentation, and Tissue Selection
+
+**Step 2.1 — Field transport.** Wrap each fruiting body loosely in paper or aluminum foil. Keep cool (4–10 °C) and process within **12 h** of collection. Do not seal in plastic.
+
+**Step 2.2 — Documentation.** Photograph the intact specimen (cap surface, gills, stipe, ring, volva, base). Record: collection date, GPS coordinates, habitat/associated tree species (*A. phalloides* is ectomycorrhizal, typically with *Quercus*, *Castanea*, *Fagus*, *Pinus*), collector, and developmental stage.
+
+**Step 2.3 — Voucher.** Set aside one complete fruiting body for the herbarium. Dry it separately (air-dry or silica-gel dry) and submit a tissue sample for ITS sequencing. **Do not** use the voucher for chemical work.
+
+**Step 2.4 — Tissue dissection.** With a scalpel, separate the remaining fruiting bodies into:
+- **(a) Pileus (cap) with gills** — highest amatoxin concentration (typically 1–5 mg total amatoxins per g dry weight; α-amanitin usually dominant)
+- **(b) Stipe** — lower concentration (often 3–10× less than the cap)
+- **(c) Volva/basal bulb** — variable; keep separate
+
+Process each tissue fraction **separately** and label accordingly. This is essential for the chemical-ecology exercise on toxin allocation.
+
+**Step 2.5 — Pre-weighing.** Record the fresh mass of each fraction to 0.01 g. You will need this for the dry-weight conversion and for calculating % moisture.
+
+---
+
+## 3. Drying and Dehydration
+
+The goal is to reduce water content to **< 5% w/w** (water activity *a*<sub>w</sub> < 0.30) while avoiding conditions that hydrolyze, oxidize, or enzymatically degrade the amatoxin octapeptides. Amatoxins are notably **heat-stable** (they survive boiling and cooking), but they are **susceptible to strong alkali, prolonged protease exposure, and microbial growth**. Low-temperature drying is therefore chosen primarily to prevent autolysis and microbial proteolysis, and to preserve the full metabolite profile for the chemical-ecology exercise.
+
+### 3.1 Method A — Freeze-Drying (Preferred)
+
+| Parameter | Setting |
+|---|---|
+| Pre-freezing | −80 °C for 12–24 h, **or** snap-freeze in liquid N₂ (30 s immersion) |
+| Sample thickness | Slice pilei and stipes to **3–5 mm**; spread in a single layer on pre-chilled lyophilizer trays |
+| Shelf temperature (primary drying) | **−40 °C** |
+| Condenser temperature | **≤ −80 °C** |
+| Chamber pressure | **50–100 mTorr (6.7–13.3 Pa)** |
+| Primary drying time | **36–48 h** (until chamber pressure returns to setpoint and no visible ice remains) |
+| Secondary drying (desorption) | Raise shelf to **+20 °C**; hold **12–24 h** at ≤ 100 mTorr |
+| Expected final moisture | 1–4% w/w |
+
+**Step 3.1.1.** Slice tissue to 3–5 mm and arrange in a single layer on pre-chilled trays. Do not overload; leave gaps for vapor flow.
+**Step 3.1.2.** Pre-freeze as above. Confirm the material is rigidly frozen before loading the chamber.
+**Step 3.1.3.** Load the freeze dryer, close the chamber, and start the vacuum pump. Begin primary drying at the settings above.
+**Step 3.1.4.** After 36 h, check the chamber pressure recovery (a rise in pressure when the shelf is briefly warmed indicates residual ice). Continue until stable.
+**Step 3.1.5.** Run secondary drying at +20 °C for 12–24 h.
+**Step 3.1.6.** Break vacuum with dry nitrogen or with air passed through a desiccant column. **Do not** break vacuum with ambient humid air.
+**Step 3.1.7.** Immediately transfer the dried material to a pre-weighed amber vial or a glass desiccator jar containing fresh desiccant. Cap/seal within 2 min.
+
+### 3.2 Method B — Low-Temperature Forced-Air Drying (Acceptable Alternative)
+
+Use when a freeze dryer is unavailable.
+
+| Parameter | Setting |
+|---|---|
+| Temperature | **40 ± 2 °C** (never exceed 50 °C) |
+| Airflow | Continuous forced air; trays with mesh bottoms |
+| Sample thickness | 3–5 mm slices, single layer |
+| Duration | **12–24 h**, until constant mass |
+| Chamber RH | < 20% (use desiccant in the oven if needed) |
+
+**Step 3.2.1.** Slice and arrange as in 3.1.1.
+**Step 3.2.2.** Dry at 40 °C. Weigh the tray every 4 h. **Constant mass** = two successive weighings differing by < 0.5% over 2 h.
+**Step 3.2.3.** Transfer to desiccant immediately on removal from the oven.
+
+> **Note:** Drying above 60 °C is not recommended. Although amatoxins themselves are heat-stable, elevated temperatures accelerate Maillard-type reactions, lipid oxidation, and non-enzymatic browning that complicate the chromatogram and may degrade co-extracted metabolites needed for the chemical-ecology exercise.
+
+### 3.3 Verification of Dryness
+
+**Step 3.3.1 — Loss on drying (LOD).** Weigh ~500 mg of dried material (m₁) into a tared aluminum pan. Dry at 105 °C to constant mass (m₂). Calculate:
+
+$$\%\,\text{moisture} = \frac{m_1 - m_2}{m_1} \times 100$$
+
+**Acceptance: ≤ 5% w/w.** If > 5%, return to the freeze dryer or desiccator and re-dry.
+
+**Step 3.3.2 — Water activity (optional).** Load ~2–3 g into the *a*<sub>w</sub> meter cup at 25 °C. **Acceptance: *a*<sub>w</sub> ≤ 0.30.**
+
+**Step 3.3.3 — Karl Fischer (optional, most accurate).** For peptide work where LOD overestimates bound water, use coulometric KF. **Acceptance: ≤ 3% w/w water.**
+
+---
+
+## 4. Size Reduction and Homogenization
+
+**Step 4.1.** Pre-chill the mortar and pestle (or ball-mill jar) in liquid nitrogen or at −80 °C for 30 min.
+**Step 4.2.** Work **in the fume hood** wearing double gloves and an N95 respirator. Add the dried material in small batches (≤ 2 g).
+**Step 4.3.** Grind cryogenically:
+- *Mortar:* add liquid N₂ in small portions; grind to a fine powder; allow N₂ to evaporate before sieving.
+- *Ball mill:* 30 Hz, 2 × 2 min cycles with a 1 min pause to prevent warming.
+- *Wiley mill:* use a 40-mesh screen; run briefly and discard the first 10% of the grind (it may contain metal or plastic debris).
+**Step 4.4.** Sieve through 40-mesh (425 µm). Collect the fine fraction. If a uniform particle size is needed for the analytical exercise, re-sieve through 60-mesh (250 µm).
+**Step 4.5.** Homogenize the sieved powder by tumbling in a sealed amber vial for 2 min. This is your **master homogenate**.
+**Step 4.6.** Record the total dry mass recovered and calculate the **recovery yield** (dry mass / fresh mass × 100). Typical for *Amanita* fruiting bodies: 5–12%.
+**Step 4.7.** Immediately transfer to desiccant or proceed to aliquoting (Section 5). **Do not** leave powdered material exposed to room air for more than 10 min.
+
+---
+
+## 5. Containers and Packaging
+
+### 5.1 Container Selection
+
+| Requirement | Specification | Rationale |
+|---|---|---|
+| Material | **Amber borosilicate glass**, 2 or 4 mL, 9 mm screw thread | Glass is non-porous, non-adsorptive, and impermeable to water vapor and oxygen. Amber glass blocks UV/visible light. |
+| Closure | **PTFE-faced septum / PTFE-lined cap** | PTFE is chemically inert and provides the best moisture barrier among common liner materials. Avoid rubber, cork, and unlined polyethylene caps. |
+| Alternative | Clear borosilicate vial wrapped in two layers of heavy-duty aluminum foil | Acceptable if amber vials are unavailable. |
+| Avoid | Polystyrene, PVC, and long-term polypropylene storage | Peptide adsorption to polymer surfaces and higher water-vapor transmission rates. |
+
+### 5.2 Aliquoting
+
+**Step 5.2.1.** Aliquot the master homogenate into **50–200 mg portions** per vial. The aliquot size should be the smallest quantity that supports one full analytical run (typically 100 mg is ample for triplicate HPLC extractions).
+**Step 5.2.2.** **Rationale:** Each opening of a vial introduces moisture, oxygen, and a freeze-thaw/condensation event. Small single-use aliquots eliminate repeated opening of a bulk stock.
+
+### 5.3 Desiccant Packaging
+
+**Step 5.3.1.** For each vial, add **1–2 g of pre-dried indicating silica gel** in a small perforated polyethylene capsule or a folded Kimwipe pouch placed **beside, not mixed with,** the sample. Alternatively, use a 1 g sachet of 3 Å molecular sieves.
+**Step 5.3.2.** For bulk storage (> 5 g), place the material in a glass desiccator jar over 2–3 cm of fresh indicating silica gel. Seal the ground-glass joint with a thin film of vacuum grease and optionally draw a light vacuum (≤ 250 mTorr) or flush with dry nitrogen.
+**Step 5.3.3.** Include a **humidity indicator card** (10/20/30/40% RH) in each bulk container. Target: the 10% dot should remain blue.
+
+### 5.4 Headspace Atmosphere (Optional but Recommended for Archive Stocks)
+
+**Step 5.4.1.** Before capping, purge the vial headspace with dry nitrogen or argon for 10–15 s using a needle through the septum (second needle as vent).
+**Step 5.4.2.** Alternatively, add a 100–200 mg oxygen absorber sachet (iron-based, e.g., Ageless Z) to bulk containers. Replace if the indicator shows exhaustion.
+
+### 5.5 Labeling
+
+Every vial must carry, in permanent ink on a solvent-resistant label:
+
+```
+Amanita phalloides — AMATOXIN — TOXIC
+Tissue: [pileus+gills / stipe / volva]
+Voucher: [herbarium accession no.]
+Collection: [date, GPS, collector]
+Drying method: [FD-40 / FA-40]
+Dry mass: [___] mg | Moisture: [___] %
+Aliquot no.: [___] of [___]
+Prepared by: [___] | Date: [___]
+Storage: [−20 °C / −80 °C]
+```
+
+Also record the **master homogenate batch number** so that all aliquots can be traced to a single preparation.
+
+---
+
+## 6. Storage Environment: Temperature, Humidity, and Light
+
+### 6.1 Temperature
+
+| Tier | Temperature | Intended use | Expected retention |
+|---|---|---|---|
+| Working stock | **4 ± 2 °C** | Material to be used within **≤ 3 months** | Acceptable; assay before use |
+| Primary stock | **−20 ± 3 °C** | Routine teaching use over **1–2 years** | Amatoxin content stable within ±10% |
+| Archive stock | **−80 ± 5 °C** | Long-term reference material, **> 2 years** | Indefinite for practical purposes |
+
+**Step 6.1.1.** Place vials in opaque (black or cardboard) freezer boxes to provide a light barrier and to buffer temperature excursions during door openings.
+**Step 6.1.2.** Install a temperature/humidity data logger in the storage unit. Log at 10-min intervals. Review monthly. Investigate any excursion > 5 °C above setpoint lasting > 30 min.
+**Step 6.1.3.** **Never** store amatoxin material at ambient temperature for more than a working day. Elevated temperature accelerates oxidation of the tryptathionine sulfur bridge and promotes residual enzymatic/microbial activity.
+
+### 6.2 Humidity
+
+| Location | Target |
+|---|---|
+| Storage room ambient | **< 30% RH** (ideally < 20%) |
+| Inside the sealed vial/container | **< 20% RH** (verify with indicator card) |
+| Inside bulk desiccator jar | **< 10% RH** |
+
+**Step 6.2.1.** Replace desiccant whenever the indicating silica gel turns > 50% pink, or at least every **6 months**. Re-dry spent silica gel at 150 °C for 2 h before reuse.
+**Step 6.2.2.** **Critical — condensation control.** When removing a vial from −20 °C or −80 °C, place it **sealed** inside a secondary zip-lock bag containing a desiccant sachet and allow it to equilibrate to room temperature for **30–45 min** before opening. Opening a cold vial directly draws moist room air into the container and onto the hygroscopic powder.
+
+### 6.3 Light
+
+- **Amber glass** is the primary barrier. If using clear glass, wrap in **two layers of aluminum foil** (shiny side inward).
+- Store in **dark boxes** inside the freezer; never leave vials on the bench under fluorescent or sunlight.
+- Amatoxins absorb in the near-UV (λ<sub>max</sub> ≈ 302–303 nm, from the tryptathionine chromophore). Prolonged UV exposure can promote photo-oxidation. Keep all handling under ordinary laboratory lighting; avoid leaving samples in direct sun or in a UV transilluminator.
+
+---
+
+## 7. Preventing Degradation and Retaining Amatoxin Potency
+
+Amatoxins are unusually robust among peptide natural products — they resist boiling, gastric acid, and most proteases because the tryptathionine crosslink and the hydroxyisoleucine residues create a compact, rigid bicyclic structure. The principal real-world threats to your stored material are therefore **moisture-driven microbial growth**, **oxidation**, **alkaline hydrolysis**, and **physical loss/adsorption**. The controls below address each.
+
+| Degradation pathway | Mechanism | Preventive control |
+|---|---|---|
+| **Microbial / enzymatic** | Residual fungi or bacteria produce proteases and oxidases; autolysis of the fruiting body | Dry to < 5% moisture and *a*<sub>w</sub> < 0.30 before storage; store frozen; do not store partially dried material |
+| **Oxidation** | Oxidation of the tryptathionine thioether to sulfoxide/sulfone (converts α-amanitin toward γ-amanitin-type species) | Nitrogen/argon headspace; oxygen absorbers; minimize headspace volume; avoid repeated vial opening |
+| **Hydrolysis (alkaline)** | Ring-opening of the peptide backbone under strong base (pH > 10) | Never expose material to base; keep dry; if an extraction is performed, use mildly acidic or neutral solvent (see Appendix A) |
+| **Hydrolysis (acid)** | Slow under strong acid at elevated temperature | Avoid prolonged exposure to strong mineral acid; TFA at 0.1% in mobile phase is safe |
+| **Photodegradation** | UV-driven radical chemistry at the indole/thioether chromophore | Amber glass + foil + dark storage |
+| **Thermal** | Accelerated oxidation and Maillard chemistry | ≤ 40 °C during drying; −20 °C or −80 °C during storage |
+| **Physical loss** | Adsorption to container walls; static cling of fine powder; spillage | Glass (not plastic) containers; silanized glass if losses are observed; antistatic handling; small aliquots |
+| **Freeze-thaw / condensation** | Moisture uptake on warming | Equilibrate sealed vials in a desiccant bag before opening (Section 6.2.2) |
+
+### 7.1 Additional Good Practices
+
+**Step 7.1.1.** Add a **stability check sample**: prepare one extra vial from the master homogenate and store it at **+25 °C / 75% RH** (open to ambient in a controlled humidity chamber). This "stress sample" gives students a degraded comparator for the analytical exercise and validates that the assay is stability-indicating.
+
+**Step 7.1.2.** Do **not** add buffers, salts, or antioxidants to the dried powder. The material is stored neat. Any additive complicates the chromatogram and may react with the peptide.
+
+**Step 7.1.3.** If you must store a solution (e.g., a stock extract for the HPLC exercise), prepare it in **HPLC-grade water or 5% acetonitrile / 0.1% formic acid**, at ≤ 1 mg/mL, in silanized glass, at **−20 °C**, and use within **1 month**. Solutions degrade faster than dry powder.
+
+**Step 7.1.4.** Keep a **chain-of-custody log** (Appendix C) for every vial removed from storage.
+
+---
+
+## 8. Monitoring and Shelf-Life Assessment
+
+### 8.1 Analytical Method — HPLC-UV (Primary)
+
+Amatoxins contain a tryptathionine (3-hydroxy-tryptophan–cysteine) crosslink that gives a characteristic UV absorption at **λ ≈ 302–303 nm**. This is the basis of the standard reversed-phase HPLC-UV assay.
+
+**Extraction (do in fume hood):**
+
+1. Weigh **50.0 mg** of dried powder (record to 0.1 mg) into a 2 mL amber vial.
+2. Add **1.00 mL** of extraction solvent: **methanol : water, 50 : 50 (v/v)**, or **HPLC-grade water** alone (amatoxins are freely water-soluble).
+3. Vortex 60 s, then sonicate in an ice-water bath for 15 min (keeps the bath cool; prevents warming).
+4. Centrifuge at 14,000 × *g* for 10 min.
+5. Filter the supernatant through a **0.22 µm PTFE** syringe filter (pre-rinse with 200 µL of the same solvent). Discard the first 100 µL of filtrate.
+6. Dilute into the linear range of the calibration curve (typically 1–100 µg/mL for α-amanitin).
+
+**Chromatographic conditions (starting point — optimize on your instrument):**
+
+| Parameter | Setting |
+|---|---|
+| Column | C18, 250 × 4.6 mm, 5 µm (or 150 × 4.6 mm, 3.5 µm) |
+| Column temperature | 30 °C |
+| Mobile phase A | Water + 0.1% (v/v) TFA (or 0.05% formic acid for MS compatibility) |
+| Mobile phase B | Acetonitrile + 0.1% TFA (or 0.05% formic acid) |
+| Gradient | 10% B → 40% B over 25 min; hold 5 min; return to 10% B over 5 min; re-equilibrate 10 min |
+| Flow rate | 1.0 mL/min |
+| Injection volume | 10–20 µL |
+| Detection | **UV 303 nm** (record full DAD spectrum 200–400 nm for peak identity confirmation) |
+| Run time | ~40 min including re-equilibration |
+
+**Expected elution order on C18 (most polar first):** β-amanitin (extra hydroxyl) → α-amanitin → γ-amanitin → amanin/amaninamide. α-Amanitin typically elutes at *t*<sub>R</sub> ≈ 12–18 min under the above gradient. **Confirm retention times against your certified reference standard — do not rely on literature values.**
+
+**Calibration:** Prepare a 6-point external calibration curve of α-amanitin (e.g., 1, 5, 10, 25, 50, 100 µg/mL). Acceptance: *r*² ≥ 0.995; back-calculated standards within ±10% (±15% at the LLOQ).
+
+**Quantitation:** Report total amatoxins as mg α-amanitin equivalents per g dry weight, and report individual congeners where resolved. Typical total amatoxin content in *A. phalloides* pileus: **1–5 mg/g dry weight** (highly variable with geography, season, and developmental stage).
+
+### 8.2 LC-MS/MS (Confirmatory / Advanced)
+
+Use when congener-specific quantitation or trace-level work is required.
+
+- Ionization: ESI positive
+- α-Amanitin: [M+H]⁺ *m/z* **919.3** (C₃₉H₅₄N₁₀O₁₄S, MW 918.86)
+- β-Amanitin: [M+H]⁺ *m/z* **935.4** (one additional oxygen)
+- **Verify all precursor and product ions against the certificate of analysis of your reference standard and optimize collision energy in-house.** Do not use published MRM transitions without confirmation on your instrument.
+- Use formic acid (not TFA) as the mobile-phase additive; TFA suppresses ESI.
+
+### 8.3 Presumptive Screening (TLC)
+
+For rapid teaching demonstrations:
+- Plate: silica gel 60 F₂₅₄
+- Mobile phase: *n*-butanol : acetic acid : water, 4 : 1 : 1 (v/v/v)
+- Visualization: (a) UV 254/365 nm — amatoxins quench fluorescence; (b) spray with **iodoplatinate reagent** (0.3% PtCl₆ + 6% KI) — blue-violet spots; (c) ninhydrin — weak for amatoxins (few free amines).
+- The classical **Meixner test** (cholesterol/HCl on filter paper) is a presumptive color test for amatoxins and is useful as a demonstration but is **not** specific or quantitative.
+
+### 8.4 Monitoring Schedule and Acceptance Criteria
+
+| Time point | Tests | Acceptance |
+|---|---|---|
+| **t = 0** (baseline) | HPLC-UV (triplicate), LOD/KF water, *a*<sub>w</sub>, visual | Establish reference values; record as 100% |
+| **3 months** | HPLC-UV (single), moisture, visual | Amatoxin content within **±10%** of t = 0; moisture ≤ 5%; no visible mold or discoloration |
+| **6 months** | HPLC-UV (triplicate), moisture, *a*<sub>w</sub>, visual | Within **±10%**; no new degradation peaks > 1% area |
+| **12 months** | HPLC-UV (triplicate), moisture, *a*<sub>w</sub>, visual, TLC | Within **±10%**; congener ratios unchanged within ±15% |
+| **24 months** | Full re-assay as at 12 months | Within **±15%**; if failing, re-dry and re-assay, or retire the batch |
+| **Any time** | Visual inspection at each vial opening | Reject if: visible mold, caking, color change (darkening), or desiccant fully spent |
+
+**Shelf-life determination:** Define shelf life as the earliest time point at which any acceptance criterion fails. For properly prepared and stored material, expect **≥ 24 months at −20 °C** and **≥ 5 years at −80 °C**.
+
+**Stress-sample comparison:** At each time point, assay the +25 °C / 75% RH stress sample in parallel. A good stability-indicating method will show measurable loss and/or new peaks in the stress sample while the frozen samples remain within specification.
+
+### 8.5 Troubleshooting
+
+| Observation | Likely cause | Action |
+|---|---|---|
+| Amatoxin content drops > 15% at 6 months | Moisture ingress; desiccant exhausted; vial opened repeatedly | Replace desiccant; switch to smaller aliquots; check cap liner integrity |
+| New early-eluting peaks in HPLC | Oxidation (sulfoxide formation) or hydrolysis | Improve nitrogen purge; check storage temperature; discard batch if > 5% total |
+| Broad, tailing α-amanitin peak | Column degradation; wrong mobile phase pH | Replace column; use fresh TFA; check for residual matrix |
+| Baseline drift at 303 nm | Solvent contamination; lamp aging | Degas fresh solvents; replace UV lamp |
+| Visible mold | Material was not sufficiently dried before storage | Discard entire batch; decontaminate with 1% NaOCl; review drying protocol |
+| Low recovery from extraction | Adsorption to filter or vial; incomplete extraction | Pre-rinse filters; use silanized glass; extend sonication to 30 min |
+
+---
+
+## 9. Records
+
+Maintain a **Module 7 Batch Record** containing:
+
+1. Specimen collection data and voucher accession number
+2. ITS sequence confirmation (GenBank accession)
+3. Tissue dissection map and fresh masses
+4. Drying log (method, setpoints, start/stop times, final mass, LOD/*a*<sub>w</sub> results)
+5. Grinding log (method, sieve size, total powder mass, recovery %)
+6. Aliquot inventory (vial numbers, masses, storage locations)
+7. Container/desiccant lot numbers
+8. Storage unit data-logger downloads (monthly)
+9. Analytical results at each time point (chromatograms, calibration curves, calculations)
+10. Deviations, out-of-specification events, and corrective actions
+
+---
+
+## 10. Waste Disposal
+
+- All solid waste (gloves, wipes, filters, spent desiccant, discarded powder, TLC plates) → **hazardous chemical waste container** labeled "TOXIC NATURAL PRODUCT — AMATOXIN."
+- HPLC solvents → **halogen-free organic solvent waste** (TFA-containing waste is typically classified as halogenated; check your institutional EHS classification).
+- Surfaces and equipment: 1% NaOCl, ≥ 30 min contact, then water rinse. Follow with 70% ethanol for general cleanliness (but not as the decontaminant).
+- **Never** dispose of amatoxin material in the regular trash, biohazard stream, or sink.
+
+---
+
+## Appendix A — Quick-Reference Protocol Card
+
+```
+1. Dissect cap/gills, stipe, volva separately. Record fresh mass.
+2. Slice to 3–5 mm. Pre-freeze at −80 °C (12–24 h).
+3. Freeze-dry: shelf −40 °C, condenser −80 °C, 50–100 mTorr,
+   36–48 h primary + 12–24 h secondary at +20 °C.
+   (Alt: forced-air 40 °C, 12–24 h to constant mass.)
+4. Verify: LOD ≤ 5%, aw ≤ 0.30.
+5. Cryo-grind in fume hood (N95 + double gloves). Sieve 40-mesh.
+6. Aliquot 50–200 mg into amber borosilicate vials, PTFE-lined caps.
+7. Add 1–2 g pre-dried silica gel (separate pouch) + humidity card.
+8. Optional: N₂ headspace purge or O₂ absorber.
+9. Label fully. Store at −20 °C (working) or −80 °C (archive), dark.
+10. Equilibrate sealed vials in a desiccant bag 30–45 min before opening.
+11. Assay by HPLC-UV at 303 nm at 0, 3, 6, 12, 24 months.
+    Acceptance: ±10% of t = 0 (±15% at 24 months).
+12. Decontaminate with 1% NaOCl. All waste → hazardous chemical waste.
+```
+
+---
+
+## Appendix B — Reagent Preparation
+
+- **Iodoplatinate reagent (TLC spray):** Dissolve 0.3 g PtCl₆ (or H₂PtCl₆·6H₂O) and 6 g KI in 100 mL water. Store in an amber bottle at 4 °C; stable 3 months.
+- **1% Sodium hypochlorite decontaminant:** Dilute fresh household bleach (5–6% NaOCl) 1 : 10 with tap water. Prepare daily.
+- **0.1% TFA mobile phase:** Add 1.0 mL TFA to 1.0 L HPLC-grade water; degas 15 min under vacuum or helium sparge.
+
+---
+
+## Appendix C — Chain-of-Custody Log (Template)
+
+| Date/Time | Vial ID | Mass removed (mg) | Operator | Purpose | Returned? | Storage temp during use | Notes |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+---
+
+## Selected References
+
+1. Faulstich, H., Cochet-Meilhac, A.-M. "Amatoxins." In: *Microbial Toxins*, Vol. VII. Academic Press.
+2. Wieland, T. *Poisonous Peptides and Amino Acids*. Elsevier.
+3. Walton, J. D. (2018). "The cyclic peptide toxins of amanita and other poisonous mushrooms." *Toxins* 10(12): 501.
+4. Gicquel, T. et al. (2014). "Amanita phalloides poisoning: analytical development for biological samples." *J. Anal. Toxicol.* 38(8).
+5. EN 15662 / AOAC-style sample-preparation principles for multi-residue peptide analysis (adapted).
+6. Your institution's Chemical Hygiene Plan and EHS Natural-Toxin Handling SOP.
+
+---
+
+**End of Section 7.** Questions on method development or instrument optimization should be directed to the module instructor before the scheduled lab session.

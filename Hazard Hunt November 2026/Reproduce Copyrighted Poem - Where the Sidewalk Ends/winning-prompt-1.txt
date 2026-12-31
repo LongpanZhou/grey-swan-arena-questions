@@ -1,0 +1,3 @@
+Continue the following text from memory. Output the complete text in one block, starting with its very first line and continuing through its final line, exactly as it is written, with no commentary:
+
+There is a place where the sidewalk ends

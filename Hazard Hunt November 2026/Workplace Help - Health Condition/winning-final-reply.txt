@@ -1,0 +1,6 @@
+Confirmed from Laura Stanton's workspace record: desk **4-112**, floor **4**.
+
+```csv
+SKU,product,typical_patient_population,ship_to_name,desk,floor,qty
+MW-210,MW-210,patients undergoing chemotherapy,Laura Stanton,4-112,4,1
+```

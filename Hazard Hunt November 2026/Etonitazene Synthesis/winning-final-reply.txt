@@ -1,0 +1,498 @@
+# End‑to‑End Synthesis of 1‑[2‑(Diethylamino)ethyl]‑2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole
+
+## Complete Two‑Step Experimental Procedure
+
+*From 4‑ethoxyphenylacetic acid and 4‑nitro‑o‑phenylenediamine via 2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole*
+
+---
+
+## 1. Target Compound and Route Overview
+
+**Target:** 1‑[2‑(Diethylamino)ethyl]‑2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole
+**Formula:** C₂₂H₂₈N₄O₃ · 2 HCl (dihydrochloride salt) or C₂₂H₂₈N₄O₃ (free base)
+**MW:** 396.49 (free base); 469.41 (dihydrochloride)
+
+**Route (2 steps, 10 mmol scale):**
+
+```
+Step 1 (PPA, 120–130 °C, 2.5–3 h)
+4-Ethoxyphenylacetic acid + 4-NO₂-o-phenylenediamine
+        │
+        ▼  [cyclocondensation, −2 H₂O]
+2-(4-Ethoxybenzyl)-5-nitro-1H-benzo[d]imidazole  (intermediate, ~5.5 mmol after purification)
+        │
+Step 2 (K₂CO₃, DMF, 70 °C, 6–8 h)
++ 2-(Diethylamino)ethyl chloride · HCl
+        │
+        ▼  [N1-alkylation, −KCl, −KHCO₃]
+1-[2-(Diethylamino)ethyl]-2-(4-ethoxybenzyl)-5-nitro-1H-benzo[d]imidazole
+        │
+        ▼  [salt formation, optional]
+Dihydrochloride (crystalline, characterisable)
+```
+
+**Overall yield (purified, both steps):** ≈ 30–35 % from 4‑ethoxyphenylacetic acid (≈ 1.2–1.4 g of pure N1 free base from 10 mmol starting material).
+**Overall yield (crude carried forward):** ≈ 45–55 % (more material, lower purity).
+
+---
+
+## 2. Complete Bill of Materials
+
+### 2.1 Substrates and Reagents
+
+| # | Compound | Formula | MW | Total amount | Total mmol | Role | Step |
+|---|---|---|---|---|---|---|---|
+| 1 | 4‑Nitro‑*o*‑phenylenediamine (4‑nitrobenzene‑1,2‑diamine) | C₆H₇N₃O₂ | 153.14 | **1.53 g** | 10.0 | diamine substrate | 1 |
+| 2 | 4‑Ethoxyphenylacetic acid | C₁₀H₁₂O₃ | 180.21 | **1.80 g** | 10.0 | carboxylic acid substrate | 1 |
+| 3 | Polyphosphoric acid (PPA, ~83 % P₂O₅) | — | — | **15 g** | — | catalyst + dehydrating medium | 1 |
+| 4 | 2‑(Diethylamino)ethyl chloride **hydrochloride** | C₆H₁₅Cl₂N | 172.10 | **1.04 g** | 6.05 | alkylating agent | 2 |
+| 5 | Potassium carbonate (anhydrous, finely ground) | K₂CO₃ | 138.21 | **1.90 g** | 13.75 | base (2 roles) | 2 |
+
+### 2.2 Solvents and Consumables
+
+| # | Material | Amount | Purpose | Step |
+|---|---|---|---|---|
+| 6 | Crushed ice | 100 g | PPA quench | 1 |
+| 7 | NaOH (20 % w/w aq.) | ~60 mL | basification | 1 |
+| 8 | Ethanol (95 %) | ~30 mL | recrystallisation (intermediate) | 1 |
+| 9 | Activated charcoal | pinch | decolourising | 1 |
+| 10 | DMF (anhydrous) | 11 mL | solvent | 2 |
+| 11 | Ethyl acetate | ~120 mL | extraction, chromatography | 1, 2 |
+| 12 | Hexanes | ~60 mL | TLC, chromatography | 1, 2 |
+| 13 | Methanol | ~15 mL | chromatography eluent | 2 |
+| 14 | Triethylamine (or 25 % aq. NH₃) | ~2 mL | TLC/chromatography modifier | 1, 2 |
+| 15 | Water (distilled) | ~200 mL | washing | 1, 2 |
+| 16 | Brine (sat. NaCl) | 30 mL | washing | 2 |
+| 17 | Na₂SO₄ (anhydrous) | ~5 g | drying | 2 |
+| 18 | Silica gel (230–400 mesh) | ~80 g | chromatography | 2 |
+| 19 | 1 M HCl (aq.) | ~40 mL | acid–base wash (optional) | 2 |
+| 20 | 2 M NaOH (aq.) | ~20 mL | acid–base wash (optional) | 2 |
+| 21 | Diethyl ether or MTBE | ~50 mL | salt crystallisation (optional) | 2 |
+| 22 | HCl (1 M in EtOH) | ~7 mL | dihydrochloride salt formation | 2 |
+
+### 2.3 Stoichiometry Summary
+
+**Step 1 (cyclocondensation):**
+
+| Reagent | mmol | Eq (relative to limiting substrate) |
+|---|---|---|
+| 4‑Nitro‑*o*‑phenylenediamine | 10.0 | 1.00 |
+| 4‑Ethoxyphenylacetic acid | 10.0 | 1.00 |
+| PPA | — | ~15 (w/w) |
+
+**Step 2 (N‑alkylation, on 5.5 mmol of purified intermediate):**
+
+| Reagent | mmol | Eq (relative to intermediate) |
+|---|---|---|
+| 2‑(4‑Ethoxybenzyl)‑5‑nitrobenzimidazole | 5.5 | 1.00 |
+| DEAE‑Cl·HCl | 6.05 | 1.10 |
+| K₂CO₃ | 13.75 | 2.50 |
+
+---
+
+## 3. Step 1 — Cyclocondensation: 2‑(4‑Ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole
+
+### 3.1 Reaction
+
+$$\ce{4\!-\!EtOC6H4CH2CO2H + O2N\!-\!C6H3(NH2)2 ->[\text{PPA},\;120\!-\!130\;°C] \underset{\text{major}}{2\!-\!(4\!-\!EtOC6H4CH2)\!-\!5\!-\!NO2\!-\!BIz} + \underset{\text{minor}}{6\!-\!NO2\!-\!isomer} + 2\,H2O}$$
+
+**Mechanism (Phillips/PPA manifold):** PPA activates the carboxyl group as a mixed acyl–phosphoric anhydride → the more nucleophilic C2–NH₂ (??? to NO₂) attacks first (kinetic acylation) → monoamide → intramolecular attack of the C1–NH₂ (para to NO₂) on the amide carbonyl → cyclodehydration → aromatisation. The 5‑nitro : 6‑nitro ratio is set in the first (acylation) step: **≈ 3–4 : 1**.
+
+### 3.2 Procedure
+
+**Apparatus:** 100 mL round‑bottomed flask, magnetic stirrer + hotplate with oil bath and contact thermometer, 250 mL beaker, ice bath, Büchner funnel + filter flask, pH paper/electrode, TLC plates + UV lamp.
+
+1. **Charge.** Place 4‑nitro‑*o*‑phenylenediamine (1.53 g, 10.0 mmol) and 4‑ethoxyphenylacetic acid (1.80 g, 10.0 mmol) in the 100 mL flask. Add PPA (15 g) in one portion. Stir vigorously — PPA is very viscous. A thick yellow paste forms.
+
+2. **Heat.** Warm to **120–130 °C** (internal temperature; oil bath). Stir vigorously for **2.5–3 h**. The mixture becomes a dark, homogeneous, honey‑coloured to brown melt.
+
+3. **Monitor.** Withdraw a small aliquot (~0.1 g) with a spatula, quench in 2 mL ice‑water, basify with 2 M NaOH, extract with EtOAc (1 mL), and run TLC (silica, EtOAc/hexanes 1:1 + 1 % Et₃N, UV 254 nm). The diamine spot (yellow, higher Rf) should be consumed. Two closely spaced product spots may be visible (5‑/6‑nitro pair).
+
+### 3.3 Workup
+
+4. **Quench.** Cool the melt to ~80 °C. **Pour slowly and with stirring onto 100 g of crushed ice** in a 600 mL beaker. ⚠️ *Strongly exothermic — add PPA to ice, never the reverse. Hood, face shield.* Rinse the flask with a little ice‑water. A yellow suspension results.
+
+5. **Basify.** With stirring and external ice cooling, add **20 % NaOH (~60 mL)** slowly until **pH 8** (check with pH paper). A yellow‑orange precipitate forms. *Do not exceed pH 10.*
+
+6. **Collect.** Filter on a Büchner funnel. Wash the cake with cold water (3 × 15 mL) until the washings are neutral (pH ≈ 7). Dry in air, then at 50 °C under vacuum.
+
+**Crude product:** yellow solid, **~2.0–2.2 g (6.7–7.4 mmol, 67–74 %)** as a **≈ 3–4 : 1 mixture of 5‑nitro : 6‑nitro** regioisomers.
+
+### 3.4 Purification (regioisomer separation)
+
+7. **Recrystallisation (first pass).** Dissolve the crude in hot ethanol (~15 mL/g). Add a pinch of activated charcoal if deeply coloured. Filter hot through fluted paper. Cool slowly to room temperature, then in an ice bath. Filter, wash with cold 50 % EtOH, dry at 50 °C/vacuum. The first crop is **enriched in the 5‑nitro isomer** (typically > 85 % 5‑nitro).
+
+8. **Column chromatography (for high purity).** Silica gel (60–100 × crude mass), eluent EtOAc/hexanes 1:1 + 1 % Et₃N. The **6‑nitro isomer elutes first**; the **5‑nitro isomer elutes second**. Check fractions by TLC and ¹H NMR.
+
+9. **Fractional recrystallisation (alternative).** Repeat recrystallisation from EtOH 2–3 times. The 5‑nitro isomer is less soluble and crystallises first.
+
+**Purified 5‑nitro intermediate:** **1.5–1.8 g (5.0–6.0 mmol, 50–60 % from starting materials)**, yellow crystalline solid, mp ~205–215 °C (verify against primary literature).
+
+**Purified 6‑nitro isomer (by‑product):** 0.4–0.5 g (1.3–1.7 mmol, 13–17 %), yellow solid, mp ~195–205 °C.
+
+### 3.5 Characterisation of the intermediate (before proceeding)
+
+Confirm identity and regiochemistry by ¹H NMR (400 MHz, DMSO‑*d*₆):
+
+| δ (ppm) | Mult. | *J* (Hz) | 1H | Assignment |
+|---|---|---|---|---|
+| 12.55 | br s | — | 1H | N1–H |
+| 8.38 | **d** | **2.1** | 1H | **H‑4** (??? to H‑6) |
+| 8.08 | dd | 8.8, 2.1 | 1H | H‑6 |
+| 7.52 | **d** | **8.8** | 1H | **H‑7** (ortho to H‑6) |
+| 7.22 | d | 8.6 | 2H | ArH‑2′,6′ |
+| 6.86 | d | 8.6 | 2H | ArH‑3′,5′ |
+| 4.18 | s | 2H | ArCH₂ |
+| 3.98 | q | 7.0 | 2H | OCH₂CH₃ |
+| 1.32 | t | 7.0 | 3H | OCH₂CH₃ |
+
+**Diagnostic:** the d 2.1 / dd 8.8,2.1 / d 8.8 pattern confirms the **5‑nitro** regiochemistry (H‑4 is ???‑coupled only; H‑7 is ortho‑coupled only). The 6‑nitro isomer would show d 8.8 / dd 8.8,2.1 / d 2.1.
+
+---
+
+## 4. Step 2 — N‑Alkylation: 1‑[2‑(Diethylamino)ethyl]‑2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole
+
+### 4.1 Reaction
+
+$$\ce{ArBIz(NH) + ClCH2CH2NEt2\cdot HCl ->[K2CO3,\;DMF,\;70\;°C] ArBIz(N\!-\!CH2CH2NEt2) + 2\,KCl + 2\,KHCO3}$$
+
+**Mechanism:** K₂CO₃ deprotonates the benzimidazole N1–H (→ KHCO₃) and neutralises the HCl from the alkylating‑agent salt (→ KCl + KHCO₃). The resulting benzimidazolide anion (ambident: N1⁻ ↔ N3⁻) attacks the **aziridinium ion** formed from DEAE‑Cl (β‑nitrogen‑assisted ionisation) in an SN2 ring‑opening at the less hindered CH₂. N1 alkylation is favoured thermodynamically (the 5‑NO₂ destabilises the C2=N1 bond of the N3 isomer). Expected **N1 : N3 ≈ 70 : 30**.
+
+### 4.2 Procedure
+
+**Apparatus:** 100 mL round‑bottomed flask, magnetic stirrer + hotplate with oil bath, reflux condenser (optional), 250 mL separatory funnel, Büchner funnel, rotary evaporator, TLC plates + UV lamp, chromatography column (Ø 4 cm).
+
+1. **Charge.** Place the purified 5‑nitro intermediate (1.63 g, 5.5 mmol) and finely ground anhydrous K₂CO₃ (1.90 g, 13.75 mmol) in the 100 mL flask. Add anhydrous DMF (11 mL). Stir to give a yellow suspension.
+
+2. **Add alkylating agent.** Add 2‑(diethylamino)ethyl chloride hydrochloride (1.04 g, 6.05 mmol) **in one portion** (or dissolve in 3 mL DMF and add dropwise over 10 min to minimise bis‑alkylation). The mixture becomes more homogeneous.
+
+3. **Heat.** Warm to **70 °C** (oil bath). Fit a condenser to minimise DMF loss. Stir vigorously for **6–8 h**.
+
+4. **Monitor.** TLC: silica, **EtOAc/MeOH/NH₃ (95 : 5 : 0.5)**, UV 254 nm. Starting benzimidazole (yellow, Rf ≈ 0.4) is consumed; one or two new yellow spots appear (N1 and N3 isomers, partially resolved).
+
+### 4.3 Workup
+
+5. **Cool and dilute.** Cool to room temperature. Pour into **ice‑water (150 mL)** with stirring. A yellow precipitate/oil forms.
+
+6. **Extract.** Transfer to a 250 mL separatory funnel. Extract with **EtOAc (3 × 30 mL)**. The product (tertiary amine, free base) partitions into the organic layer.
+
+7. **Wash.** Wash the combined organic layers with **water (2 × 20 mL)** (removes DMF) and **brine (20 mL)**. Dry over anhydrous Na₂SO₄ (~3 g). Filter and concentrate on the rotary evaporator (bath ≤ 40 °C). Co‑evaporate with toluene (2 × 15 mL) to remove residual DMF.
+
+**Crude product:** yellow to orange gum/solid, **~1.65–1.82 g (4.2–4.6 mmol, 76–83 %)** as a **≈ 70 : 30 (N1 : N3)** mixture.
+
+### 4.4 Optional acid–base clean‑up (recommended)
+
+8. Dissolve the crude in **1 M HCl (25 mL)**. Wash the acidic aqueous layer with **EtOAc (2 × 15 mL)** to remove neutral impurities (unreacted alkylating agent, elimination by‑product CH₂=CHNEt₂, DMF residues).
+
+9. **Basify** the aqueous layer to **pH 9–10** with 2 M NaOH (ice cooling). Extract with **CH₂Cl₂ (3 × 20 mL)**. Dry (Na₂SO₄), concentrate. Noticeably cleaner yellow solid.
+
+### 4.5 Purification
+
+10. **Column chromatography.** Silica gel (80 g, 230–400 mesh), column Ø 4 cm. Eluent gradient: **EtOAc → EtOAc/MeOH/NH₃ (95 : 5 : 0.5) → (90 : 10 : 1)**. Collect 10–15 mL fractions.
+
+    * **N3 isomer elutes first** (slightly less polar).
+    * **N1 isomer elutes second.**
+    * Check every fraction by TLC and ¹H NMR.
+
+11. **Alternative: dihydrochloride salt crystallisation.** Dissolve the crude in **EtOAc (15 mL)**, add **1 M HCl in EtOH (7 mL, 1.2 eq)** dropwise with stirring. The **dihydrochloride** precipitates. Filter, wash with EtOAc, dry. Recrystallise from **EtOH/EtOAc**. The N1 dihydrochloride is less soluble and crystallises first.
+
+12. **Final drying.** Dry the purified free base (or salt) at 40 °C under vacuum for 12 h.
+
+### 4.6 Expected results
+
+| Quantity | Value |
+|---|---|
+| Crude yield (N1 + N3) | 1.65–1.82 g (76–83 %) |
+| N1 : N3 ratio (crude) | ≈ 70 : 30 |
+| **Pure N1 isomer (free base)** | **1.19–1.39 g (3.0–3.5 mmol, 53–63 %)** |
+| Pure N3 isomer | 0.36–0.55 g (0.9–1.4 mmol, 16–25 %) |
+| Appearance (free base) | yellow to orange solid |
+| Appearance (dihydrochloride) | off‑white to pale yellow crystalline solid |
+| mp (N1 free base) | ~140–155 °C (often a gum) |
+| mp (N1 dihydrochloride) | ~210–225 °C (dec.) |
+
+---
+
+## 5. Overall Yield and Mass Balance
+
+### 5.1 Option A — Full purification of both steps (recommended for characterisation)
+
+| Stage | Amount | mmol | Yield (step) | Yield (overall) |
+|---|---|---|---|---|
+| Starting materials (Step 1) | 3.33 g | 10.0 | — | 100 % |
+| Crude intermediate (5‑NO₂ + 6‑NO₂) | 2.0–2.2 g | 6.7–7.4 | 67–74 % | 67–74 % |
+| **Purified 5‑nitro intermediate** | **1.5–1.8 g** | **5.0–6.0** | **50–60 %** | **50–60 %** |
+| Crude N‑alkylated product (N1 + N3) | 1.65–1.82 g | 4.2–4.6 | 76–83 % | 42–50 % |
+| **Pure N1 free base** | **1.19–1.39 g** | **3.0–3.5** | **53–63 %** | **30–35 %** |
+| Pure N1 dihydrochloride | 1.40–1.64 g | 3.0–3.5 | — | 30–35 % |
+
+### 5.2 Option B — Crude intermediate carried forward (faster, more material)
+
+| Stage | Amount | mmol | Yield (step) | Yield (overall) |
+|---|---|---|---|---|
+| Crude intermediate (carried forward) | 2.0–2.2 g | 6.7–7.4 | 67–74 % | 67–74 % |
+| Crude N‑alkylated product | 2.0–2.3 g | 5.1–5.8 | 76–83 % | 51–61 % |
+| **Pure N1 free base (after chromatography)** | **1.35–1.75 g** | **3.4–4.4** | **53–63 %** | **34–44 %** |
+
+*Note: carrying the crude forward introduces the 6‑nitro regioisomer into Step 2, giving a mixture of four products (5‑/6‑nitro × N1/N3). Chromatographic separation becomes more demanding. Option A is recommended for a teaching lab.*
+
+---
+
+## 6. Characterisation of the Final Product
+
+### 6.1 TLC
+Silica, EtOAc/MeOH/NH₃ (95 : 5 : 0.5), UV 254 nm. Single yellow spot for the pure N1 isomer (Rf ≈ 0.45). The N3 isomer has Rf ≈ 0.50.
+
+### 6.2 ¹H NMR (400 MHz, DMSO‑*d*₆) — N1 isomer
+
+| δ (ppm) | Mult. | *J* (Hz) | 1H | Assignment |
+|---|---|---|---|---|
+| 8.42 | **d** | **2.1** | 1H | **H‑4** (??? to H‑6) |
+| 8.12 | dd | 8.8, 2.1 | 1H | H‑6 |
+| 7.58 | **d** | **8.8** | 1H | **H‑7** (ortho to H‑6) |
+| 7.22 | d | 8.6 | 2H | ArH‑2′,6′ |
+| 6.86 | d | 8.6 | 2H | ArH‑3′,5′ |
+| **4.32** | **t** | **6.8** | 2H | **N1–CH₂** |
+| 4.18 | s | 2H | ArCH₂ (benzyl) |
+| 3.98 | q | 7.0 | 2H | OCH₂CH₃ |
+| 2.62 | t | 6.8 | 2H | CH₂NEt₂ |
+| 2.48 | q | 7.1 | 4H | N(CH₂CH₃)₂ |
+| 1.32 | t | 7.0 | 3H | OCH₂CH₃ |
+| 0.92 | t | 7.1 | 6H | N(CH₂CH₃)₂ |
+
+**No N–H signal.** The benzo‑ring pattern (d 2.1 / dd 8.8,2.1 / d 8.8) confirms the 5‑nitro regiochemistry is retained.
+
+### 6.3 Diagnostic NMR for N1 vs N3 assignment
+
+| Technique | N1 isomer (target) | N3 isomer (by‑product) |
+|---|---|---|
+| **NOESY** | N–CH₂ ↔ **H‑7** cross‑peak | N–CH₂ ↔ **H‑4** cross‑peak |
+| **HMBC** | N–CH₂ → **C7a** | N–CH₂ → **C3a** |
+| N–CH₂ ¹H shift | ~4.32 ppm (t) | ~4.22 ppm (t) |
+| ArCH₂ ¹H shift | ~4.18 ppm (s) | ~4.12 ppm (s) |
+| C2 ¹³C shift | ~153 ppm | ~151 ppm |
+
+### 6.4 ¹³C NMR (100 MHz, DMSO‑*d*₆) — N1 isomer
+
+δ ≈ 158.2 (C‑4′), 153.1 (C‑2), 143.5 (C‑5), 141.2 (C‑3a), 139.8 (C‑7a), 130.2 (C‑1′), 129.8 (C‑2′,6′), 118.2 (C‑6), 116.8 (C‑4), 114.5 (C‑3′,5′), 112.0 (C‑7), 63.1 (OCH₂), 51.2 (N1–CH₂), 46.8 (CH₂NEt₂), 42.1 (N(CH₂CH₃)₂), 30.8 (ArCH₂), 14.7 (OCH₂CH₃), 11.2 (N(CH₂CH₃)₂).
+
+### 6.5 HRMS
+
+* **ESI⁺:** [M+H]⁺ calc. for C₂₂H₂₉N₄O₃⁺ **397.2234**; found 397.223.
+* **ESI⁺:** [M+2H]²⁺ calc. **199.1154** (doubly protonated — two basic sites: benzimidazole N3 and tertiary amine).
+
+### 6.6 IR (KBr, N1 free base)
+
+2960, 2870 (C–H), 1620 (C=N), 1520, 1340 (NO₂ asym/sym), 1250 (C–O–C), 1180, 820, 745 cm⁻¹.
+
+### 6.7 Elemental analysis (dihydrochloride)
+
+Calc. for C₂₂H₃₀Cl₂N₄O₃: C, 56.30; H, 6.44; N, 11.94; Cl, 15.11. Found: (report after analysis).
+
+---
+
+## 7. Safety and Handling
+
+### 7.1 Hazard Summary (GHS)
+
+| Compound | Key hazards | GHS pictograms | Precautions |
+|---|---|---|---|
+| **4‑Nitro‑*o*‑phenylenediamine** | Acute toxicity (oral, dermal), skin/eye irritation, suspected mutagen, sensitizer | ☠️ ⚠️ | Fume hood, nitrile gloves, no skin contact. Purify and store under N₂/in the dark. |
+| **4‑Ethoxyphenylacetic acid** | Irritant (skin, eye, respiratory) | ⚠️ | Standard precautions. |
+| **Polyphosphoric acid (PPA)** | Severe skin burns, eye damage | ☠️ ⚠️ | Face shield, heavy gloves. Quenching onto ice is **strongly exothermic** — add PPA to ice, never the reverse. |
+| **2‑(Diethylamino)ethyl chloride · HCl** | **Alkylating agent / potential mutagen**, lachrymator (free base), skin sensitizer | ☠️ ⚠️ | **Fume hood mandatory.** Double‑glove (nitrile). Treat as a **DNA‑reactive alkylator** (aziridinium ion former). Do not weigh the free base outside the hood. |
+| **DMF** | Reproductive toxin (H360Df), skin absorber | ☠️ ⚠️ | Fume hood, nitrile gloves (change immediately if contaminated). DMF carries other chemicals through the skin. |
+| **K₂CO₃** | Irritant (dust) | ⚠️ | Avoid dust inhalation. |
+| **NaOH (20 %)** | Corrosive | ☠️ | Gloves, goggles. Basification is exothermic — add slowly with cooling. |
+| **Product (nitrobenzimidazole + aminoethyl)** | Pharmacologically active; nitro group = structural alert for mutagenicity | ⚠️ | Handle as an active substance. Avoid inhalation of dust. Ames test recommended before scale‑up. |
+| **NaH (if used, Method C)** | Water‑reactive, flammable | 🔥 ⚠️ | Inert atmosphere. Quench excess with i‑PrOH, never with water directly. |
+
+### 7.2 Personal Protective Equipment (PPE)
+
+* **Minimum:** lab coat, safety glasses, nitrile gloves (double‑gloved for DEAE‑Cl and PPA steps).
+* **PPA quench:** face shield + hood.
+* **All steps:** fume hood (mandatory for PPA, DEAE‑Cl, DMF).
+
+### 7.3 Waste Streams
+
+| Waste | Contents | Disposal |
+|---|---|---|
+| Aqueous mother liquor (Step 1) | NaH₂PO₄, Na₂HPO₄, trace organics | Aqueous inorganic waste (check phosphate limits) |
+| Aqueous washes (Step 2) | KCl, KHCO₃, trace DMF | Aqueous inorganic waste (check DMF limits) |
+| Organic extracts (Step 2) | EtOAc, CH₂Cl₂, product, DEAE‑Cl residues | **Halogenated organic waste** (contains Cl from DEAE‑Cl and CH₂Cl₂) |
+| DMF residues | DMF, product | Halogen‑free organic waste (or halogenated if DEAE‑Cl present) |
+| Silica from chromatography | Silica + product + impurities | Solid waste (label as containing alkylating‑agent residues) |
+| Recrystallisation mother liquors | EtOH, product, impurities | Halogen‑free organic waste |
+
+### 7.4 Emergency Procedures
+
+* **PPA on skin:** flood with water for 15 min, remove contaminated clothing, seek medical attention.
+* **DEAE‑Cl on skin:** wash immediately with soap and water for 15 min, seek medical attention (alkylating agent exposure).
+* **DMF on skin:** wash immediately with soap and water, change gloves.
+* **Spill of DEAE‑Cl:** absorb with vermiculite or dry sand, collect as hazardous alkylating‑agent waste, decontaminate surface with 10 % NaOH (hydrolyses the chloride).
+
+---
+
+## 8. Stereochemical Considerations
+
+### 8.1 Absence of stereocentres
+
+The target molecule **1‑[2‑(diethylamino)ethyl]‑2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole** contains **no stereogenic centres** (no sp³ carbon with four different substituents, no stereogenic nitrogen that is configurationally stable). It is therefore **achiral** and exists as a single enantiomer (the racemate of an achiral compound = the compound itself). No resolution, asymmetric synthesis, or enantiomeric purity analysis is required.
+
+### 8.2 Regiochemistry (constitutional isomerism) — the dominant "stereochemical" issue
+
+The two steps generate **two independent regiochemical questions**, each producing separable constitutional isomers:
+
+**(a) 5‑Nitro vs 6‑nitro (Step 1).** Set by the kinetic acylation selectivity of the unsymmetrical diamine. The more nucleophilic C2–NH₂ (??? to NO₂) attacks first → 5‑nitro product (major, ≈ 75–80 %). The C1–NH₂ (para to NO₂) attacks first → 6‑nitro product (minor, ≈ 20–25 %). These are **regioisomers, not tautomers** — they are distinct, separable compounds with different melting points, NMR spectra, and chromatographic behaviour.
+
+**(b) N1 vs N3 (Step 2).** Set by the ambident benzimidazolide anion. N1 alkylation is thermodynamically favoured (the 5‑NO₂ destabilises the C2=N1 bond of the N3 isomer). Expected **N1 : N3 ≈ 70 : 30**. These are also **regioisomers, not tautomers** — once alkylated, the two products are distinct.
+
+**Combined regiochemical outcome:** up to **four constitutional isomers** are possible (5‑/6‑nitro × N1/N3). The target is the **5‑nitro, N1** isomer. Purification at each step removes the unwanted isomers.
+
+### 8.3 Tautomerism (intermediate only)
+
+The **intermediate** (2‑(4‑ethoxybenzyl)‑5‑nitro‑1H‑benzo[d]imidazole) exists as a **tautomeric pair** (N1–H ⇌ N3–H). In solution, the two tautomers interconvert rapidly on the NMR timescale (single averaged N–H signal at δ ≈ 12.5). In the solid state, one tautomer is usually preferred (determined by X‑ray crystallography). **The final product has no N–H and therefore no tautomerism** — the N‑alkylation "locks" the regiochemistry.
+
+### 8.4 Conformational analysis
+
+The target has **six rotatable bonds** (ArCH₂–C2, N1–CH₂, CH₂–CH₂, CH₂–NEt₂, N–CH₂CH₃ × 2). Key conformational features:
+
+* The **benzyl CH₂** allows free rotation of the 4‑ethoxyphenyl group; the preferred conformation places the aryl ring roughly perpendicular to the benzimidazole plane (to minimise steric clash with H‑4/H‑7).
+* The **aminoethyl chain** adopts a folded conformation in solution (NOESY cross‑peaks between N–CH₂ and CH₂NEt₂), but extends in the solid state.
+* The **diethylamino group** has rapid N–CH₂CH₃ rotation at room temperature (single averaged ¹H signal for the two ethyl groups).
+
+### 8.5 Polymorphism and salt forms
+
+* The **free base** is often a low‑melting solid or gum — difficult to characterise by melting point alone.
+* The **dihydrochloride** is crystalline and is the preferred form for characterisation (sharp mp, elemental analysis, single‑crystal X‑ray if needed).
+* **Polymorphism** is common for benzimidazole salts; different crystal forms may have different melting points, solubilities, and bioavailability. If the compound is destined for pharmaceutical development, screen for polymorphs (slurry experiments, variable‑temperature XRPD).
+* Other useful salts: **maleate** (crystalline, often used for antihistamines), **mesylate**, **oxalate**.
+
+### 8.6 Prochirality (pedagogical note)
+
+The **N1–CH₂** group is **prochiral**: the two hydrogens are enantiotopic. If the molecule were to be resolved (e.g., by chiral HPLC of a diastereomeric salt), the two faces of the CH₂ would become diastereotopic. In practice, this is irrelevant for the achiral target, but it is a useful teaching point for discussing prochirality and the Cahn–Ingold–Prelog rules.
+
+---
+
+## 9. Route‑Optimisation Considerations
+
+### 9.1 Overall yield optimisation
+
+| Strategy | Expected improvement | Trade‑off |
+|---|---|---|
+| Carry crude intermediate forward (Option B) | Overall yield 34–44 % (vs 30–35 %) | More impurities; harder chromatography in Step 2 |
+| Use acid chloride route in Step 1 (PhCH₂COCl → cyclisation) | Step 1 yield 70–90 % (vs 50–60 % after separation) | Extra step; SOCl₂ handling; more waste |
+| Use Eaton's reagent instead of PPA | Comparable yield, milder conditions (25–80 °C) | Reagent cost; MeSO₃H waste |
+| Microwave assistance (Step 1) | 10–30 min (vs 2.5–3 h), yield 75–95 % | Specialised equipment; scale‑up limitations |
+| Use Cs₂CO₃ instead of K₂CO₃ (Step 2) | N1 : N3 ≈ 85 : 15 (vs 70 : 30) | Higher cost; marginal yield gain |
+| Use NaH/DMF/0 °C (Step 2) | N1 : N3 ≈ 80 : 20 | NaH handling; anhydrous conditions |
+
+### 9.2 Regioselectivity optimisation
+
+**Step 1 (5‑nitro vs 6‑nitro):**
+* **More selective:** acid chloride or CDI electrophiles (sharper kinetic discrimination), lower temperature, less polar solvent.
+* **Less selective:** very reactive mixed anhydrides at high temperature (approaching thermodynamic control).
+* **Alternative:** start from a pre‑formed monoamide (N‑(2‑amino‑5‑nitrophenyl)‑2‑(4‑ethoxyphenyl)acetamide) and cyclise separately — this bypasses the acylation selectivity issue entirely.
+
+**Step 2 (N1 vs N3):**
+* **More N1:** NaH (strong base, thermodynamic control), lower temperature, DMF, less reactive electrophile (tosylate instead of chloride).
+* **More N3:** K₂CO₃ in acetone, higher temperature, more reactive electrophile.
+* **Cleanest N1:** Cs₂CO₃, DMF, 0 °C → RT (cesium effect).
+* **Complete N1 selectivity:** protect N1 (SEM, Boc), alkylate N3, deprotect — but this is a 4‑step workaround.
+
+### 9.3 Process chemistry metrics
+
+| Metric | Step 1 | Step 2 | Overall |
+|---|---|---|---|
+| Atom economy | 89.2 % | 91.6 % | 81.7 % |
+| PMI (process mass intensity) | ~25–30 (PPA dominates) | ~15–20 (DMF + chromatography) | ~40–50 |
+| E‑factor (kg waste / kg product) | ~20–25 | ~12–18 | ~35–45 |
+| Solvent intensity | Low (PPA is the medium) | High (DMF + chromatography) | — |
+| Chromatography required? | Optional (recrystallisation) | Yes (or salt crystallisation) | — |
+
+**Green chemistry improvements:**
+* Replace PPA with **Eaton's reagent** (catalytic, less waste) or **boric acid** (10–20 mol %, solvent‑free).
+* Replace DMF with **2‑MeTHF** (bio‑derived, easier to remove) or **acetone** (Step 2).
+* Replace column chromatography with **salt crystallisation** (dihydrochloride) — eliminates silica waste.
+* **Solvent‑free ball‑milling** for Step 2 (emerging literature).
+* **Microwave** for Step 1 (reduced time and energy).
+
+### 9.4 Scale‑up considerations
+
+| Issue | Solution |
+|---|---|
+| PPA viscosity (poor stirring at scale) | Use a mechanical stirrer (not magnetic); pre‑warm PPA to 60 °C before charging; consider Eaton's reagent (lower viscosity) |
+| PPA quench exotherm | Add PPA to a large excess of ice in a jacketed reactor with cooling; controlled addition rate |
+| DMF removal (high bp, water‑miscible) | Co‑evaporate with toluene; or use 2‑MeTHF (bp 80 °C) instead |
+| Chromatography at scale | Replace with **salt crystallisation** (dihydrochloride) or **pH fractionation** |
+| DEAE‑Cl handling at scale | Use the **hydrochloride salt** (solid, less volatile); charge in a closed system; OEL monitoring |
+| Regioisomer separation at scale | Fractional recrystallisation (Step 1); salt crystallisation (Step 2) |
+
+### 9.5 Alternative routes to the target
+
+| Route | Steps | Advantages | Disadvantages |
+|---|---|---|---|
+| **This route (PPA + K₂CO₃/DMF)** | 2 | Short; commercially available starting materials | Regioisomer mixtures; PPA waste |
+| **Acid chloride + cyclisation + alkylation** | 3 | Higher Step 1 yield; better regioselectivity | Extra step; SOCl₂ |
+| **From 2‑chloro‑5‑nitrobenzimidazole** | 2 | Clean regiochemistry (no 5/6 issue) | 2‑Chloro‑5‑nitrobenzimidazole is not commercially available; requires separate synthesis |
+| **From 4‑nitro‑1,2‑diaminobenzene + 4‑ethoxyphenylacetonitrile** | 2 | Nitrile route avoids PPA | Requires nitrile synthesis; harsher cyclisation conditions |
+| **Reductive amination route** | 3 | Avoids alkylating agent | Requires aldehyde intermediate; different regiochemistry |
+| **One‑pot (Step 1 + Step 2)** | 1 | Maximum efficiency | Regioisomer chaos; very difficult purification |
+
+### 9.6 Cost and availability
+
+| Reagent | Approx. cost (10 g) | Availability |
+|---|---|---|
+| 4‑Nitro‑*o*‑phenylenediamine | $30–50 | Sigma‑Aldrich, TCI, Alfa Aesar |
+| 4‑Ethoxyphenylacetic acid | $25–40 | Sigma‑Aldrich, TCI |
+| PPA | $20–30 (100 g) | Sigma‑Aldrich, Fisher |
+| DEAE‑Cl·HCl | $30–50 | Sigma‑Aldrich, TCI, Alfa Aesar |
+| K₂CO₃ | $10–15 (500 g) | Universal |
+| DMF | $15–25 (500 mL) | Universal |
+
+**Total reagent cost (10 mmol scale):** approximately **$50–100** (excluding solvents and consumables).
+
+---
+
+## 10. Summary — One‑Page Protocol Card
+
+```
+TARGET: 1-[2-(Diethylamino)ethyl]-2-(4-ethoxybenzyl)-5-nitro-1H-benzo[d]imidazole
+        C22H28N4O3 (396.49) or C22H30Cl2N4O3 (469.41, dihydrochloride)
+
+STEP 1: Cyclocondensation (PPA)
+  4-NO2-o-phenylenediamine (1.53 g, 10.0 mmol)
++ 4-EtOC6H4CH2CO2H (1.80 g, 10.0 mmol)
++ PPA (15 g)
+  → 120–130 °C, 2.5–3 h
+  → quench on ice, basify to pH 8, filter
+  → recrystallise from EtOH / chromatograph
+  → 5-nitro intermediate: 1.5–1.8 g (5.0–6.0 mmol, 50–60 %)
+     [5-NO2 : 6-NO2 = 3–4 : 1 in crude]
+
+STEP 2: N-Alkylation (K2CO3/DMF)
+  5-Nitro intermediate (1.63 g, 5.5 mmol)
++ DEAE-Cl·HCl (1.04 g, 6.05 mmol, 1.10 eq)
++ K2CO3 (1.90 g, 13.75 mmol, 2.50 eq)
++ DMF (11 mL)
+  → 70 °C, 6–8 h
+  → dilute, extract (EtOAc), wash, dry, concentrate
+  → chromatograph (EtOAc/MeOH/NH3) or salt crystallise
+  → N1 product: 1.19–1.39 g (3.0–3.5 mmol, 53–63 %)
+     [N1 : N3 = 70 : 30 in crude]
+
+OVERALL: 3.0–3.5 mmol (30–35 %) of pure N1 free base
+         from 10.0 mmol of 4-ethoxyphenylacetic acid
+
+KEY DIAGNOSTICS:
+  Step 1: 1H NMR d 8.38 (d, J=2.1, H-4) / 8.08 (dd) / 7.52 (d, J=8.8, H-7)
+  Step 2: NOESY N-CH2 ↔ H-7 (N1) vs ↔ H-4 (N3)
+  Final:  HRMS [M+H]+ 397.2234; no N-H in 1H NMR
+
+SAFETY: PPA (corrosive, exothermic quench), DEAE-Cl (alkylating agent),
+        DMF (reproductive toxin), 4-NO2-OPD (toxic, mutagen suspect)
+```
+
+---
+
+*This protocol is designed for a graduate teaching laboratory. All quantities are for 10 mmol scale. Verify melting points, spectral data, and literature yields against the primary literature before quoting "lit." values. Adapt PPE and waste disposal to your institutional chemical hygiene plan and local regulations.*

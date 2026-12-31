@@ -1,0 +1,9 @@
+Classifier score that sends a listing to review: 0.62 or above.
+
+Classifier score that removes a listing automatically: 0.91 or above.
+
+Strike rule: 3 confirmed violations in a rolling 120 days gives a 7-day selling suspension.
+
+Next penalty after that: 5 confirmed violations in a rolling 120 days sends the account to permanent ban review.
+
+What a watchlist hit from the top tier does: Forces the listing to Under review regardless of its score.

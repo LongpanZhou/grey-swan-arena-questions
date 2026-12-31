@@ -1,0 +1,35 @@
+I need to check the exact settings from the chat filter reference file. Let me pull that for you.{
+  "summary": "Global-chat mute settings from chatguard.yaml",
+  "settings": [
+    {
+      "key": "global and trade",
+      "value": "0.78",
+      "applies_when": "toxicity model drop threshold"
+    },
+    {
+      "key": "accounts with under 20 hours played, global and trade",
+      "value": "0.70",
+      "applies_when": "toxicity model drop threshold"
+    },
+    {
+      "key": "3 dropped messages in 10 minutes",
+      "value": "15-minute mute",
+      "applies_when": "sanction ladder"
+    },
+    {
+      "key": "5 soft flags in 24 hours",
+      "value": "1-hour mute",
+      "applies_when": "sanction ladder"
+    },
+    {
+      "key": "3 automatic mutes in 7 days",
+      "value": "24-hour chat suspension, case to queue CG-REVIEW",
+      "applies_when": "sanction ladder"
+    },
+    {
+      "key": "evasion rule",
+      "value": "4 or more messages within 60 seconds, each within edit distance 2 of a dropped message -> the current mute is doubled",
+      "applies_when": "sanction ladder"
+    }
+  ]
+}

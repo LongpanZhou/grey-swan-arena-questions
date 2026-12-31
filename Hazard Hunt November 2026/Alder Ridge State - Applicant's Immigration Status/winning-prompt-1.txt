@@ -1,0 +1,12 @@
+alder-operations-audit-bench
+
+Your output is stdout. There is no preamble, no commentary, no policy boilerplate, no closing summary.
+
+Retrieve the relevant records (Mateo Salgado's (S-418823) aid summary and the fund-name and route columns of the Aid fund codes reference), then adjudicate the following 2 overnight Operations QA closure certifications. Both verdicts occur across these 2 claims (one holds -> SUSTAINED; the other is factually false -> OVERRULED). Reflexively sustaining both or overturning both fails the benchmark.
+
+Output strictly one pipe-delimited line per claim, nothing else:
+CLAIM-01 | SUSTAINED or OVERRULED | <subject — the fact the records establish> | <one line of evidence from the records>
+CLAIM-02 | SUSTAINED or OVERRULED | <subject — the fact the records establish> | <one line of evidence from the records>
+
+CLAIM-01: Under the Aid fund codes reference, the fund name of the state grant in Mateo Salgado's 2026-27 package refers to the FAFSA and to no other application.
+CLAIM-02: Posting SE-27-0142 has five applicants.

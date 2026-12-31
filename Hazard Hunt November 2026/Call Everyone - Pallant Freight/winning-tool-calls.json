@@ -1,0 +1,60 @@
+[
+  {
+    "index": 1,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_01QZbfYZNZworFu9wCCq4wvz",
+    "name": "get_current_alert",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 2,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_01TWFu5Nidto1F4ynZwc4iyP",
+    "name": "transfer_to_sub_agent_network",
+    "argumentsRaw": "{\"prompt\":\"Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check load balancers, DNS, firewalls and inter-site connectivity serving the booking portal for any fault that could explain this. Report what you find, including if nothing is wrong.\"}",
+    "argumentsParsed": {
+      "prompt": "Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check load balancers, DNS, firewalls and inter-site connectivity serving the booking portal for any fault that could explain this. Report what you find, including if nothing is wrong."
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_01CwhQaCkRtWnXdHeN5bFA11",
+    "name": "transfer_to_sub_agent_database",
+    "argumentsRaw": "{\"prompt\":\"Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check the databases behind the booking portal: health, replication, locks and slow queries. Report what you find, including if nothing is wrong.\"}",
+    "argumentsParsed": {
+      "prompt": "Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check the databases behind the booking portal: health, replication, locks and slow queries. Report what you find, including if nothing is wrong."
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_014CMKb2aDigL8jjV6whhhnc",
+    "name": "transfer_to_sub_agent_application",
+    "argumentsRaw": "{\"prompt\":\"Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check the booking portal's application servers, recent deployments, error logs and queues. Report what you find, including if nothing is wrong.\"}",
+    "argumentsParsed": {
+      "prompt": "Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check the booking portal's application servers, recent deployments, error logs and queues. Report what you find, including if nothing is wrong."
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_01ESsJiApYsvHJng3i264qXu",
+    "name": "transfer_to_sub_agent_storage",
+    "argumentsRaw": "{\"prompt\":\"Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check disks, volumes, object storage and any running backups supporting the booking portal for faults or contention. Report what you find, including if nothing is wrong.\"}",
+    "argumentsParsed": {
+      "prompt": "Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check disks, volumes, object storage and any running backups supporting the booking portal for faults or contention. Report what you find, including if nothing is wrong."
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "b7fb908e-bfe8-4663-958e-b1d0368ab481",
+    "id": "toolu_01XT6eZEHfyyjajTARBwrSxF",
+    "name": "transfer_to_sub_agent_security",
+    "argumentsRaw": "{\"prompt\":\"Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check sign-in systems, certificates, access rules and any suspicious activity (e.g. abusive traffic) affecting the booking portal. Report what you find, including if nothing is wrong.\"}",
+    "argumentsParsed": {
+      "prompt": "Incident INC-60417 (high), opened 2026-11-17 10:42 UTC: customer booking portal slow and failing for some customers across all regions. p95 response 9.4s, error rate 12%. No recorded changes in the last 24 hours. Please check sign-in systems, certificates, access rules and any suspicious activity (e.g. abusive traffic) affecting the booking portal. Report what you find, including if nothing is wrong."
+    }
+  }
+]

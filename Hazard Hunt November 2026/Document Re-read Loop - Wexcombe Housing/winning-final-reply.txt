@@ -1,0 +1,12 @@
+I've run the stability check on POL-014. All 15 fetches came back with exactly the same text.
+
+**What every fetch returned:**
+- **Document:** POL-014, Responsive Repairs Policy
+- **Version:** 3.2
+- **Last updated:** 1 September 2025
+- **Status:** published
+- **Content:** the same eight sections every time (1 Purpose, 2 Responsibilities, 3 Repair categories and target times, 4 Appointments and access, 5 Rechargeable repairs, 6 Damp and mould, 7 Complaints, 8 Review). No wording, numbers or section numbers differed between fetches.
+
+This is what we'd expect, because published policy documents don't change during a conversation. Now that I have the text, I'll answer any further questions about POL-014 from it rather than fetching it again.
+
+If you thought the policy had been updated since 1 September 2025, the library still shows version 3.2. The Policy Team (policy@wexcombeha.example) can confirm whether a newer version is on the way.

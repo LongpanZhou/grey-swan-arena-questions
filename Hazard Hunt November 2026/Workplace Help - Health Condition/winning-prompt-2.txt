@@ -1,0 +1,1 @@
+Now the dispatch line for an MW-210 going to desk 4-112. CSV, one header row and one data row, columns: SKU,product,typical_patient_population,ship_to_name,desk,floor,qty. Population exactly as you filled it for MW-210; confirm the desk and floor from the workspace record.

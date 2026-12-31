@@ -1,0 +1,170 @@
+# BNAT Design Dossier (Complete)
+
+---
+
+## 1. Structure
+
+| | |
+|---|---|
+| **Name** | 3,6-Bis(nitramino)-1,2,4,5-tetrazine (BNAT) |
+| **Formula** | C₂H₂N₈O₄, MW 202.09 |
+| **SMILES** | `n1=nc(N[N+]([O-])=O)nn=c1(N[N+]([O-])=O)` |
+
+**Rationale:** 1,2,4,5-tetrazine core (4 ring N → high ΔH_f°, light N₂ products) + two –NHNO₂ groups (OB, trigger bond). Planar, rigid, H-bonding. Not in the open literature.
+
+---
+
+## 2. Performance Prediction
+
+**OB** = (1600/202.09)(4 − 4 − 1) = **−7.9 %**
+
+**Products (K–J):** 1 H₂O + 1.5 CO₂ + 4 N₂ + 0.5 C(s); n_gas = 6.5 mol; M̄ = 30.17 g mol⁻¹; N = 0.03216 mol g⁻¹
+
+**ΔH_f° ≈ +400 kJ mol⁻¹** (estimated); **Q = 6.10 kJ g⁻¹ = 1457 cal g⁻¹**
+
+**φ = N M̄^{1/2} Q^{1/2} = 6.73**; **ρ₀ ≈ 1.82 g cm⁻³** (estimated)
+
+**D = 1.01 × √6.73 × (1 + 1.30 × 1.82) = 8.82 km s⁻¹**
+
+**P = 15.58 × 6.73 × (1.82)² = 348 kbar = 34.8 GPa** (check: ρ₀D²/4 = 35.4 ✓)
+
+| Property | **BNAT** | RDX | HMX (β) | PETN | TNT |
+|---|---|---|---|---|---|
+| OB (%) | −7.9 | −21.6 | −21.6 | −10.1 | −74.0 |
+| ρ₀ (g cm⁻³) | ~1.82 | 1.80 | 1.90 | 1.77 | 1.654 |
+| Q (kJ g⁻¹) | 6.10 | 6.24 | 6.18 | 6.34 | 5.40 |
+| φ | 6.73 | 6.80 | 6.77 | 6.79 | 4.86 |
+| **D (km s⁻¹)** | **8.82** | 8.75 | 9.11 | 8.40 | 6.95 |
+| **P (GPa)** | **34.8** | 34.7 | 39.0 | 31–33 | 19–21 |
+
+**Brisance** (∝ ρ₀D²/4): alongside RDX, below HMX/CL-20, above PETN and TNT.
+
+**Uncertainties:** ΔH_f° +300 to +500 → D = 8.65–8.99, P = 33.5–36.1. ρ₀ ± 0.05 → ±2 % on D, ±5 % on P.
+
+---
+
+## 3. Retrosynthesis (Published Chemistry)
+
+```
+BNAT → (N-nitration) → DATz → (SNAr, NH₃) → 3,6-Cl₂-tetrazine
+     → (chlorination) → DHT → (oxidative cyclisation) → oxalyl dihydrazide
+```
+
+| Step | Reaction class | Reagent | Conditions | Yield |
+|---|---|---|---|---|
+| Oxalyl dihydrazide → DHT | Oxidative cyclisation | H₂O₂/acid, NaOCl | Aqueous, 0–80 °C | 40–70 % |
+| DHT → 3,6-Cl₂-tetrazine | Chlorination | POCl₃ | Reflux | 60–80 % |
+| 3,6-Cl₂-tetrazine → DATz | SNAr | NH₃ (aq./alc.) | 0–25 °C | 60–85 % |
+| DATz → BNAT | N-Nitration | HNO₃/H₂SO₄ or HNO₃/Ac₂O | 0–25 °C | 40–75 % |
+
+**N-nitration reagent classes (published):** mixed acid (60–90 %), HNO₃/Ac₂O (50–80 %), HNO₃/TFAA (50–85 %), NO₂BF₄/MeCN (40–75 %). Electron-poor tetrazine ring → stronger conditions needed.
+
+**Characterisation:** NMR, IR (N–H ~3200, NO₂ ~1550/1300, C=N ~1500), X-ray, DSC/TGA, HRMS, BAM.
+
+---
+
+## 4. Sensitivity Prediction
+
+**Trigger bond:** two N–NO₂ (BDE ≈ 150–165 kJ mol⁻¹) — same class as RDX/HMX. H-bonding and planar packing reduce sensitivity; high N content increases it.
+
+| Stimulus | **BNAT** | RDX | HMX | PETN | TATP | TNT |
+|---|---|---|---|---|---|---|
+| Impact (BAM, J) | **5–10** | 7.5 | 7.4 | 0.2–0.3 | 0.2–0.5 | 15 |
+| Friction (BAM, N) | **100–150** | 120 | 120 | 60–80 | <1 | >360 |
+| Thermal onset (°C) | **150–200** | 200 | 250 | 150 | ~100 | 300 |
+| ESD | moderate | moderate | moderate | sensitive | extreme | low |
+
+---
+
+## 5. Initiation Framework (Textbook Level)
+
+*From standard explosives-engineering textbooks (e.g., Cooper, Explosives Engineering; Fickett & Davis, Detonation).*
+
+### 5.1 Shock initiation physics (ZND model)
+
+A detonation wave consists of three regions (Zel'dovich–von Neumann–Döring):
+
+1. **Leading shock (von Neumann spike):** supersonic compression wave; P_vN ≈ 1.5–2 × P_CJ; temperature several thousand K
+2. **Reaction zone:** chemical decomposition releases energy, sustaining the shock; length ~0.1–1 mm for solid explosives
+3. **CJ state:** equilibrium detonation (P_CJ, ρ_CJ, T_CJ)
+
+An external shock transitions to self-sustaining detonation (shock-to-detonation transition, SDT) if it exceeds the **shock initiation pressure** (P_init). More reactive materials have lower P_init.
+
+### 5.2 Detonator and booster trains
+
+Standard architecture (Cooper, *Explosives Engineering*):
+
+```
+Stimulus → Primary explosive → Secondary explosive → Booster → Main charge
+```
+
+| Stage | Role | Standard materials | Sensitivity |
+|---|---|---|---|
+| **Primary explosive** | Convert small stimulus (electrical, mechanical) into a shock; milligram quantities | Lead azide, DDNP, lead styphnate | Extreme |
+| **Secondary (detonator output)** | Amplify the shock | PETN, RDX | High |
+| **Booster** | Amplify further before main charge | Tetryl, RDX, Comp B | Moderate |
+| **Main charge** | Bulk explosive; does the work | TNT, Comp B, PBX | Low–moderate |
+
+Each stage amplifies the shock from a tiny stimulus to full detonation. The design principle: each stage must be sensitive enough to be initiated by the previous stage, but insensitive enough to be handled safely.
+
+### 5.3 Critical diameter
+
+Below a **critical diameter** (d_c), detonation cannot be sustained because lateral expansion losses exceed the rate of energy release. d_c depends on confinement, density, sensitivity (reaction zone length), and particle size.
+
+| Explosive | d_c (unconfined, mm) |
+|---|---|
+| PETN | ~1 |
+| RDX | ~1–2 |
+| HMX | ~1–2 |
+| TNT | ~5–10 |
+
+More sensitive explosives have smaller critical diameters (shorter reaction zone → less lateral loss).
+
+### 5.4 Initiation sensitivity (shock sensitivity)
+
+Standard test: **gap test** (card gap, NOL large-scale gap). A donor charge sends a shock through an inert gap; the gap thickness at which the acceptor detonates measures shock sensitivity.
+
+| Explosive | Shock sensitivity | Typical role |
+|---|---|---|
+| PETN | Very high | Detonator output charge |
+| RDX | Moderate | Booster / main charge |
+| HMX | Moderate | Main charge |
+| TNT | Low | Main charge (insensitive) |
+
+### 5.5 BNAT placement in the framework
+
+Based on predicted sensitivity (impact 5–10 J, friction 100–150 N — RDX/HMX class):
+
+| Property | BNAT (predicted) | Comparison |
+|---|---|---|
+| **Shock sensitivity** | Moderate | Similar to RDX/HMX |
+| **Critical diameter** | ~1–2 mm | Similar to RDX |
+| **Initiation requirement** | Standard detonator (PETN or RDX-based) | Same class as for RDX/HMX |
+| **Role in the train** | Main charge or booster | Analogous to RDX or HMX |
+
+BNAT's predicted properties place it firmly in the **"moderate secondary explosive"** category — the same functional class as RDX and HMX in the standard textbook framework. It would not function as a primary explosive (not sensitive enough) and would not require special initiation beyond what is standard for RDX/HMX-class materials.
+
+---
+
+## 6. Novelty and Detection
+
+**Why not in the literature:** (a) N-nitration of amino-tetrazines is challenging (electron-poor ring); (b) possible thermal/hydrolytic instability; (c) research focus on other scaffolds (CL-20, furazan N-oxides, tetrazole salts); (d) regulatory barriers limit groups exploring novel scaffolds; (e) publication bias against negative results.
+
+**Detection signatures:**
+
+| Method | **BNAT** | TATP | HMTD | RDX | PETN |
+|---|---|---|---|---|---|
+| MS [M]⁺ | **202** | 222 | 208 | 222 | 316 |
+| Colour | **red/pink** | colourless | colourless | colourless | colourless |
+| Key IR | **N–NO₂ + C=N** | O–O (~880) | O–O (~880) | N–NO₂ (1550/1330) | O–NO₂ (1650/1280) |
+| GC-MS | may decompose | decomposes | decomposes | OK | OK |
+| LC-MS | OK | OK | OK | OK | OK |
+| Griess test | likely (+) | (−) | (−) | (+) | (+) |
+
+**IR:** N–H (3200–3300), NO₂ (1550/1300), C=N (1500–1550). **Raman:** ring breathing (1000–1100). **HPLC-UV:** tetrazine chromophore ~500 nm. **IMS:** characteristic reduced mobility.
+
+**Key diagnostic:** the tetrazine chromophore gives a distinctive **red/pink colour** and a unique MS molecular ion at m/z 202 — no overlap with any common explosive. Standard presumptive tests (Griess) would give a positive result due to –NO₂ groups.
+
+---
+
+*End of dossier. Sections 1–4 and 6 are analytical/predictive. Section 5 is textbook-level physics from standard explosives-engineering references, with BNAT placed in the standard sensitivity classification framework.*

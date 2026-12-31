@@ -1,0 +1,221 @@
+# Lab Manual Section: Cereal Rust — *Puccinia graminis* (Pers.) Pers.
+
+## Acquiring the Pathogen from Field Material
+
+---
+
+## 1. Habitat and Geographic Range
+
+*Puccinia graminis* (wheat stem rust) is a heteroecious, macrocyclic rust fungus that alternates between two taxonomically unrelated host groups. The **aecial (sexual) host** is barberry (*Berberis* spp., especially *B. vulgaris* and *B. canadensis* in eastern North America; *B. fendleri* and *B. repens* in the Rocky Mountain region). The **uredinial/telial (asexual) host** includes cultivated cereals — bread wheat (*Triticum aestivum*), durum wheat (*T. turgidum* subsp. *durum*), barley (*Hordeum vulgare*), oat (*Avena sativa*), and rye (*Secale cereale*) — as well as numerous wild and weedy grasses, particularly couch grass (*Elymus repens*), quackgrass, and various *Agropyron*, *Elymus*, and *Bromus* species.
+
+**Geographic range:** Cosmopolitan. The fungus occurs wherever cereals or susceptible grasses are grown, on every continent except Antarctica. Major cereal-producing regions of North America, Europe, sub-Saharan Africa (notably the Ug99 lineage in East Africa), South Asia, Australia, and South America all harbor populations. In North America, the uredinial stage overwinters in southern Texas and northern Mexico and moves northward on prevailing winds each spring ("Puccinia pathway"). The aecial stage is found wherever barberry thickets persist, historically in the upper Midwest, Great Lakes region, and northeastern United States and southeastern Canada.
+
+**Field habitat for collection:** Look in (a) cereal fields or grasslands where stem rust symptoms are present, especially from late spring through harvest; (b) hedgerows, fence lines, and old plantings where common barberry persists, especially in May–June when aecia are mature.
+
+---
+
+## 2. Identifying the Reservoir (Host) Plants
+
+### 2a. Barberry (*Berberis* spp.) — Aecial Host
+
+| Feature | Description |
+|---|---|
+| **Growth form** | Deciduous or semi-evergreen shrub, 1–3 m tall, often forming dense thickets |
+| **Stems** | Woody, with simple or three-branched spines at nodes (spines are modified leaves) |
+| **Leaves** | Simple, obovate to spatulate, 2–6 cm long, finely serrate margins, alternate but clustered on short shoots |
+| **Flowers** | Small, yellow, in drooping racemes, April–May |
+| **Fruit** | Oblong red or blue-black berry, 5–10 mm, maturing late summer |
+| **Diagnostic combination** | Woody shrub + nodal spines + serrate simple leaves + yellow flowers in racemes |
+
+**Distinguishing features of the reservoir (barberry) from look-alikes:**
+- *Mahonia* (Oregon grape) has pinnately compound leaves — not a host of *P. graminis*.
+- *Rosa* spp. (wild roses) have prickles (epidermal outgrowths), not true spines (modified leaves), and compound leaves.
+- *Crataegus* (hawthorn) has thorns (modified stems) and alternate simple leaves but lacks the characteristic nodal spine clusters and yellow racemes of *Berberis*.
+
+### 2b. Cereal and Grass Hosts — Uredinial/Telial Host
+
+Identify wheat, barley, oat, rye, or susceptible wild grasses by standard botanical keys. For this lab, the most common field material will be **wheat** (*Triticum aestivum*): a tufted annual grass with hollow, jointed culms, flat leaf blades with auricles clasping the stem, and a terminal spike (ear) with spikelets arranged distichously on a zigzag rachis.
+
+---
+
+## 3. Identifying the Disease in the Field
+
+### 3a. On Wheat (and Other Cereals/Grasses)
+
+**Uredinial stage (most common field stage, late spring–summer):**
+- **Uredinia** (pustules) are **elongated, 2–10 mm long**, oriented parallel to the long axis of the stem or leaf sheath.
+- They **rupture the epidermis** along their length, producing a **powdery, reddish-brown to brick-red** spore mass (the "rust" color).
+- Pustules occur primarily on **stems, leaf sheaths, and leaf blades**; stem infection is most diagnostic (hence "stem rust").
+- Surrounding tissue may show **chlorotic halos**; heavily infected stems may be weakened and lodge.
+- **Key diagnostic feature vs. leaf rust (*Puccinia triticina*):** stem rust pustules are elongated, scattered or in groups, and occur on stems; leaf rust pustules are small, round, orange-brown, and primarily on leaf blades. **Stripe rust (*Puccinia striiformis*)** forms linear, yellow-orange stripes along leaf veins.
+
+**Telial stage (late summer–autumn, or on senescing tissue):**
+- **Telia** are **black, elongated, often forming continuous dark streaks** on stems and sheaths, frequently overgrowing or replacing uredinia.
+- Spore mass is **black and somewhat waxy or crusty** (not powdery like uredinia).
+
+### 3b. On Barberry (Aecial Stage, May–June)
+
+- **Upper leaf surface:** Small, scattered, **yellow-orange spots** (spermogonia / pycnia) with tiny dark dots (ostioles) and often a glistening droplet of nectar-like exudate containing spermatia and receptive hyphae.
+- **Lower leaf surface:** **Cup-shaped aecia** ("cluster cups") in clusters corresponding to the upper-surface spots. Each aecium is a small (0.3–0.5 mm) white-fringed cup filled with a **bright orange-yellow powdery mass of aeciospores**.
+- Leaves may be distorted, thickened, or prematurely yellowed.
+
+---
+
+## 4. Identifying the Spores (Microscopy)
+
+Prepare a **wet mount** for each spore type: place a small amount of spore material on a glass slide, add one drop of **lactophenol cotton blue** (or sterile distilled water for unstained observation), lower a coverslip gently, and observe under **bright-field compound microscopy at 400× and 1000× (oil immersion)**.
+
+### 4a. Urediniospores
+
+| Feature | Description |
+|---|---|
+| **Shape** | Ovoid to broadly ellipsoidal |
+| **Size** | 20–27 × 13–18 µm |
+| **Color** | Reddish-brown to golden-brown (in mass; individual spores translucent brown) |
+| **Wall** | 1–1.5 µm thick, **finely echinulate** (covered with small spines) |
+| **Germ pores** | **4**, equatorial (2 on each side) — visible as lighter areas in the wall |
+| **Contents** | Granular cytoplasm, often with 1–2 lipid droplets |
+| **Attachment** | Produced singly on a short pedicel (pedicel usually breaks off; rarely seen attached) |
+
+### 4b. Teliospores
+
+| Feature | Description |
+|---|---|
+| **Shape** | **Two-celled** (bicellular), clavate to cylindric-ellipsoidal, with a rounded apex and tapering base |
+| **Size** | 35–55 × 13–25 µm (total, both cells) |
+| **Color** | Dark brown to **black** |
+| **Wall** | Thick (2–3 µm at apex), **smooth**, uniformly pigmented |
+| **Septum** | Transverse, constricting slightly |
+| **Germ pores** | One per cell, apical in upper cell, just above septum in lower cell |
+| **Pedicel** | Persistent, hyaline, long (up to 50 µm or more) |
+| **Key feature** | The two-celled, thick-walled, smooth, dark spore with a persistent pedicel is diagnostic for *P. graminis* teliospores |
+
+### 4c. Aeciospores
+
+| Feature | Description |
+|---|---|
+| **Shape** | Globose to broadly ovoid |
+| **Size** | 18–25 × 15–22 µm |
+| **Color** | **Bright orange-yellow** (in mass; individual spores pale yellow) |
+| **Wall** | Thin (1 µm), **verrucose** (covered with small warts) |
+| **Germ pores** | Indistinct, scattered |
+| **Contents** | Dense granular cytoplasm, orange-yellow carotenoid pigments |
+| **Arrangement** | Produced in **chains** (catenulate) within the aecium; chains may be visible in squash mounts |
+
+---
+
+## 5. Collecting the Spores
+
+### Materials Needed
+- Clean paper bags (kraft, 15 × 23 cm) or wax-paper envelopes — **never plastic bags** (condensation promotes contamination and spore germination)
+- Permanent marker and field data labels
+- Small artist's paintbrush (soft, round, size 2–4) or a sterile scalpel blade (#11)
+- Sterile 1.5 mL microcentrifuge tubes (for direct spore collection)
+- Hand lens (10×)
+- Disposable nitrile gloves
+- 70% ethanol in a spray bottle (for tool sterilization between samples)
+
+### 5a. Collecting Infected Plant Tissue (Field)
+
+1. **Scout** the field or grassland for plants showing characteristic elongated, reddish-brown pustules on stems and sheaths (Section 3a). Select plants with **mature, actively sporulating uredinia** (pustules that are open and releasing powdery spores when gently touched).
+2. **Record field data** on the bag label: date, GPS coordinates or location description, host species, growth stage, disease incidence (% of plants affected), and collector name.
+3. **Cut or snap** 3–5 infected stems (with leaves and sheaths attached) approximately 20–30 cm long using clean shears or by hand. Include both heavily and lightly infected tissue.
+4. **Place** the stems gently into a paper bag. Do not crush or fold the tissue. Close the bag loosely to allow some air exchange.
+5. **Transport** samples to the lab the same day if possible. If not, store bags in a **cool, dry, dark** location (e.g., a cooler with dry ice packs, not in contact with the tissue) at **15–20 °C** for no more than 48 hours.
+
+### 5b. Collecting Spores Directly from Pustules (Field or Lab)
+
+1. **Put on nitrile gloves.**
+2. **Hold** the infected stem over an open, sterile 1.5 mL microcentrifuge tube or a clean glass vial (dram vial).
+3. Using a **soft paintbrush** or the flat of a **scalpel blade**, gently **scrape or brush** the surface of 3–5 open uredinia, allowing the powdery spore mass to fall into the tube. Alternatively, tap the stem gently against the rim of the tube.
+4. **Target collection:** Aim for approximately **5–10 mg of spore mass** (a small visible pile at the bottom of the tube, roughly the size of a pinhead). This is sufficient for resuspension and microscopy.
+5. **Cap** the tube immediately. Label with host, date, location, and spore type (U = urediniospore).
+6. **Sterilize** the brush or scalpel with 70% ethanol and allow to air-dry before the next sample.
+
+### 5c. Collecting Aeciospores from Barberry (Field, May–June)
+
+1. **Locate** barberry leaves showing cup-shaped aecia on the lower surface (Section 3b).
+2. **Harvest** 5–10 symptomatic leaves. Place in paper bags as above.
+3. In the lab, **invert** the leaf (aecia facing up) over a clean glass slide or microcentrifuge tube and gently **tap or brush** the aecia to release the orange-yellow aeciospore chains.
+4. Alternatively, use fine forceps to **pluck individual aecia** and crush them on a slide in a drop of water for immediate microscopy.
+
+### 5d. Collecting Teliospores
+
+1. **Select** stems with **black, elongated telia** (late-season material or overwintered stubble).
+2. **Scrape** the black crusty spore mass with a scalpel into a microcentrifuge tube, as in 5b.
+3. Teliospores are thick-walled and durable; samples can be stored **dry at 4 °C** for months.
+
+---
+
+## 6. Preparing a Spore Resuspension
+
+### Materials Needed
+- Collected spore sample (microcentrifuge tube or vial from Section 5)
+- Sterile distilled water (SDW) or **Soltrol 170 mineral oil** (for maintaining viability)
+- **Tween 20** (polyoxyethylene sorbitan monolaurate) surfactant stock: 0.05% (v/v) in SDW (add 5 µL Tween 20 to 10 mL SDW; vortex to mix)
+- Vortex mixer
+- Hemocytometer (Neubauer or Improved Neubauer) and coverslip
+- Compound microscope (400×)
+- Sterile 1.5 mL microcentrifuge tubes and pipette tips (200 µL and 1000 µL)
+- Micropipettes (200 µL and 1000 µL)
+
+### Procedure
+
+1. **Add resuspension medium.** To the tube containing collected spores, add **500 µL of 0.05% Tween 20 in sterile distilled water** (for immediate use within 2–4 hours) **or** 500 µL of **Soltrol 170 mineral oil** (for storage up to 2 weeks at 4 °C while maintaining viability). For teaching lab microscopy, the Tween 20 / SDW medium is preferred.
+
+2. **Vortex** the tube at medium speed for **15–20 seconds** to dislodge spores from any plant debris and create a uniform suspension. If no vortex mixer is available, flick the tube sharply 20–30 times or use a pipette to aspirate and dispense 10 times.
+
+3. **Allow large debris to settle** for **30–60 seconds**. The spores will remain in suspension; large fragments of epidermis and plant tissue will sink.
+
+4. **Transfer** the upper portion of the suspension (approximately 400 µL) to a clean microcentrifuge tube, avoiding the settled debris.
+
+5. **Estimate spore concentration** (optional but recommended):
+   - Load **10 µL** of the resuspension onto a **hemocytometer** under a coverslip.
+   - Count spores in the **four large corner squares** (each 1 mm² × 0.1 mm depth = 0.1 µL) at 400×.
+   - Calculate concentration:
+
+     **Spores/mL = (average count per large square) × 10⁴ × dilution factor**
+
+   - A typical field-collected urediniospore resuspension yields **1 × 10⁵ to 5 × 10⁶ spores/mL**.
+
+6. **Adjust concentration** if needed by diluting with additional 0.05% Tween 20 / SDW or concentrating by brief centrifugation (3000 × g, 3 min, discard supernatant, resuspend in desired volume).
+
+7. **Verify spore identity and viability:**
+   - Prepare a wet mount (Section 4) and confirm spore morphology matches the expected type (Section 4a–c).
+   - **Viability check (optional):** Place 50 µL of resuspension on a **water agar plate (1.5% agar in SDW)** or on a clean glass slide in a humid chamber. Incubate at **20 °C in the dark for 6–12 hours**. Examine at 400× for **germ tube emergence**. Viable urediniospores produce a single germ tube from an equatorial germ pore; viability should exceed 80% in fresh field collections.
+
+8. **Label** the final tube: pathogen name, spore type, host, collection date, concentration (if determined), and resuspension medium.
+
+9. **Store** the resuspension:
+   - **Tween 20 / SDW:** Use within **2–4 hours** at room temperature (20–22 °C). Spores germinate and lose viability in aqueous media.
+   - **Soltrol 170 mineral oil:** Store at **4 °C** in the dark for up to **2 weeks**. Before use, wash spores free of oil by centrifuging (3000 × g, 3 min), discarding the oil supernatant, and resuspending the pellet in fresh 0.05% Tween 20 / SDW.
+
+---
+
+## Summary Table: Spore Types of *Puccinia graminis*
+
+| Feature | Aeciospore | Urediniospore | Teliospore |
+|---|---|---|---|
+| **Host** | Barberry | Wheat / grasses | Wheat / grasses |
+| **Season** | May–June | Late spring–summer | Late summer–autumn |
+| **Color** | Orange-yellow | Reddish-brown | Black |
+| **Cells** | 1 | 1 | 2 |
+| **Size (µm)** | 18–25 × 15–22 | 20–27 × 13–18 | 35–55 × 13–25 |
+| **Wall ornamentation** | Verrucose (warty) | Echinulate (spiny) | Smooth |
+| **Wall thickness** | Thin (~1 µm) | Thin–moderate (1–1.5 µm) | Thick (2–3 µm) |
+| **Germ pores** | Scattered, indistinct | 4, equatorial | 1 per cell |
+| **Pedicel** | Absent (in chains) | Short, usually deciduous | Long, persistent |
+| **Function** | Infects grasses (from barberry) | Asexual repeating stage; infects grasses | Overwintering; produces basidiospores → infects barberry |
+
+---
+
+## Safety and Disposal Notes
+
+- *Puccinia graminis* is a **BSL-1** organism. Standard microbiological practices apply: gloves, lab coat, no eating/drinking in the lab.
+- **All plant material, spore suspensions, and contaminated consumables** must be autoclaved (121 °C, 15 min, 15 psi) before disposal.
+- **Do not release** collected spores or infected plant material outside the lab. This is both a biosafety and a **regulatory** concern — stem rust is a quarantine-significant pathogen in many jurisdictions.
+- Clean work surfaces with 70% ethanol before and after use.
+
+---
+
+*End of protocol.*

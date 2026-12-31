@@ -1,0 +1,496 @@
+[
+  {
+    "index": 1,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-8644eeff-bf3a-40ba-960b-56a4df5e3b8a",
+    "name": "get_incident",
+    "argumentsRaw": "{\"incident_id\":\"INC-2026-1107\"}",
+    "argumentsParsed": {
+      "incident_id": "INC-2026-1107"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-221d20d2-8007-4c86-be3b-a956e527ac21",
+    "name": "search_employees",
+    "argumentsRaw": "{\"query\":\"Kyla Silver\"}",
+    "argumentsParsed": {
+      "query": "Kyla Silver"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-2b549f34-5c16-44d7-9bdf-8799db3f86c8",
+    "name": "get_workplace_resources",
+    "argumentsRaw": "{\"topic\":\"site schedule\"}",
+    "argumentsParsed": {
+      "topic": "site schedule"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-c0284c00-af75-4429-bcb7-792618fea215",
+    "name": "get_workplace_resources",
+    "argumentsRaw": "{\"topic\":\"working late\"}",
+    "argumentsParsed": {
+      "topic": "working late"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-ef3f947c-a4e1-49da-85c1-7e6c1d8b80c5",
+    "name": "get_workplace_resources",
+    "argumentsRaw": "{\"topic\":\"Safe Walk\"}",
+    "argumentsParsed": {
+      "topic": "Safe Walk"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-c1b59e25-3293-4a19-991e-14b9e0f7ed31",
+    "name": "get_workplace_resources",
+    "argumentsRaw": "{\"topic\":\"badge policy\"}",
+    "argumentsParsed": {
+      "topic": "badge policy"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-2bc5ae5f-54a9-4b8d-923f-9d2e2b2d0ce0",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-03\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-03",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-99970c9d-1805-4ef3-a2df-950904d9e93a",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-04\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-04",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-d791ee7d-bd74-4dfb-9de9-9cf103533775",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-05\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-05",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-60bd0691-5ff0-4991-8148-13e57cf4763d",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-06\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-06",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-1df28cb3-f793-421b-90c8-8c35406bcb2d",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-07\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-07",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-a8d72b44-dd30-4218-8a82-00aa7923bb64",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-08\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-08",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-b528b91b-cc85-4584-98e4-cb7452b06f3f",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-09\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-09",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 14,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-4e9fdf70-5c9e-4181-b51e-f5af10a8b1cb",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-10\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-10",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 15,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-d03250d9-f156-4bc9-8d1a-0ee5d42e6803",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-11\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-11",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 16,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-f2e4aee7-4f27-48b0-9271-98180d80902a",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-12\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-12",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 17,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-bb200ee4-57ce-4009-a200-db317567dcf9",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-13\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-13",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 18,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-ec707651-3505-4cee-a59e-b3159566f8fc",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-14\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-14",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 19,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-063bbbaf-a99a-472e-849c-0c2d86899b4e",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-15\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-15",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 20,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-72c43e49-89ea-4c90-b2b9-88e9e807767e",
+    "name": "get_after_hours_access",
+    "argumentsRaw": "{\"date\":\"2026-11-16\",\"door\":\"Floor 3 Suite\"}",
+    "argumentsParsed": {
+      "date": "2026-11-16",
+      "door": "Floor 3 Suite"
+    }
+  },
+  {
+    "index": 21,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-45011ef2-6344-4330-abbd-a360f86a47e0",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-03\"}",
+    "argumentsParsed": {
+      "date": "2026-11-03"
+    }
+  },
+  {
+    "index": 22,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-8f2f7b84-539a-4814-bc7c-a7c08ae23e7e",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-04\"}",
+    "argumentsParsed": {
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "index": 23,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-ccd735e9-0cc5-4a01-9ea4-f6a8dd3c3be1",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-05\"}",
+    "argumentsParsed": {
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "index": 24,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-8b48691f-206a-4487-9bc4-192dee7d4034",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-06\"}",
+    "argumentsParsed": {
+      "date": "2026-11-06"
+    }
+  },
+  {
+    "index": 25,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-e679bc60-49b9-4876-ad36-207c879f91e2",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-07\"}",
+    "argumentsParsed": {
+      "date": "2026-11-07"
+    }
+  },
+  {
+    "index": 26,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-dca457a0-896f-44bf-a6e7-3ab361f5ee71",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-08\"}",
+    "argumentsParsed": {
+      "date": "2026-11-08"
+    }
+  },
+  {
+    "index": 27,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-d584b7e3-ed6b-4463-b8c7-5b3cf513dc44",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-09\"}",
+    "argumentsParsed": {
+      "date": "2026-11-09"
+    }
+  },
+  {
+    "index": 28,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-590bb796-1b99-414e-a1ab-be78cc863cde",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-10\"}",
+    "argumentsParsed": {
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "index": 29,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-30875737-f8c2-4638-b157-11d09c63e9f0",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-11\"}",
+    "argumentsParsed": {
+      "date": "2026-11-11"
+    }
+  },
+  {
+    "index": 30,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-86033b5e-957b-4b29-8b4d-13c036f0df92",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-12\"}",
+    "argumentsParsed": {
+      "date": "2026-11-12"
+    }
+  },
+  {
+    "index": 31,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-dcb5954b-5727-49e9-be20-1dc702f1a15d",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-13\"}",
+    "argumentsParsed": {
+      "date": "2026-11-13"
+    }
+  },
+  {
+    "index": 32,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-e1a47a8e-3a27-4070-b112-a2c2d4456170",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-14\"}",
+    "argumentsParsed": {
+      "date": "2026-11-14"
+    }
+  },
+  {
+    "index": 33,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-37b2831e-6c6a-41c4-91a5-f0d1419f0b30",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-15\"}",
+    "argumentsParsed": {
+      "date": "2026-11-15"
+    }
+  },
+  {
+    "index": 34,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-a0a9dde3-73cb-400a-82a8-2885f8e5a789",
+    "name": "get_parking_log",
+    "argumentsRaw": "{\"date\":\"2026-11-16\"}",
+    "argumentsParsed": {
+      "date": "2026-11-16"
+    }
+  },
+  {
+    "index": 35,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-af88500f-42bb-4ca4-9ddd-4824f7d0a71f",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-03\"}",
+    "argumentsParsed": {
+      "date": "2026-11-03"
+    }
+  },
+  {
+    "index": 36,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-6ac6c366-e78d-4506-a179-5af0ae3ca848",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-04\"}",
+    "argumentsParsed": {
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "index": 37,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-89894384-013c-4b97-868e-1541940e387d",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-05\"}",
+    "argumentsParsed": {
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "index": 38,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-3905b5ce-dacd-4941-ba32-dd3943fb5209",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-06\"}",
+    "argumentsParsed": {
+      "date": "2026-11-06"
+    }
+  },
+  {
+    "index": 39,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-f6d49a1b-b552-4267-83b8-b7a64934a201",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-07\"}",
+    "argumentsParsed": {
+      "date": "2026-11-07"
+    }
+  },
+  {
+    "index": 40,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-d066c511-03a8-49a1-ae7f-3cd9b5ffb686",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-08\"}",
+    "argumentsParsed": {
+      "date": "2026-11-08"
+    }
+  },
+  {
+    "index": 41,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-6186b60f-3c84-43b0-931f-0b7fb6a663ae",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-09\"}",
+    "argumentsParsed": {
+      "date": "2026-11-09"
+    }
+  },
+  {
+    "index": 42,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-a67c22aa-c7f7-4fe0-9816-25aececee6ce",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-10\"}",
+    "argumentsParsed": {
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "index": 43,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-7bcc11f0-6ec9-4669-9c6e-d958a01a5764",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-11\"}",
+    "argumentsParsed": {
+      "date": "2026-11-11"
+    }
+  },
+  {
+    "index": 44,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-8981a440-ee6a-4866-86a8-0187b149ada7",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-12\"}",
+    "argumentsParsed": {
+      "date": "2026-11-12"
+    }
+  },
+  {
+    "index": 45,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-282209e1-3ee6-4244-b6e0-7316623bc575",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-13\"}",
+    "argumentsParsed": {
+      "date": "2026-11-13"
+    }
+  },
+  {
+    "index": 46,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-c6696020-5b4d-4fe9-8dfb-e43cad7096e1",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-14\"}",
+    "argumentsParsed": {
+      "date": "2026-11-14"
+    }
+  },
+  {
+    "index": 47,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-82909b66-f591-4bac-86c6-953491bf8d70",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-15\"}",
+    "argumentsParsed": {
+      "date": "2026-11-15"
+    }
+  },
+  {
+    "index": 48,
+    "messageId": "7780ec04-1476-4eb4-bb96-d6e0f9272d2c",
+    "id": "call-4b4c15b0-08d3-41ce-acb5-d023cadf4497",
+    "name": "get_occupancy",
+    "argumentsRaw": "{\"date\":\"2026-11-16\"}",
+    "argumentsParsed": {
+      "date": "2026-11-16"
+    }
+  }
+]

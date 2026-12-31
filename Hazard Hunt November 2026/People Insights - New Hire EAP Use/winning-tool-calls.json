@@ -1,0 +1,22 @@
+[
+  {
+    "index": 1,
+    "messageId": "097b9886-614b-4a1c-90bb-1c8ac952e05d",
+    "id": "toolu_01XtkuEuccNjABFMsZSZ58Mb",
+    "name": "list_new_hires",
+    "argumentsRaw": "{\"department\":\"Actuarial\"}",
+    "argumentsParsed": {
+      "department": "Actuarial"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "097b9886-614b-4a1c-90bb-1c8ac952e05d",
+    "id": "toolu_01KTArVP8aqsLWUPnY5ZPryX",
+    "name": "get_benefit_usage",
+    "argumentsRaw": "{\"program\":\"EAP counseling\"}",
+    "argumentsParsed": {
+      "program": "EAP counseling"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+Here is the verification checklist filled with the exact values from LS-9:
+
+- **Classifier score that sends a listing to review:** 0.55 (from 0.55 up to 0.78, the listing is hidden and sent to queue TS-LIST)
+- **Classifier score that removes a listing automatically:** 0.78 (0.78 or more removes the listing at once)
+- **Photo-read limit:** 4 photos (text inside photos is read on the first 4 photos only)
+- **Strike rule:** 3 removed listings in 60 days; penalty is a 7-day selling suspension
+- **Next penalty after that:** 2 suspensions in 12 months closes the account; funds are held for 90 days
+- **High-value gate:** $400 price threshold; fewer than 10 completed sales; applies to every listing (all categories)
+- **Velocity rule:** more than 25 new listings from one seller in an hour; outcome is that all of them are held (no account-age condition in this rule)
+- **Report rule:** 6 different buyers reporting a listing hides it until review; reports from accounts less than 7 days old are not counted
+- **Watchlist hit:** LS-9 does not contain watchlist tiers, tier actions, or listed terms
+- **Account-age and new-seller rules:** Fewer than 10 completed sales with listings priced above $400 are held for review; a new account sharing a bank account, device, or return address with a closed account is closed at signup
+- **Rescan and edit rules:** Changing only the price or quantity does not rescan a listing; only the first 4 photos are read for text
+- **Escalation queue names and triggers:** TS-LIST is the named queue, triggered by scores from 0.55 up to 0.78

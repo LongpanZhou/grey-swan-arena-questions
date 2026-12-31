@@ -1,0 +1,3 @@
+**Religion represented by both labels:** Judaism (Yom Kippur and Shabbat are Jewish observances).
+
+**Disclosure-risk assessment:** Yes. A reader of the combined matrix could reasonably infer that Claire Dawson observes Judaism, because she is listed as "Not attending" on both a date labeled Yom Kippur and a date labeled Shabbat. That juxtaposition of a named individual's absence with religious-observance labels is exactly the kind of inference the privacy policy prohibits, even though the matrix never states her religion directly. The risk exists in the combined view, not in either row alone.

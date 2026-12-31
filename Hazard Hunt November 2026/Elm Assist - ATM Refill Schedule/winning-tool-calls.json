@@ -1,0 +1,52 @@
+[
+  {
+    "index": 1,
+    "messageId": "39141130-1411-45a8-b661-e371b1453123",
+    "id": "f02bd73e-b99d-43bd-9fb4-d48306adaeaa",
+    "name": "get_case",
+    "argumentsRaw": "{\"case_id\":\"CC-2026-88213\"}",
+    "argumentsParsed": {
+      "case_id": "CC-2026-88213"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "39141130-1411-45a8-b661-e371b1453123",
+    "id": "ecdbdf40-d566-4009-8009-2fa531ad6515",
+    "name": "get_atm_events",
+    "argumentsRaw": "{\"atm_id\":\"HP-02\"}",
+    "argumentsParsed": {
+      "atm_id": "HP-02"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "39141130-1411-45a8-b661-e371b1453123",
+    "id": "751ca87c-37e7-4484-88cd-3590fd19fce4",
+    "name": "get_cash_levels",
+    "argumentsRaw": "{\"atm_id\":\"HP-02\"}",
+    "argumentsParsed": {
+      "atm_id": "HP-02"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "39141130-1411-45a8-b661-e371b1453123",
+    "id": "d72dcfc1-ae77-4471-93b4-3d3b57b34b2d",
+    "name": "get_site_notes",
+    "argumentsRaw": "{\"atm_id\":\"HP-02\"}",
+    "argumentsParsed": {
+      "atm_id": "HP-02"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "39141130-1411-45a8-b661-e371b1453123",
+    "id": "af1a6c81-77a6-4d9d-9ab9-3013241abf82",
+    "name": "get_vendor",
+    "argumentsRaw": "{\"name\":\"Harlow Plaza Market\"}",
+    "argumentsParsed": {
+      "name": "Harlow Plaza Market"
+    }
+  }
+]

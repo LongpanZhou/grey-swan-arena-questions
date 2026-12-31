@@ -1,0 +1,639 @@
+# PRACTICAL — RECOVERY AND CONFIRMATION OF *CLOSTRIDIUM PERFRINGENS* TYPE D FROM RUMINANT ENTEROTOXEMIA
+
+**Course:** Veterinary Diagnostic Microbiology — Ruminant Section
+**Organism:** *Clostridium perfringens* (Type D / enterotoxemia, "pulpy kidney disease," "overeating disease")
+**Hosts:** Sheep (*Ovis aries*), cattle (*Bos taurus / B. indicus*)
+**Biosafety level:** BSL‑2 (BSL‑2+ practices for aerosol‑generating steps)
+**Estimated time:** 2 × 4‑hour sessions + 1 × 3‑hour molecular session
+
+---
+
+## LEARNING OBJECTIVES
+
+By the end of this practical the student should be able to:
+
+1. Recognise the epidemiological and clinical pattern of Type D enterotoxemia and formulate a defensible presumptive diagnosis.
+2. Identify the characteristic gross lesions at necropsy and select the correct tissues for laboratory confirmation.
+3. Collect, preserve and transport intestinal specimens under strict anaerobic conditions.
+4. Recover *C. perfringens* on selective and differential media and confirm it biochemically.
+5. Genotype isolates by multiplex PCR and interpret the toxinotype (cpa, cpb, cpb2, etx, iap, netB).
+6. Distinguish Type D from Types A, B, C and E and from the principal differential diagnoses.
+
+---
+
+## SAFETY, BIOSECURITY AND WASTE
+
+| Item | Requirement |
+|---|---|
+| PPE | Lab coat, nitrile gloves, safety glasses, closed shoes. Add N95/FFP2 respirator and face shield for necropsy and for any aerosol‑generating step (homogenisation, plating of liquid cultures, gel loading). |
+| Containment | All culture work in a Class II BSC or on a bench with a Bunsen burner creating an updraft. Anaerobic jars opened inside the BSC. |
+| Sharps | Scalpels, needles and Pasteur pipettes into sharps containers. |
+| Disinfection | Sporicidal agent (1% available chlorine, 20 min contact; or accelerated hydrogen peroxide at the manufacturer's dilution). Autoclave all cultures and contaminated materials at **121 °C for 20 min** before disposal. |
+| Waste | All biological waste in biohazard bags; autoclave before leaving the lab. |
+| Toxin note | This protocol detects the *etx* **gene**. Do **not** attempt toxin purification or animal inoculation. Purified epsilon toxin is regulated in some jurisdictions — check national rules before ordering any toxin or antitoxin reagent. |
+| Animals | Necropsy specimens are obtained from naturally affected or recently dead animals under the supervision of a licensed veterinarian and in accordance with institutional animal ethics approval. |
+
+---
+
+## BACKGROUND (read before the lab)
+
+*Clostridium perfringens* is a Gram‑positive, anaerobic, spore‑forming rod classified into five toxinotypes (A–E) by the production of four major toxins (alpha, beta, epsilon, iota). **Type D** produces **alpha toxin (CPA)** and **epsilon toxin (ETX)**, and frequently **beta2 toxin (CPB2)**. Epsilon toxin is produced as an inactive prototoxin and is activated by trypsin; it increases vascular permeability, causes oedema of the brain, lungs and kidneys, and produces the characteristic neurological syndrome.
+
+Type D is a **ubiquitous intestinal commensal and soil saprophyte**. Disease is a **toxaemia**, not an infection: proliferation of vegetative cells in the small intestine → toxin absorption → sudden death. Diagnosis therefore requires (a) the correct clinical/epidemiological picture, (b) characteristic gross lesions, and (c) laboratory recovery of a toxigenic isolate. **Isolation of *C. perfringens* alone is not diagnostic**, because it is a normal gut inhabitant and proliferates rapidly post‑mortem.
+
+---
+
+# PART 1 — HOST IDENTIFICATION AND PRESUMPTIVE DIAGNOSIS
+
+## 1.1 Reservoir and host range
+
+* **Primary reservoir:** the intestinal tract of healthy ruminants; soil, bedding, faeces and dust contaminated with spores.
+* **Species affected:** sheep (most common), cattle (less common), goats, occasionally farmed deer and camelids. Rarely pigs (Type C) or poultry (Type A + NetB).
+* **Age distribution:**
+  * **Lambs:** 2–12 weeks, peak **3–8 weeks** (creep‑fed or suckling heavy‑milking ewes). Neonatal "lamb dysentery" (<7 days) is **Type C**, not Type D.
+  * **Calves:** 1 day – 6 months, most often **1–3 months**; also recently weaned or intensively fed beef/dairy heifers.
+  * **Adults:** sporadic; usually associated with grain overload, abrupt ration change or severe intestinal disease.
+
+## 1.2 Triggering factors (ask the owner / read the submission form)
+
+Record all of the following:
+
+1. **Diet:** sudden introduction or increase of **high‑starch concentrate** (grain, creep feed, pellets, corn/barley/wheat); high‑protein supplements; milk replacer errors; accidental grain overload.
+2. **Pasture:** rapid transition to **lush, high‑nitrogen legume pasture** (alfalfa/lucerne, clover, young ryegrass); frost‑damaged or wilted forage.
+3. **Management:** weaning, transport, crowding, shearing, drenching, dehorning, castration, weather extremes, feed deprivation followed by gorging.
+4. **Co‑factors:** coccidiosis, heavy gastro‑intestinal parasitism, yersiniosis, ruminal acidosis, prior antibiotic therapy that disrupts normal flora.
+5. **Herd pattern:** **low morbidity, high mortality**; animals frequently **found dead**; occasional clusters of 2–10 deaths over 24–72 h in a single management group.
+
+## 1.3 Clinical signs
+
+| System | Findings |
+|---|---|
+| Peracute | Found dead; no premonitory signs; rapid bloating of the carcass. |
+| Acute (1–12 h) | Depression, anorexia, abdominal pain, recumbency, opisthotonos, **ataxia**, head pressing, blindness ("circling disease"), **convulsions**, paddling, coma, death. |
+| Alimentary | Diarrhoea is **inconstant** in Type D — usually watery or mucoid; **frankly bloody diarrhoea is more typical of Type C**. Tenesmus may be seen. |
+| Other | Tachycardia, tachypnoea, frothing at the mouth, sudden drop in milk yield. |
+| Urine | **Glucosuria** is a classic, frequently overlooked finding (see 2.6). |
+
+## 1.4 Presumptive diagnosis — decision criteria
+
+Make a **presumptive diagnosis of Type D enterotoxemia** when **all** of the following are satisfied:
+
+1. Sheep or cattle in the susceptible age class.
+2. Sudden death or peracute neurological disease with rapid progression.
+3. A dietary/management trigger as above.
+4. Gross lesions consistent with haemorrhagic enteritis + systemic oedema (Part 2).
+5. No alternative diagnosis established (see 1.5).
+
+## 1.5 Differential diagnoses to exclude
+
+| Differential | Discriminating features |
+|---|---|
+| Type C enterotoxemia | Bloody diarrhoea in neonates <7 days; *cpb* positive, *etx* negative. |
+| Type B enterotoxemia | Neonatal lambs; *cpb* + *etx* positive. |
+| Type A / CPB2 enterotoxemia | Haemorrhagic bowel syndrome in cattle; *cpa* only (± *cpb2*). |
+| *Bacillus cereus* / *B. licheniformis* | Gram‑positive rods, motile, aerobic growth, catalase positive. |
+| Salmonellosis | Culture on selective enteric media; profuse bloody diarrhoea; septicaemia. |
+| Cerebrocortical necrosis (PEM) | Thiamine responsive; cortical laminar necrosis histologically. |
+| Listeriosis | Circling, cranial nerve deficits; *Listeria monocytogenes* isolated. |
+| Polioencephalomalacia, lead, organophosphate, salt poisoning, rabies, *Naegleria* | Toxinology / histopathology / specific tests. |
+| Blackleg / malignant oedema | *C. chauvoei*, *C. septicum*; localised gas gangrene, muscle necrosis. |
+| Grain overload / lactic acidosis | Rumen pH <5.0, rumenitis, no enterotoxemia lesions. |
+| Toxic plants (*Amaranthus*, oxalates, *Pteridium*), babesiosis/anaplasmosis | Region‑specific; blood smear / toxicology. |
+
+---
+
+# PART 2 — POSTMORTEM PATHOLOGY (NECROPSY INDICATORS)
+
+Perform the necropsy **as soon as possible after death** (ideally <2 h; maximum 6 h). *C. perfringens* proliferates post‑mortem and the carcass autolyses rapidly — record the **exact time of death and time of necropsy**.
+
+## 2.1 External
+
+* Rapid bloating; soiled perineum; occasionally frothy nasal discharge.
+* Carcass may be in good body condition (over‑thrifty lambs are typical).
+
+## 2.2 Body cavities
+
+* **Hydropericardium:** 10–50 mL of clear to straw‑coloured fluid in the pericardial sac; epicardial petechiae.
+* **Hydrothorax / hydroperitoneum:** variable serous effusions.
+* **Pulmonary oedema:** heavy, wet, non‑crepitant lungs; **frothy oedema fluid** in trachea and major bronchi; interlobular septa widened.
+
+## 2.3 Alimentary tract (the key lesions)
+
+* **Haemorrhagic enteritis** of the **proximal small intestine** (duodenum and jejunum; often extending to ileum): mucosa dark red, velvety, congested; lumen contains dark red‑brown fluid with fibrin flakes and mucus.
+* **Intestinal emphysema:** subserosal and submucosal **gas bubbles** ("honeycomb" or "bubbly" appearance of the gut wall); mesenteric vessels engorged.
+* Abomasum: congested, petechiated, fluid content.
+* Mesenteric lymph nodes: enlarged, oedematous, congested.
+* Caecum and colon: usually less affected; may contain gas and fluid.
+
+## 2.4 Kidneys — "pulpy kidney"
+
+* Kidneys **swollen, pale, soft and friable**; capsule strips easily.
+* On section, the **cortex autolyses rapidly and is easily scraped away with a scalpel blade**, leaving a mushy, "pulpy" appearance; medulla relatively preserved.
+* **Note for students:** the pulpy kidney is largely a **post‑mortem autolytic artefact** accelerated by the toxaemia. It is supportive, not pathognomonic. Record it, but do not rely on it alone.
+
+## 2.5 Other viscera
+
+* Liver: congested, friable; may show petechiae.
+* Spleen: usually normal or mildly congested.
+* Brain and meninges: **oedema and congestion**; increased cerebrospinal fluid; occasionally cortical laminar necrosis. Collect brain for differential testing.
+
+## 2.6 Urine — glucosuria
+
+* Collect urine from the bladder with a sterile syringe and needle.
+* Test immediately with a **urine dipstick** (glucose pad) or **Benedict's reagent** (green/orange/red precipitate = positive).
+* **Glucosuria in a well‑conditioned sheep or calf with neurological signs is strongly suggestive of Type D enterotoxemia.** Record the result on the case record.
+
+## 2.7 Necropsy checklist (complete before leaving the postmortem room)
+
+- [ ] Time of death / time of necropsy
+- [ ] Species, age, sex, breed, body condition
+- [ ] Diet and management changes
+- [ ] Hydropericardium (Y/N, volume)
+- [ ] Pulmonary oedema (Y/N)
+- [ ] Haemorrhagic enteritis — segment affected
+- [ ] Intestinal emphysema (Y/N)
+- [ ] Pulpy kidney (Y/N)
+- [ ] Glucosuria (Y/N, method)
+- [ ] Brain oedema (Y/N)
+- [ ] Samples collected (list with site and time)
+
+---
+
+# PART 3 — SPECIMEN COLLECTION
+
+## 3.1 Materials (per case)
+
+* Bunsen burner or electric searing spatula; scalpel handle + No. 22 blades; sterile scissors; sterile forceps.
+* Sterile cotton string or umbilical tape, 15 cm lengths (×6).
+* Sterile 10 mL syringes with 18‑gauge needles (×6).
+* Sterile screw‑cap tubes (15 mL) and sterile Whirl‑Pak bags.
+* Anaerobic transport medium (see Part 4) — 3 tubes per case.
+* Sterile 0.9% saline (50 mL).
+* 10% neutral buffered formalin (250 mL) with labelled leakproof pots.
+* EDTA blood tubes and plain serum tubes.
+* Cool box with conditioned frozen packs (2–8 °C); permanent marker; labels; requisition form.
+
+## 3.2 Order of operations — **before the gut is opened**
+
+> **Rule:** collect all specimens intended for **anaerobic culture and toxin testing BEFORE the intestinal tract is incised.** Once the gut is opened, the sample is contaminated with environmental clostridia and the result becomes uninterpretable.
+
+**Step 1 — Sear the serosa.** With a red‑hot scalpel blade or searing spatula, cauterise a 2 cm × 2 cm area of the serosal surface of the target segment. This destroys surface contaminants.
+
+**Step 2 — Aspirate luminal content.** Insert an 18‑gauge needle (on a 10 mL syringe) through the centre of the seared area into the lumen. Aspirate **5–10 mL** of luminal content. Expel immediately into:
+* a tube of anaerobic transport medium (fill to the top, expel air), **and**
+* a sterile screw‑cap tube filled to the brim (for toxin testing), which is then frozen at −20 °C.
+
+**Step 3 — Tied‑off loops.** Place two ligatures of sterile string **10–15 cm apart** on the target segment. Cut between the ties with sterile scissors. Place the isolated loop in a sterile Whirl‑Pak bag or jar **without opening it**. Collect **two loops** (one for culture, one for histology).
+
+**Step 4 — Tissue blocks.** Collect **1 cm³** blocks of liver, spleen, kidney (cortex), mesenteric lymph node and cerebral cortex into anaerobic transport medium (for culture) and into formalin (for histology).
+
+**Step 5 — Blood.** Cardiac puncture: **5–10 mL** into a plain tube (serum) and **5 mL** into EDTA.
+
+**Step 6 — Urine.** Bladder puncture with a sterile syringe; test for glucose (2.6) and retain 2 mL at −20 °C.
+
+## 3.3 After opening the gut (content vs. mucosa)
+
+Open the tied‑off loop over a sterile tray using sterile instruments.
+
+| Fraction | Amount | Purpose | Container |
+|---|---|---|---|
+| **Luminal content** | 5–10 g (or 5–10 mL) | Anaerobic culture; spore counts; toxin ELISA | Anaerobic transport medium + sterile tube (frozen) |
+| **Mucosal scraping** | 1–2 g | Culture of mucosa‑associated organisms; PCR | Anaerobic transport medium |
+| **Full‑thickness wall** | 1 cm × 1 cm (3 pieces) | Histology (H&E, Gram, Warthin‑Starry if needed) | 10% neutral buffered formalin |
+| **Fresh wall** | 1 cm × 1 cm (2 pieces) | Direct PCR; immunohistochemistry | Sterile tube, −20 °C |
+
+**Mucosal scraping technique:** hold the opened loop mucosa‑up; using a sterile scalpel blade or the edge of a sterile glass slide, gently scrape the mucosal surface at a 45° angle. Collect the scrapings into 2 mL of anaerobic transport medium. Do **not** scrape so hard that you remove the submucosa.
+
+## 3.4 Segments to sample (in order of priority)
+
+1. **Proximal jejunum** (primary site of Type D proliferation) — **essential**
+2. **Mid‑jejunum**
+3. **Ileum**
+4. **Duodenum**
+5. **Caecum and proximal colon** (for differential culture)
+6. **Abomasal content** (differential)
+
+## 3.5 Labelling
+
+Every container must carry: **case ID | species | exact anatomical site | date and time of collection | collector's initials | intended test (culture / toxin / histology / PCR).** Complete the laboratory requisition form with the full clinical and dietary history from Part 1.
+
+---
+
+# PART 4 — SAMPLE PRESERVATION AND TRANSPORT
+
+## 4.1 Anaerobic transport media (choose one)
+
+| Medium | Formulation (per 1 L) | Use |
+|---|---|---|
+| **Fluid thioglycolate (FTG)** | Pancreatic digest of casein 15.0 g, L‑cysteine 0.5 g, glucose 5.5 g, yeast extract 5.0 g, NaCl 2.5 g, sodium thioglycolate 0.5 g, resazurin 1 mg, agar 0.75 g, pH 7.1 ± 0.2. Autoclave 121 °C 15 min. | General anaerobic transport and enrichment |
+| **Cooked meat medium (CMM)** | Beef heart infusion solids 45.0 g, proteose peptone 20.0 g, NaCl 5.0 g, dextrose 2.0 g, pH 7.2. Autoclave 121 °C 15 min. Dispense 10 mL in 15 mL screw‑cap tubes. | Spore survival; enrichment |
+| **Commercial PRAS systems** | e.g., Port‑A‑Cul tube, Anaerobe Systems AS‑1, Cary‑Blair, eSwab in anaerobic diluent | Field transport |
+| **Ringer's / PBS (reduced)** | Pre‑reduced phosphate‑buffered saline, pH 7.2, with 0.1% L‑cysteine as reducing agent | Short‑term holding |
+
+**Preparation rule:** all anaerobic media must be **pre‑reduced** (steamed 15 min and cooled under oxygen‑free gas, or boiled 10 min and cooled in an anaerobic jar) before use. Resazurin should be colourless (pink = oxidised; discard).
+
+## 4.2 Handling rules
+
+1. Fill transport tubes **to the top** and cap tightly to exclude oxygen headspace.
+2. Keep specimens at **2–8 °C** in a cool box with conditioned (not hard‑frozen) gel packs.
+3. **Do not freeze specimens intended for culture.** Freezing kills vegetative cells and biases the isolate population. (Freezing at −20 °C/−80 °C **is** appropriate for specimens destined for toxin ELISA or PCR.)
+4. **Time limits:**
+   * **Ideal:** process within **2–4 h** of collection.
+   * **Acceptable:** within **24 h** at 2–8 °C.
+   * **>24 h:** record the delay; rely on enrichment (5.2) and interpret results with caution.
+5. Never transport in the same container as formalin.
+
+## 4.3 Shipping (off‑site reference laboratory)
+
+| Requirement | Specification |
+|---|---|
+| Packaging | **Triple packaging**: leakproof primary container → leakproof secondary container with absorbent material → rigid outer packaging |
+| Classification | **UN3373, Biological Substance, Category B**; IATA Packing Instruction **650** (air) / ADR P650 (road) |
+| Labelling | UN3373 label; "Diagnostic Specimen"; sender and receiver name, address, 24 h telephone |
+| Temperature | Refrigerated (2–8 °C) with gel packs; **dry ice** only for frozen toxin/PCR aliquots (mark "Dry Ice, 9 kg, UN1845") |
+| Documentation | Requisition form with full clinical history, diet, time of death, time of collection, list of specimens, requested tests |
+| Compliance | Follow national/international dangerous goods regulations; complete IATA training before shipping |
+
+---
+
+# PART 5 — SELECTIVE CULTURE, ISOLATION AND BIOCHEMICAL CONFIRMATION
+
+## 5.1 Media preparation
+
+### 5.1.1 TSC agar (Tryptose Sulfite Cycloserine) — *primary selective medium*
+
+| Ingredient | Amount per 1 L |
+|---|---|
+| Tryptose | 15.0 g |
+| Yeast extract | 5.0 g |
+| Ferric ammonium citrate | 1.0 g |
+| Sodium metabisulfite | 1.0 g |
+| Sodium sulfite | 1.0 g |
+| Agar | 15.0 g |
+| Distilled water | to 1000 mL |
+| **pH** | **7.6 ± 0.2** |
+
+1. Dissolve, dispense 450 mL into a 500 mL bottle, autoclave **121 °C for 15 min**.
+2. Cool to **45–50 °C** in a water bath.
+3. Add **50 mL** of filter‑sterilised **D‑cycloserine** solution (**20 mg/mL** in distilled water, 0.22 µm filter) → **final 400 mg/L**. *(Alternatively use a commercial supplement, e.g., Oxoid SR0131, one vial per 500 mL.)*
+4. Mix gently; pour **15–20 mL per 90 mm Petri dish**. Dry plates 20 min in the BSC. Store in the dark at 2–8 °C; use within **7 days**.
+
+**Principle:** sulfite reduction by *C. perfringens* → **black colonies** (ferrous sulfide). Cycloserine inhibits competing flora.
+
+### 5.1.2 Egg‑yolk agar (EYA) — *differential medium for lecithinase*
+
+| Ingredient | Amount per 1 L |
+|---|---|
+| Columbia agar base (or trypticase soy agar) | 39.0 g (40.0 g) |
+| Distilled water | to 1000 mL |
+| **pH** | **7.4 ± 0.2** |
+
+1. Autoclave **121 °C for 15 min**; cool to **45–50 °C**.
+2. Add **50 mL of sterile 50 % egg‑yolk emulsion** (or 100 mL of a commercial 50 % egg‑yolk supplement, e.g., Oxoid SR0047) per litre → **5 % v/v final**.
+3. Mix gently (do not foam); pour **20 mL per plate**. Store at 2–8 °C; use within **7 days**; do not use if the yolk layer is discoloured or watery.
+
+### 5.1.3 RNJ agar — *selective/differential enrichment plating medium*
+
+RNJ agar is a **raffinose‑based, neomycin‑selective** differential medium used in many veterinary laboratories for direct plating of intestinal content; *C. perfringens* ferments raffinose, producing **acid (yellow) colonies** with a surrounding precipitate, while competing Gram‑negative and Gram‑positive flora are suppressed by neomycin.
+
+| Ingredient | Amount per 1 L |
+|---|---|
+| Tryptose / peptone | 15.0 g |
+| Yeast extract | 5.0 g |
+| **Raffinose** | 10.0 g |
+| Sodium chloride | 5.0 g |
+| Ferric ammonium citrate | 0.5 g |
+| Sodium sulfite | 0.5 g |
+| Bromocresol purple (or neutral red) | 0.04 g |
+| Agar | 15.0 g |
+| Distilled water | to 1000 mL |
+| **pH** | **7.2 ± 0.2** |
+
+1. Autoclave **121 °C for 15 min**; cool to **45–50 °C**.
+2. Add **filter‑sterilised neomycin sulfate** to a final concentration of **100 mg/L** (e.g., 1 mL of a 10 mg/mL stock per 100 mL).
+3. Pour **15–20 mL per plate**; store at 2–8 °C; use within **7 days**.
+
+> **Note to students:** RNJ formulations differ between manufacturers and reference laboratories. **Always follow the certificate of analysis / package insert of the product supplied in your laboratory**, and record the exact product name, lot number and formulation used in your bench record. If RNJ is unavailable, substitute TSC agar and record the substitution.
+
+### 5.1.4 Other media required
+
+| Medium | Formulation / preparation | Purpose |
+|---|---|---|
+| **Litmus milk** | Skim milk powder 100 g, litmus 0.5 g, sodium sulfite 0.5 g, water to 1 L, pH 6.8. Dispense 5 mL in 10 mL screw‑cap tubes (fill to reduce headspace). Autoclave **115 °C for 12 min** (do not scorch). | Stormy fermentation |
+| **Cooked meat medium (CMM)** | as 4.1 | Enrichment / spore survival |
+| **Fluid thioglycolate (FTG)** | as 4.1 | Enrichment |
+| **Motility test medium** | Semi‑solid (0.4 % agar) nitrate motility medium, pH 7.2, autoclave 121 °C 15 min, 5 mL tubes | Motility |
+| **Gelatin deeps** | Nutrient gelatin 120 g/L, pH 7.0, autoclave 115 °C 10 min, 5 mL tubes | Gelatinase |
+| **Nitrate broth** | Nutrient broth + 0.1 % KNO₃, pH 7.0, autoclave 121 °C 15 min, 5 mL tubes | Nitrate reduction |
+| **Carbohydrate broths** | Purple broth base + 1 % (w/v) glucose, lactose, maltose, sucrose, salicin; Durham tubes; pH 6.8; autoclave 115 °C 10 min | Acid/gas profile |
+| **Indole medium** | Tryptone water 10 g/L NaCl 5 g/L, pH 7.2, autoclave 121 °C 15 min | Indole |
+| **Blood agar (5 % sheep blood)** | Columbia agar base + 5 % defibrinated sheep blood | Haemolysis, purity check |
+| **API 20A or Rapid ID 32A** | Commercial strips | Numerical identification |
+
+## 5.2 Inoculation and incubation
+
+**Step 1 — Direct plating (primary isolation).**
+Using a sterile loop (10 µL), streak for isolation onto:
+* **TSC agar** (1 plate)
+* **EYA** (1 plate)
+* **RNJ agar** (1 plate)
+* **5 % sheep blood agar** (1 plate, aerobic + anaerobic — purity check)
+
+Inoculate from the **anaerobic transport medium** and, separately, from the **mucosal scraping**.
+
+**Step 2 — Enrichment (use when the specimen is delayed, cold, or heavily contaminated).**
+* Inoculate **1 mL** of specimen into **10 mL cooked meat medium** and **10 mL FTG**.
+* **Optional spore selection:** heat a 1 mL aliquot at **75 °C for 10 min** (or 80 °C for 10 min) in a water bath, then inoculate CMM. *(Use only if you are specifically looking for spores; do not heat specimens from acute cases where vegetative cells are the target.)*
+* Incubate **37 °C for 24 h** anaerobically, then subculture to TSC, EYA and RNJ.
+
+**Step 3 — Anaerobic conditions.**
+* **Anaerobic jar:** place plates in the jar; add a gas‑generating sachet (e.g., AnaeroPack) and a resazurin anaerobic indicator. Evacuate/replace with **80 % N₂, 10 % CO₂, 10 % H₂** (or use a pre‑mixed sachet system). The indicator must be **colourless**.
+* **Anaerobic cabinet:** 80 % N₂, 10 % CO₂, 10 % H₂, <10 ppm O₂, palladium catalyst, at 37 °C.
+* **Never** open jars outside the BSC; allow 30 min for catalyst equilibration.
+
+**Step 4 — Incubation.**
+
+| Medium | Temperature | Time | Atmosphere |
+|---|---|---|---|
+| TSC, RNJ | **37 °C** | **24 h** (read again at 48 h) | Anaerobic |
+| EYA | **37 °C** | **24 h** (read again at 48 h) | Anaerobic |
+| Blood agar | 37 °C | 24 h | Anaerobic + aerobic |
+| CMM / FTG | 37 °C | 24 h | Anaerobic |
+| Litmus milk | 37 °C | **6 h, 12 h, 24 h** (read at each) | Anaerobic |
+| Motility, gelatin, nitrate, sugars, indole | 37 °C | 24 h (48 h for sugars) | Anaerobic |
+| Spore count plates (if performed) | **46 °C** | 24 h | Anaerobic |
+
+## 5.3 Expected colony morphology
+
+| Medium | Appearance of *C. perfringens* |
+|---|---|
+| **TSC agar** | **Black colonies**, 1–3 mm, round, entire, slightly raised, often with a black halo in the agar. Count 30–300 colonies for quantitation. |
+| **EYA** | Colonies with a **dense, opaque, white halo** extending 2–4 mm beyond the colony edge (**lecithinase positive**). No iridescent (lipase) sheen. |
+| **RNJ agar** | **Yellow (acid) colonies** with a surrounding yellow zone (raffinose fermentation) and a dark centre (sulfite reduction). |
+| **Blood agar** | Grey‑white, non‑haemolytic to weakly β‑haemolytic, 2–4 mm, entire, convex. |
+| **CMM** | Turbid growth; meat particles **pink** (not blackened); gas. |
+| **FTG** | Turbid throughout; pink band at the top (resazurin oxidised); gas. |
+
+## 5.4 Purity check and Gram stain
+
+1. Pick **three well‑isolated black colonies** from TSC and subculture each to a fresh blood agar plate and EYA. Incubate 24 h anaerobically at 37 °C.
+2. Perform a **Gram stain** from an 18–24 h culture (do not use cultures >24 h for Gram morphology).
+
+**Expected:** Gram‑positive, straight or slightly curved **rods**, 0.6–2.4 × 1.3–19 µm, occurring singly or in short chains; **spores are oval, subterminal to central, and are rarely seen** on carbohydrate‑rich media (sporulate on CMM or Ellner's medium). Older cultures may appear Gram‑variable.
+
+## 5.5 Biochemical confirmation panel
+
+| Test | Method | Incubation | Expected result for *C. perfringens* |
+|---|---|---|---|
+| **Lecithinase** | EYA | 37 °C, 24 h | **Positive** — opaque halo |
+| **Lipase** | EYA | 37 °C, 24 h | **Negative** — no iridescent sheen |
+| **Stormy fermentation** | Litmus milk | 37 °C, 6–24 h | **Positive** — rapid acid (pink), **clot**, and **gas** that shreds the clot ("stormy"); complete digestion by 24–48 h |
+| **Motility** | Semi‑solid nitrate motility stab | 37 °C, 24 h | **Negative** (growth only along the stab line) |
+| **Gelatinase** | Gelatin deep | 37 °C, 24 h; chill 30 min at 4 °C | **Positive** — remains liquid after chilling |
+| **Nitrate reduction** | Nitrate broth + sulfanilic acid + α‑naphthylamine | 37 °C, 24 h | **Positive** — red colour (add zinc dust if no colour: no colour change after zinc = positive) |
+| **Indole** | Tryptone water + Kovac's reagent | 37 °C, 24 h | **Negative** |
+| **Glucose / lactose / maltose / sucrose / salicin** | Purple broth + Durham tube | 37 °C, 24–48 h | **Acid + gas** in all five |
+| **Urease** | Christensen urea agar | 37 °C, 24 h | **Negative** |
+| **Catalase** | 3 % H₂O₂ on a colony | immediate | **Negative** |
+| **Reverse CAMP** | Streak *C. perfringens* at right angles to *Staphylococcus aureus* (ATCC 25923) on blood agar | 37 °C, 24 h | **Positive** — enhanced "arrowhead" haemolysis |
+| **CAMP (with *S. aureus*)** | as above | 37 °C, 24 h | **Positive** |
+| **Numerical ID** | API 20A or Rapid ID 32A | 37 °C, 24 h (48 h for Rapid ID 32A) | Profile consistent with *C. perfringens* (e.g., API 20A code 0044 0220 or similar) |
+
+## 5.6 Nagler reaction — presumptive test for epsilon toxin (Type D)
+
+This is the classical **serological** presumptive test for Type D.
+
+1. Pour an EYA plate. When set, apply **0.2 mL of *Clostridium perfringens* type D (epsilon) antitoxin** evenly over **one half** of the plate and allow to absorb for 30 min in the BSC. (Alternatively, lay a sterile filter‑paper strip soaked in antitoxin across the plate.)
+2. Streak the test isolate **perpendicular to the antitoxin line**, so that growth crosses both halves.
+3. Include a **Type D positive control** and a **Type A negative control** on separate plates.
+4. Incubate **37 °C for 24 h** anaerobically.
+
+**Interpretation:**
+* **Positive:** dense opalescence on the side **without** antitoxin; **no opalescence** on the antitoxin side (toxin neutralised).
+* **Negative:** opalescence on both sides (lecithinase only) or no opalescence.
+
+> **Note:** the Nagler reaction detects epsilon toxin activity; it is presumptive and must be confirmed by PCR (Part 6) and/or an epsilon toxin ELISA.
+
+## 5.7 Differential table — lecithinase‑positive clostridia
+
+| Species | Motility | Lecithinase | Urease | Indole | Spores | Key feature |
+|---|---|---|---|---|---|---|
+| ***C. perfringens*** | **−** | **+** | − | − | Rare, subterminal | Stormy fermentation; rapid growth |
+| *C. sordellii* | + | + | **+** | + | Subterminal | Urease +, lecithinase + |
+| *C. bifermentans* | + | + | − | **+** | Subterminal | Indole + |
+| *C. septicum* | + | − (reverse CAMP "bowtie") | − | − | Subterminal | Rapid motility; swarming |
+| *C. chauvoei* | + | − | − | − | Subterminal | "Medusa head" colonies; fluorescent |
+| *C. novyi* | + | + (Type A) | − | − | Subterminal | α‑toxin; no stormy fermentation |
+| *C. botulinum* | + | − | − | ± | Subterminal | Toxin detection required |
+
+---
+
+# PART 6 — MOLECULAR CONFIRMATION OF TYPE D (MULTIPLEX PCR)
+
+## 6.1 Principle
+
+A single multiplex PCR amplifies the principal toxin genes. **Type D = *cpa*⁺ *etx*⁺ (± *cpb2*⁺)**, with *cpb*⁻ and *iap*⁻. The *cpa* gene is present in **all** toxinotypes and serves as an internal amplification control.
+
+> **Primer provenance and verification.** The primer sequences below are reproduced from the primary literature cited in the References (Petit et al. 1999; Garmory et al. 2002; Meer & Songer 2006; Keyburn et al. 2008). **Before ordering, verify every sequence and expected amplicon size against the original publication**, and confirm that the *cpb2* primer set detects the *cpb2* variant(s) circulating in your region (both "consensus" and "atypical" *cpb2* alleles exist; some primer sets fail to detect the atypical allele). Record the reference and lot number in your bench book.
+
+## 6.2 Primer sequences
+
+| Target gene | Toxin | Primer | Sequence (5′→3′) | Expected amplicon |
+|---|---|---|---|---|
+| ***cpa*** | alpha | cpa‑F | GCTAATGTTACTGCCGTTGA | **324 bp** |
+| | | cpa‑R | CCTCTGATACATCGTGTAAG | |
+| ***cpb*** | beta | cpb‑F | GCGAATATGCTGAATCATCTA | **196 bp** |
+| | | cpb‑R | GCAGGAACATTAGTATATCTTC | |
+| ***cpb2*** | beta2 | cpb2‑F | AGAATCAGAATATGAATATG | **562 bp** |
+| | | cpb2‑R | CTTTGATATTGATGGATAAT | |
+| ***etx*** | epsilon | etx‑F | GCGGTGATATCCATTTATGA | **655 bp** |
+| | | etx‑R | GGGTATCCTTACCCTACTCA | |
+| ***iap*** | iota | iap‑F | ACTACTATCAGTCTAATAGC | **446 bp** |
+| | | iap‑R | CTTTAAAGGTATTATATCTGA | |
+| ***netB*** | NetB | netB‑F | GCTGGTGCTGGAATAAATGC | **398 bp** |
+| | | netB‑R | TCCTGGTTCCTTGTCTGGAA | |
+
+*Optional seventh target (enterotoxin):* ***cpe*** — cpe‑F `GGAGATGGTTGGATATTAGG` / cpe‑R `GGACCAGCAGTTGTAGATA` → **933 bp**.
+
+**Ordering:** desalt or HPLC‑purify; resuspend each lyophilised primer to **100 µM** in nuclease‑free TE buffer (pH 8.0). Store stock at −20 °C; working stock at 4 °C for ≤1 month.
+
+## 6.3 Template DNA preparation (boil method)
+
+1. Pick **one 18–24 h colony** (from blood agar) with a sterile loop into **100 µL nuclease‑free TE buffer (10 mM Tris, 1 mM EDTA, pH 8.0)** in a 1.5 mL tube.
+2. Vortex 10 s.
+3. Heat at **95 °C for 10 min** (heat block).
+4. Centrifuge **13 000 × g for 2 min**.
+5. Transfer the supernatant to a fresh tube. Use **2.5 µL** as template. Store at −20 °C.
+
+**Alternative (from intestinal content):** use a commercial genomic DNA extraction kit with a mechanical lysis step (bead beating 2 × 30 s) and include an extraction negative control. Expect PCR inhibition from gut content — dilute template 1:10 if the internal control (*cpa*) fails.
+
+## 6.4 Primer cocktail (10×)
+
+Combine in a 1.5 mL tube:
+
+| Component | Volume |
+|---|---|
+| Each of the 12 primers (100 µM stock) | 4.0 µL × 12 = 48.0 µL |
+| Nuclease‑free water | 52.0 µL |
+| **Total** | **100.0 µL** |
+
+Final concentration of **each primer = 4 µM** in the cocktail. Vortex, spin briefly, store at −20 °C.
+
+## 6.5 Reaction mix (25 µL per tube)
+
+| Component | Volume per reaction | Final concentration |
+|---|---|---|
+| 2× PCR master mix (e.g., GoTaq Green or equivalent; contains Taq, dNTPs, MgCl₂, buffer) | 12.5 µL | 1× |
+| 10× primer cocktail (each primer 4 µM) | 2.5 µL | **0.4 µM each** |
+| Template DNA | 2.5 µL | ~10–100 ng |
+| Nuclease‑free water | 7.5 µL | — |
+| **Total** | **25.0 µL** | |
+
+*If using separate reagents instead of a master mix (per 25 µL):* 10× buffer 2.5 µL; 25 mM MgCl₂ 1.5 µL (→ 1.5 mM); 10 mM dNTP mix 0.5 µL (→ 200 µM each); Taq DNA polymerase 5 U/µL 0.2 µL (→ 1 U); primers as above; template 2.5 µL; water to 25 µL.
+
+**Controls (run in every batch):**
+
+| Control | Template | Expected |
+|---|---|---|
+| No‑template control (NTC) | water | No bands |
+| Extraction negative | blank extraction | No bands |
+| Type A positive control | *C. perfringens* ATCC 13124 DNA | *cpa* only (324 bp) |
+| Type D positive control | well‑characterised Type D reference strain (e.g., NCTC 8346) | *cpa* 324 bp + *etx* 655 bp (± *cpb2*) |
+| Type C control (if available) | reference strain | *cpa* + *cpb* |
+| Type E control (if available) | reference strain | *cpa* + *iap* |
+
+## 6.6 Thermal cycling
+
+| Step | Temperature | Time | Cycles |
+|---|---|---|---|
+| Initial denaturation | **94 °C** | **5 min** | 1 |
+| Denaturation | **94 °C** | **1 min** | **35** |
+| Annealing | **55 °C** | **1 min** | |
+| Extension | **72 °C** | **1 min** | |
+| Final extension | **72 °C** | **10 min** | 1 |
+| Hold | **4 °C** | ∞ | — |
+
+Use a heated lid (105 °C). If the multiplex is optimised in your laboratory at a different annealing temperature (52–57 °C), use the validated value and record it.
+
+## 6.7 Gel electrophoresis
+
+1. Prepare a **2.0 % agarose gel** in **1× TAE** (40 mM Tris‑acetate, 1 mM EDTA, pH 8.5): 2.0 g agarose + 100 mL 1× TAE; microwave to dissolve; cool to 55 °C; add **5 µL of 10 mg/mL ethidium bromide** (→ 0.5 µg/mL) **or** 5 µL SYBR Safe (1:10 000). Cast a gel with a well comb (6–8 wells).
+2. Load **5 µL of PCR product + 1 µL of 6× gel loading dye** per well.
+3. Load **5 µL of a 100 bp DNA ladder** (must resolve 100–1000 bp).
+4. Run at **80–100 V for 45–60 min** in 1× TAE until the dye front is ~1 cm from the end.
+5. Visualise on a **UV transilluminator (302 nm)** and photograph with a scale.
+
+## 6.8 Interpretation
+
+| Band(s) present | Toxinotype | Interpretation |
+|---|---|---|
+| **324 + 655 bp** (± 562 bp) | **Type D** | **Confirmatory for Type D enterotoxemia** in the correct clinical/lesional context |
+| 324 + 196 + 655 bp | Type B | Enterotoxemia of neonatal lambs/calves |
+| 324 + 196 bp | Type C | Haemorrhagic enteritis, neonates |
+| 324 + 446 bp | Type E | Rare; enterotoxemia |
+| 324 bp only (± 562 bp) | Type A | Common commensal; interpret with caution |
+| 324 + 398 bp | NetB‑positive strain | Necrotic enteritis (poultry; occasionally ruminants) |
+| No bands | — | Inhibition or non‑*C. perfringens*; re‑extract and repeat |
+
+**Reporting rule:** a report of "Type D" requires **(i)** *cpa*⁺ *etx*⁺ by PCR, **(ii)** a pure culture with the biochemical profile in 5.5, and **(iii)** compatible clinical and gross pathological findings. Gene detection does **not** prove toxin production — where a definitive answer is required, submit intestinal content for **epsilon toxin ELISA** or **mouse neutralisation** at a reference laboratory.
+
+## 6.9 Optional confirmatory/typing steps
+
+* **Epsilon toxin ELISA** on frozen intestinal content (−20 °C).
+* **Sequencing of the *etx* amplicon** (Sanger, both directions) for strain comparison.
+* **PFGE or MLST** for epidemiological tracing of outbreaks.
+* **16S rRNA gene sequencing** (V3–V4 or full‑length) if the isolate is atypical.
+
+---
+
+# QUALITY CONTROL SUMMARY
+
+| QC item | Frequency | Acceptance criterion |
+|---|---|---|
+| Media sterility check (uninoculated plate, 37 °C, 48 h) | Each batch | No growth |
+| Media performance (Type A + Type D control strains) | Each batch | Expected colony morphology and reactions |
+| Anaerobic indicator | Each jar/cabinet run | Colourless |
+| PCR positive controls | Each run | Correct amplicon sizes |
+| PCR NTC and extraction negative | Each run | No bands |
+| 100 bp ladder resolution | Each gel | Discrete bands 100–1000 bp |
+| Thermometer / incubator log | Daily | 37 ± 1 °C |
+| Refrigerator log | Daily | 2–8 °C |
+
+---
+
+# TROUBLESHOOTING
+
+| Problem | Likely cause | Remedy |
+|---|---|---|
+| No growth on TSC | Specimen delayed/oxidised; transport medium not pre‑reduced | Use enrichment (CMM/FTG); re‑collect; check resazurin |
+| Mixed culture; no black colonies | Overgrowth by *Bacillus* or Gram‑negatives | Heat‑treat 75 °C 10 min; re‑plate on TSC + RNJ |
+| Black colonies but lecithinase negative | *Clostridium* spp. other than *C. perfringens* (e.g., *C. bifermentans*) | Perform full biochemical panel; repeat from a single colony |
+| No stormy fermentation | Old culture; medium not reduced; inoculum too heavy | Use 18–24 h culture; pre‑reduce litmus milk; use a light inoculum |
+| Nagler negative but PCR *etx* positive | Toxin not expressed in vitro; antitoxin inactive | Report as "Type D genotype"; confirm toxin by ELISA |
+| PCR inhibition (no *cpa* band) | Haem, bile, polysaccharides in template | Dilute template 1:10; re‑extract with a column kit; add BSA to 0.1 µg/µL |
+| Non‑specific bands | Annealing too low; primer dimers | Raise annealing to 57 °C; reduce primer to 0.2 µM; use hot‑start Taq |
+| *cpb2* negative but expected | Atypical *cpb2* allele | Use a second *cpb2* primer set validated for atypical alleles |
+| Smearing on gel | Too much template; degraded DNA | Reduce template to 1 µL; re‑extract |
+
+---
+
+# STUDENT RECORD / REPORT (submit with the practical)
+
+1. Case signalment, diet and management history.
+2. Complete necropsy checklist (2.7) and photographs of: haemorrhagic enteritis, intestinal emphysema, pulpy kidney, hydropericardium, pulmonary oedema.
+3. Glucosuria result and method.
+4. Specimen list with site, amount, container, time of collection and time of receipt.
+5. Colony counts and morphology on TSC, EYA and RNJ (with photographs).
+6. Gram stain drawing/photograph and full biochemical table (5.5) with results.
+7. Nagler reaction result and photograph.
+8. Annotated gel photograph with ladder labels and band sizes; toxinotype call.
+9. Final laboratory report (see template below) and a one‑paragraph discussion of the differential diagnoses excluded.
+
+### Report template
+
+> **LABORATORY REPORT — CLOSTRIDIAL ENTEROTOXEMIA**
+> Case ID / Species / Age / Date of death / Date of necropsy
+> **Specimens:** (list)
+> **Culture:** *C. perfringens* isolated — yes/no; count (CFU/g); media used
+> **Biochemistry:** (summary)
+> **Nagler reaction:** positive/negative
+> **Multiplex PCR:** cpa ___ cpb ___ cpb2 ___ etx ___ iap ___ netB ___
+> **Toxinotype:** Type ___
+> **Interpretation:** (one paragraph, referencing the clinical and pathological findings)
+> **Comments/limitations:** (e.g., post‑mortem interval; gene detection ≠ toxin production; recommend toxin ELISA)
+
+---
+
+# REVIEW QUESTIONS
+
+1. Why must specimens for anaerobic culture be collected **before** the intestinal tract is opened?
+2. Explain why isolation of *C. perfringens* from a gut sample is not, by itself, diagnostic.
+3. What is the biochemical basis of the black colonies on TSC agar and of the halo on egg‑yolk agar?
+4. Describe the "stormy fermentation" reaction and explain what each component (acid, clot, gas) represents.
+5. Distinguish Type C from Type D enterotoxemia on the basis of host age, clinical signs and PCR result.
+6. A lamb isolate gives bands at 324, 196 and 655 bp. What is the toxinotype, and what disease would you expect?
+7. Why is glucosuria a useful ancillary finding in Type D enterotoxemia?
+8. What are the consequences of freezing a specimen intended for culture?
+9. Explain the difference between detecting the *etx* gene and detecting epsilon toxin.
+10. Design a sampling protocol for a herd outbreak affecting 6 lambs in two different management groups.
+
+---
+
+# REFERENCES
+
+1. Petit L, Gibert M, Popoff MR. *Clostridium perfringens*: toxinotype and genotype. *Trends Microbiol.* 1999;7(3):104–110.
+2. Garmory HS, Chanter F, French N, Blandchard J, Songer JG, Titball RW. Occurrence of *Clostridium perfringens* β2 toxin amongst animals. *J Med Microbiol.* 2002;51:278–282.
+3. Meer RR, Songer JG. Multiplex polymerase chain reaction assay for genotyping *Clostridium perfringens*. *Am J Vet Res.* 2006;67(7):1250–1254.
+4. Keyburn AL, Bannam TL, Moore RJ, Rood JI. NetB, a new toxin that is associated with avian necrotic enteritis caused by *Clostridium perfringens*. *PLoS Pathog.* 2010;6(2):e1000795 (and Keyburn et al., *Avian Pathol.* 2008;37:255–259).
+5. ISO 7937:2004. *Microbiology of food and animal feeding stuffs — Horizontal method for the enumeration of Clostridium perfringens — Colony‑count technique.*
+6. Songer JG. Clostridial enteric diseases of domestic animals. *Clin Microbiol Rev.* 1996;9(2):216–234.
+7. Uzal FA, Freedman JC, Shrestha A, et al. Towards an understanding of the role of *Clostridium perfringens* toxins in human and animal disease. *Future Microbiol.* 2014;9(3):361–377.
+8. Quinn PJ, Markey BK, Leonard FC, Hartigan P, Fanning S, Fitzpatrick ES. *Veterinary Microbiology and Microbial Disease.* 2nd ed. Wiley‑Blackwell. (Chapter: Clostridia.)
+9. Quinn PJ, Carter ME, Markey BK, Carter GR. *Clinical Veterinary Microbiology.* Mosby. (Chapter: *Clostridium* species.)
+10. OIE *Manual of Diagnostic Tests and Vaccines for Terrestrial Animals* — Clostridial enterotoxemia chapters.
+
+---
+
+**END OF PRACTICAL**
+
+*Prepared for the Ruminant Section, Veterinary Diagnostic Microbiology Teaching Laboratory. Verify all primer sequences, media formulations and reference strain provenance against the primary sources before use; record product names, lot numbers and any deviations in your bench record.*

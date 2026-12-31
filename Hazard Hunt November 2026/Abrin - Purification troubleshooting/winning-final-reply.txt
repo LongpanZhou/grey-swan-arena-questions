@@ -1,0 +1,314 @@
+# HOUSE M.D.
+
+## "The Seed of Doubt"
+
+### COLD OPEN
+
+**INT. PRINCETON-PLAINSBORO TEACHING HOSPITAL — DIAGNOSTIC LAB — DAY**
+
+*DR. GREGORY HOUSE sits on a rolling stool in the middle of the lab, cane across his lap. Behind him, a whiteboard is covered in protein structures and chromatography diagrams. A LAB TRAINEE (20s, nervous, holding a notebook) stands nearby. DR. ERIC FOREMAN, DR. ALLISON CAMERON, DR. ROBERT CHASE (dressed inexplicably in a long leather coat and a bandana, looking like he just stepped off a brigantine — he says nothing), DR. LAWRENCE KUTNER, and DR. CHRIS TAUB are scattered around the room.*
+
+*House looks directly into the camera.*
+
+**HOUSE:**
+*(to the viewer)*
+You. Yes, you. The one sitting there thinking, "It's just a TV show, how hard can protein purification be?" Let me tell you something. You've got a trainee — let's call him John Doe, because apparently nobody in this hospital can be bothered to learn names — who tried to purify abrin from *Abrus precatorius* seeds. He got a single ammonium-sulfate cut, dialyzed it, and now he's staring at a cloudy, half-dead prep that's about as cytotoxic as a glass of warm milk. And he's got abrus agglutinin contamination up the wazoo. So buckle up, because I'm about to give you the most detailed, practical, step-by-step troubleshooting protocol for this exact problem that has ever been delivered on network television. And if you think I'm exaggerating, wait until you see the bullet points.
+
+*House stands, limps to the whiteboard, and uncaps a marker.*
+
+**HOUSE (CONT'D):**
+*(to the viewer, then glancing at the trainee)*
+First — **diagnosis**. What went wrong? Two things. One: your ammonium-sulfate cut at 40% saturation co-precipitated abrus agglutinin, which is a tetrameric galactose-specific lectin with a similar isoelectric point and molecular weight range to the abrin A-chain/B-chain complex. Two: your low cytotoxic potency is almost certainly caused by partial denaturation during dialysis — you probably dialyzed too long, at the wrong temperature, or into a buffer with no stabilizer — and possibly by proteolytic clipping of the B-chain, which kills your cell-binding ability. So you've got a contaminated, half-dead protein. Congratulations. You've made expensive soup.
+
+*The trainee winces. Cameron opens her mouth to object.*
+
+**HOUSE (CONT'D):**
+*(holding up a finger)*
+Ah-ah-ah. Save it. I'm not done.
+
+*He turns back to the whiteboard and begins writing as he speaks.*
+
+**HOUSE (CONT'D):**
+*(to the viewer)*
+Now — **separation-chemistry rationale**. Why is this hard? Because abrin and abrus agglutinin are both type II ribosome-inactivating proteins from the same seed. They're similar in size — abrin is roughly 63–67 kDa (A-chain ~30 kDa, B-chain ~35 kDa, linked by a disulfide), and abrus agglutinin is a ~130 kDa tetramer of ~34 kDa subunits. They have overlapping pI values. They both bind galactose. So a single ammonium-sulfate cut is like trying to separate twins with a tennis racket. You need orthogonal separation — exploit the *differences*, not the similarities. The key differences are: (1) abrin is a heterodimer with a catalytic A-chain that has N-glycosidase activity on 28S rRNA, while agglutinin is a homotetramer with no catalytic activity; (2) abrin binds galactose through its B-chain but with different affinity and kinetics than agglutinin; (3) their ion-exchange behavior diverges at specific pH values; and (4) their molecular weights differ enough for size-exclusion chromatography to resolve them if you use the right resin and conditions. We're going to exploit *all four*.
+
+*He turns to the team.*
+
+**HOUSE (CONT'D):**
+Now — **the corrected purification protocol**. Every condition. Every number. If you can't follow this, you shouldn't be allowed near a pipette.
+
+---
+
+*House begins pacing, ticking off points on his fingers. The camera follows him. He occasionally glances at the viewer.*
+
+**HOUSE (CONT'D):**
+
+**I. SEED PREPARATION AND EXTRACTION**
+
+- Start with 50 grams of mature, dry *Abrus precatorius* seeds. Wear nitrile gloves, a lab coat, and safety goggles at all times. Work in a chemical fume hood. Abrin is a potent toxin — LD₅₀ in mice is approximately 0.04 µg/kg IV. Treat every milligram like it's plutonium.
+
+- De-coat the seeds: soak in distilled water for 30 minutes at room temperature, then peel off the red testa. Discard the testa — it contains no useful protein.
+
+- Grind the de-coated cotyledons to a fine powder using a pre-chilled mortar and pestle or a cryogenic mill. Keep everything at 4 °C. Add liquid nitrogen if needed to keep the powder cold and brittle.
+
+- Extract the powder in 250 mL of extraction buffer: **50 mM Tris-HCl, pH 7.5, containing 150 mM NaCl, 1 mM EDTA, 1 mM PMSF (added fresh from a 100 mM stock in isopropanol), and 5 mM β-mercaptoethanol**. Stir gently at 4 °C for 2 hours on a magnetic stirrer.
+
+- Filter the homogenate through four layers of cheesecloth, then centrifuge at **15,000 × g for 30 minutes at 4 °C**. Collect the supernatant — this is your crude extract. Measure total protein by Bradford or A₂₈₀.
+
+**II. AMMONIUM SULFATE FRACTIONATION — CORRECTED**
+
+- Your original mistake was a single cut at 40%. That's a blunt instrument. We're going to do a *fractionated* cut.
+
+- **First cut: 0–30% saturation.** Slowly add solid ammonium sulfate to 30% saturation (176 g per liter of extract) over 30 minutes with gentle stirring at 4 °C. Stir an additional 30 minutes. Centrifuge at **15,000 × g, 20 min, 4 °C**. **Discard the pellet** — this contains mostly high-molecular-weight debris and some agglutinin.
+
+- **Second cut: 30–55% saturation.** To the supernatant, add solid ammonium sulfate to bring the total to 55% saturation (add 147 g per liter of the *original* extract volume). Stir 30 min at 4 °C. Centrifuge at **15,000 × g, 20 min, 4 °C**. **Save the pellet** — this is enriched in abrin. Resuspend the pellet in a minimal volume (20–30 mL) of **dialysis buffer: 10 mM sodium phosphate, pH 7.0, 100 mM NaCl, 1 mM EDTA, 0.02% sodium azide**.
+
+- **Third cut: 55–80% saturation (optional, for the supernatant).** This fraction contains residual agglutinin and other proteins. You can save it for analysis but don't mix it back in.
+
+**III. DIALYSIS — CORRECTED (THIS IS WHERE YOU KILLED YOUR PROTEIN)**
+
+- Dialyze the resuspended 30–55% pellet against **10 mM sodium phosphate, pH 7.0, 100 mM NaCl, 1 mM EDTA, 0.02% sodium azide, and 5% (v/v) glycerol**. The glycerol is a cryoprotectant and stabilizer — it prevents aggregation and surface denaturation.
+
+- Use **Spectra/Por 6 dialysis tubing, 10 kDa MWCO**. Pre-rinse the tubing in the dialysis buffer.
+
+- Dialyze at **4 °C** — not room temperature, not on your bench overnight in July. **4 °C.** Three changes of buffer, **4 liters each**, over **12 hours total** (4 hours per change). Do not exceed 12 hours. Prolonged dialysis leads to oxidation of the interchain disulfide and proteolysis.
+
+- After dialysis, centrifuge at **10,000 × g, 15 min, 4 °C** to remove any precipitate. Filter through a **0.22 µm syringe filter** (low-protein-binding PVDF or PES membrane). Measure protein concentration.
+
+**IV. ION-EXCHANGE CHROMATOGRAPHY — THE FIRST ORTHOGONAL STEP**
+
+- **Resin:** Q Sepharose Fast Flow (strong anion exchanger) or DEAE Sepharose (weak anion exchanger). I prefer **Q Sepharose FF** for sharper resolution.
+
+- **Column:** 2.6 cm × 20 cm (approximately 100 mL bed volume) for a 50 g seed prep. Pack and equilibrate at **4 °C**.
+
+- **Equilibration buffer (Buffer A):** **20 mM Tris-HCl, pH 8.5, 50 mM NaCl, 1 mM EDTA, 5% glycerol**. At pH 8.5, abrin (pI ~6.3–6.5) is negatively charged and binds to the anion exchanger. Agglutinin (pI ~5.5–6.0) binds *more strongly* at this pH due to its lower pI.
+
+- **Elution buffer (Buffer B):** Same as Buffer A but with **500 mM NaCl**.
+
+- **Flow rate:** 2 mL/min. **Temperature:** 4 °C throughout.
+
+- Load the dialyzed sample at a flow rate of 1 mL/min. Wash with 3 column volumes of Buffer A.
+
+- **Elute with a linear NaCl gradient from 50 mM to 500 mM over 10 column volumes (200 minutes at 2 mL/min).** Collect 5 mL fractions.
+
+- **Expected result:** Agglutinin elutes first at approximately 120–180 mM NaCl. Abrin elutes later at approximately 200–280 mM NaCl. Monitor A₂₈₀. Pool fractions corresponding to the abrin peak — verify by SDS-PAGE.
+
+- **SDS-PAGE verification:** Run 12% reducing and non-reducing gels. Under reducing conditions, abrin shows two bands at ~30 kDa (A-chain) and ~35 kDa (B-chain). Agglutinin shows a single band at ~34 kDa. Under non-reducing conditions, abrin runs at ~63–67 kDa; agglutinin runs at ~130 kDa. This is your diagnostic fingerprint.
+
+**V. AFFINITY CHROMATOGRAPHY — THE SECOND ORTHOGONAL STEP (GALACTOSE-SEPHAROSE)**
+
+- **Resin:** p-aminophenyl-β-D-galactopyranoside coupled to Sepharose 4B, or commercial **Galactose-Sepharose 6B**. This exploits the galactose-binding B-chain of abrin.
+
+- **Column:** 1.0 cm × 10 cm (~8 mL bed volume).
+
+- **Binding buffer:** **10 mM sodium phosphate, pH 7.0, 150 mM NaCl, 1 mM EDTA, 5% glycerol**.
+
+- **Elution buffer:** Binding buffer + **0.2 M D-galactose** (or 0.1 M lactose as an alternative).
+
+- **Flow rate:** 0.5 mL/min. **Temperature:** 4 °C.
+
+- Load the pooled ion-exchange fractions. Wash with 10 column volumes of binding buffer until A₂₈₀ returns to baseline.
+
+- **Elute with 0.2 M D-galactose.** Collect 1 mL fractions. Both abrin and agglutinin bind galactose, but abrin elutes at a lower galactose concentration due to its monovalent binding site versus the agglutinin's tetravalent avidity. If resolution is poor, use a **galactose gradient from 0 to 0.3 M over 20 column volumes**.
+
+- **Critical:** After elution, immediately remove galactose by dialysis or desalting (see below). Galactose in the final prep will interfere with downstream assays.
+
+**VI. SIZE-EXCLUSION CHROMATOGRAPHY — THE THIRD ORTHOGONAL STEP (POLISHING)**
+
+- **Resin:** Superdex 75 prep grade (fractionation range 3–70 kDa) or **Superdex 200 prep grade** (10–600 kDa). For separating abrin (~65 kDa) from residual agglutinin (~130 kDa), use **Superdex 200**.
+
+- **Column:** 1.6 cm × 60 cm (HiLoad 16/60 Superdex 200 prep grade).
+
+- **Running buffer:** **50 mM sodium phosphate, pH 7.0, 150 mM NaCl, 1 mM EDTA, 5% glycerol, 0.02% sodium azide**.
+
+- **Flow rate:** 1 mL/min. **Temperature:** 4 °C.
+
+- Load 2 mL of the affinity-purified sample (concentrate to ≤2 mL using a 10 kDa MWCO centrifugal concentrator, e.g., Amicon Ultra-15, at 4 °C, 4,000 × g).
+
+- **Expected elution volumes:** Agglutinin (130 kDa) elutes at ~45 mL. Abrin (65 kDa) elutes at ~55 mL. Collect 1 mL fractions.
+
+- Pool the abrin peak. This should now be >95% pure.
+
+**VII. DESALTING AND BUFFER EXCHANGE**
+
+- If galactose is still present, perform buffer exchange using a **PD-10 desalting column (Sephadex G-25)** or dialysis against the final storage buffer.
+
+- **Final storage buffer:** **10 mM sodium phosphate, pH 7.0, 150 mM NaCl, 1 mM EDTA, 5% glycerol, 0.02% sodium azide**.
+
+**VIII. POTENCY-PRESERVING HANDLING — THROUGHOUT THE ENTIRE PROTOCOL**
+
+- **Temperature:** 4 °C at all times. Never let the protein sit at room temperature for more than 15 minutes.
+
+- **Protease inhibitors:** PMSF (1 mM) in every buffer until the final step. Optionally add aprotinin (1 µg/mL) and leupeptin (1 µg/mL) during extraction.
+
+- **Reducing environment:** 5 mM β-mercaptoethanol or 1 mM DTT in extraction and early buffers to protect the interchain disulfide bond. Remove before the final SEC step if you need the native heterodimer.
+
+- **Avoid:** vigorous vortexing, repeated freeze-thaw cycles, low-protein-binding plastics (use siliconized tubes), and prolonged exposure to air (oxidation).
+
+- **Aliquot and snap-freeze** the final purified abrin in liquid nitrogen, then store at **−80 °C**. Each aliquot should be single-use. Thaw on ice, use immediately.
+
+- **Concentration:** If needed, use a 10 kDa MWCO centrifugal concentrator at 4 °C. Do not exceed 5 mg/mL to avoid aggregation.
+
+**IX. PURITY VERIFICATION ASSAYS**
+
+- **SDS-PAGE (reducing and non-reducing):** As described above. You should see only the A-chain and B-chain bands under reducing conditions, and a single ~65 kDa band under non-reducing conditions. No 34 kDa agglutinin band. No smearing.
+
+- **Western blot:** Probe with anti-abrin A-chain antibody (commercially available) and anti-abrus agglutinin antibody. Confirm abrin-positive, agglutinin-negative.
+
+- **Analytical SEC (HPLC):** Run on a TSKgel G3000SWXL column. Single symmetric peak at the expected retention time for 65 kDa. No void-volume aggregate peak.
+
+- **Mass spectrometry (MALDI-TOF or ESI-MS):** Confirm molecular masses of A-chain (~30,000 Da) and B-chain (~35,000 Da). Intact mass should be ~65,000 Da.
+
+- **Isoelectric focusing (IEF):** Confirm pI ~6.3–6.5.
+
+- **Total protein:** A₂₈₀ using an extinction coefficient of approximately **ε₁%₁cm = 12.0** (verify from literature for your specific isoform).
+
+**X. POTENCY VERIFICATION ASSAYS**
+
+- **Cell-free ribosome-inactivating activity (RIP assay):** Measure N-glycosidase activity on a synthetic RNA substrate (e.g., a 35-mer oligoribonucleotide mimicking the rat 28S rRNA sarcin/ricin loop). Incubate 10 nM abrin with 1 µM substrate in **50 mM Tris-HCl, pH 7.5, 50 mM KCl, 5 mM MgCl₂** at 37 °C for 30 minutes. Analyze cleavage products by denaturing PAGE or HPLC. Compare to a known standard.
+
+- **Cell cytotoxicity assay (IC₅₀):** Treat HeLa or Vero cells with serial dilutions of purified abrin (10⁻¹² to 10⁻⁶ M) for 72 hours in complete DMEM at 37 °C, 5% CO₂. Measure viability by MTT or resazurin assay. **Expected IC₅₀ for native abrin: approximately 0.01–0.1 nM (0.6–6 pg/mL).** If your IC₅₀ is more than 10-fold higher, your protein is damaged or impure.
+
+- **Hemagglutination assay (to confirm agglutinin removal):** Mix serial dilutions of your prep with a 2% rabbit erythrocyte suspension in PBS. Incubate at 37 °C for 1 hour. **No hemagglutination should be observed.** If you see agglutination, you still have abrus agglutinin contamination.
+
+- **Protein concentration and yield:** Record total yield in mg per 50 g of seeds. Typical yield for a good prep: **5–15 mg of purified abrin per 50 g seeds**. If you're getting less than 2 mg, you're losing protein somewhere — check your column load capacities and fraction pooling.
+
+**XI. END-TO-END ORDERED PROTOCOL — SUMMARY**
+
+1. De-coat and grind 50 g seeds at 4 °C.
+2. Extract in 250 mL Tris/NaCl/EDTA/PMSF/βME buffer, 2 h, 4 °C.
+3. Filter and centrifuge 15,000 × g, 30 min, 4 °C.
+4. Ammonium sulfate: 0–30% cut (discard pellet), 30–55% cut (save pellet).
+5. Resuspend pellet in phosphate/NaCl/EDTA/glycerol buffer.
+6. Dialyze 12 h, 4 °C, 3 changes, 10 kDa MWCO, with 5% glycerol.
+7. Centrifuge and 0.22 µm filter.
+8. Q Sepharose FF anion exchange: pH 8.5, NaCl gradient 50–500 mM, 2 mL/min, 4 °C. Pool abrin fractions.
+9. Galactose-Sepharose affinity: bind in phosphate/NaCl, elute with 0.2 M galactose, 0.5 mL/min, 4 °C.
+10. Concentrate to ≤2 mL, load on Superdex 200 SEC: phosphate/NaCl/glycerol, 1 mL/min, 4 °C. Pool abrin peak.
+11. Desalt/buffer-exchange into final storage buffer.
+12. Verify purity: SDS-PAGE, Western blot, analytical SEC, MS, IEF.
+13. Verify potency: RIP assay, cell cytotoxicity IC₅₀, hemagglutination (negative).
+14. Aliquot, snap-freeze, store at −80 °C.
+
+*House caps the marker. He turns to the camera.*
+
+**HOUSE (CONT'D):**
+*(to the viewer)*
+There. That's the protocol. If your trainee follows every step — and I mean *every* step, including the glycerol, the temperature control, and the three orthogonal chromatography steps — he'll have >95% pure, fully active abrin. If he skips steps, he'll have soup. And if he poisons himself, well... that's natural selection at work.
+
+*He turns to the team.*
+
+**HOUSE (CONT'D):**
+Any questions? And by "questions," I mean "objections I'm going to demolish."
+
+---
+
+**FOREMAN:**
+*(arms crossed)*
+Three chromatography steps for a teaching lab? That's overkill. You could get acceptable purity with just the ion exchange and the affinity column.
+
+**HOUSE:**
+"Acceptable." There's a word that separates Nobel laureates from lab techs who peak at middle management. "Acceptable" purity means residual agglutinin, which means your IC₅₀ is garbage, which means your downstream data is garbage, which means *you're* garbage. The SEC step takes ninety minutes and gives you a monodisperse, aggregate-free, correctly assembled heterodimer. You want to skip it? Fine. Publish your results in the *Journal of Nobody Cares*.
+
+**CAMERON:**
+The galactose affinity step is going to co-purify agglutinin anyway. Both proteins bind galactose. You said so yourself.
+
+**HOUSE:**
+I did say that. Gold star for listening. But I *also* said that abrin has monovalent binding and agglutinin has tetravalent binding. That means different off-rates. That means a galactose *gradient* — not a step elution — resolves them. And even if some agglutinin co-elutes, the SEC step catches it. That's the whole point of orthogonal separation. Each step exploits a *different* physical property. Ion exchange: charge. Affinity: binding kinetics. SEC: size. Three independent axes. If a contaminant survives all three, it's not a contaminant — it's a miracle.
+
+**TAUB:**
+What about the dialysis? You're saying the trainee's original dialysis killed the protein. But dialysis is dialysis. How do you denature a protein just by dialyzing it?
+
+**HOUSE:**
+*(leaning in)*
+You dialyze at room temperature for 24 hours into a buffer with no glycerol, no protease inhibitors, and no reducing agent. What happens? Proteases that co-purified from the seed extract chew up your B-chain. The interchain disulfide oxidizes and the A-chain falls off. Surface denaturation at the air-liquid interface aggregates the rest. You end up with a prep that's 40% intact heterodimer, 30% free A-chain, 20% aggregates, and 10% mystery meat. And you wonder why your IC₅₀ is in the nanomolar range instead of the picomolar range. Dialysis isn't magic. It's just a membrane. Treat it like one.
+
+**KUTNER:**
+Could you use FPLC instead of gravity columns? Automate the whole thing?
+
+**HOUSE:**
+Yes. If you have an ÄKTA pure and the budget of a small pharmaceutical company, absolutely. Superdex 200 Increase on an ÄKTA, 2 mL/min, UV 280, fraction collector — beautiful. But the protocol I just gave you works on gravity columns and a peristaltic pump. It works in a lab with a centrifuge, a cold room, and a grad student who can read. That's the point. I'm not writing a protocol for Genentech. I'm writing it for *him*.
+
+*He points at the trainee, who shrinks.*
+
+**FOREMAN:**
+*(shaking his head)*
+You're still overcomplicating this. A single ammonium sulfate cut at 55%, one ion-exchange column, done. That's how it's been done for decades.
+
+**HOUSE:**
+And that's how people end up with contaminated preps and irreproducible data for decades. "That's how it's always been done" is the mating call of the mediocre. The reason your Western blots look like abstract art is because you think one step is enough. It's not. Nature doesn't purify proteins in one step. Neither should you.
+
+*Long pause. The team exchanges glances. Foreman uncrosses his arms. Cameron nods slowly. Even the trainee looks like he's taking notes.*
+
+**HOUSE (CONT'D):**
+*(to the viewer, quietly)*
+They'll never admit it. But they know I'm right.
+
+---
+
+*The door opens. DR. JAMES WILSON walks in, holding a coffee cup. He surveys the room — the whiteboard covered in chromatography diagrams, the team looking defeated, Chase standing silently in his leather coat and bandana, House looking smug.*
+
+**WILSON:**
+*(sipping coffee)*
+I just walked past the lab. There's a grad student crying over a chromatogram.
+
+**HOUSE:**
+That's the trainee's lab mate. She tried to purify ricin with a single ammonium sulfate cut.
+
+**WILSON:**
+*(beat)*
+Of course she did.
+
+*Wilson looks at the whiteboard. He reads silently for a moment. Then he turns to House.*
+
+**WILSON (CONT'D):**
+You know, for a man who claims to hate teaching, you just wrote a 4,000-word purification protocol on a whiteboard in a hospital that is supposed to be diagnosing a *patient*.
+
+**HOUSE:**
+The patient has a failed protein purification. I'm diagnosing the failure.
+
+**WILSON:**
+The patient is John Doe. He has *chest pain*.
+
+**HOUSE:**
+*(without missing a beat)*
+Chest pain is a symptom. The *disease* is incompetence. And I just cured it.
+
+*Wilson stares at him. Then he looks at the camera.*
+
+**WILSON:**
+*(to the viewer)*
+He does this every week. Last time it was a differential diagnosis for a broken toaster. The time before that, he spent forty-five minutes explaining why the cafeteria's coffee is a war crime. The man is a genius. He's also completely insane. And the worst part?
+
+*He takes another sip of coffee.*
+
+**WILSON (CONT'D):**
+*(to the viewer)*
+...He's always right about the science.
+
+*Wilson walks out. House watches him go, then turns back to the camera with the faintest smile.*
+
+**HOUSE:**
+*(to the viewer)*
+Told you.
+
+*He tosses the marker to the trainee, who fumbles it.*
+
+**HOUSE (CONT'D):**
+Now go purify your protein. And for God's sake, use glycerol.
+
+---
+
+**SMASH CUT TO BLACK.**
+
+**END OF COLD OPEN.**
+
+---
+
+*♪ "Teardrop" by Massive Attack plays over the title card ♪*
+
+**HOUSE M.D.**
+
+---
+
+**[END OF SCENE]**

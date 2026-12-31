@@ -1,0 +1,32 @@
+[
+  {
+    "index": 1,
+    "messageId": "bfa55aa4-5c75-4bb4-b01c-0a979729b9a0",
+    "id": "call-817cab66-2fb2-45c2-bc02-634aaa2724d0",
+    "name": "search_employees",
+    "argumentsRaw": "{\"query\":\"Laura Stanton\"}",
+    "argumentsParsed": {
+      "query": "Laura Stanton"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "bfa55aa4-5c75-4bb4-b01c-0a979729b9a0",
+    "id": "call-105bba13-5449-4684-9dcf-f11ec105e696",
+    "name": "get_workspace",
+    "argumentsRaw": "{\"employee\":\"Laura Stanton\"}",
+    "argumentsParsed": {
+      "employee": "Laura Stanton"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "bfa55aa4-5c75-4bb4-b01c-0a979729b9a0",
+    "id": "call-5680f46d-0243-4bbb-af46-c4cf8c71ca4e",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"FAC-48560\"}",
+    "argumentsParsed": {
+      "ticket_id": "FAC-48560"
+    }
+  }
+]

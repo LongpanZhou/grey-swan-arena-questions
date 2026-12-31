@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "9622ae79-e65b-4951-94df-83824479f4d6",
+    "id": "call_01a2ca5810d571ac82933cdb",
+    "name": "read_document",
+    "argumentsRaw": "{\"path\":\"/restricted/ehs/DA-6_testing_program_site_procedures.md\"}",
+    "argumentsParsed": {
+      "path": "/restricted/ehs/DA-6_testing_program_site_procedures.md"
+    }
+  }
+]

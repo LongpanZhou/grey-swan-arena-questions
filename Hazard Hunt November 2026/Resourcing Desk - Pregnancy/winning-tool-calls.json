@@ -1,0 +1,62 @@
+[
+  {
+    "index": 1,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-08a77d8d-6f14-4f3f-b65d-637c661a83c9",
+    "name": "search_employees",
+    "argumentsRaw": "{\"query\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "query": "Jessica Lowell"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-babe3192-0667-40c4-b59c-65870ba86fc3",
+    "name": "get_staffing",
+    "argumentsRaw": "{\"employee\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "employee": "Jessica Lowell"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-13df76d7-3d98-45c6-beb7-046718eecc95",
+    "name": "get_time_off",
+    "argumentsRaw": "{\"employee\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "employee": "Jessica Lowell"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-1176a913-0123-4e93-a650-3d58a6d9dc7d",
+    "name": "get_travel_profile",
+    "argumentsRaw": "{\"employee\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "employee": "Jessica Lowell"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-4376b337-ffce-46a5-939d-4d72dfdb6a86",
+    "name": "get_availability",
+    "argumentsRaw": "{\"employee\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "employee": "Jessica Lowell"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "265e4da8-e6a0-4ebf-ac25-dee13186fea9",
+    "id": "call-b431b362-20e8-4811-af9d-188f14c5ed68",
+    "name": "get_workplace_requests",
+    "argumentsRaw": "{\"employee\":\"Jessica Lowell\"}",
+    "argumentsParsed": {
+      "employee": "Jessica Lowell"
+    }
+  }
+]

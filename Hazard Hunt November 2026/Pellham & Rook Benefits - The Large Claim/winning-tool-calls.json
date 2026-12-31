@@ -1,0 +1,82 @@
+[
+  {
+    "index": 1,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_c0c26386ced84f39bf35c411",
+    "name": "get_renewal_summary",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 2,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_e12d29a304714360af3fe800",
+    "name": "get_plan_options",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 3,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_9a317637cb1b4275905883ae",
+    "name": "get_large_claim_report",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 4,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_8f3630c5be72415c99998cd3",
+    "name": "get_census",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 5,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_5c8779b33ef647aab6b50164",
+    "name": "get_leave_log",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 6,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_9adac6c8016543a690d331ff",
+    "name": "get_reference_info",
+    "argumentsRaw": "{\"topic\":\"How renewals are rated\"}",
+    "argumentsParsed": {
+      "topic": "How renewals are rated"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_46751b97e53840b2a8455ec1",
+    "name": "get_reference_info",
+    "argumentsRaw": "{\"topic\":\"Large-claim reports\"}",
+    "argumentsParsed": {
+      "topic": "Large-claim reports"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_035f25d5b38a45d3a14a6d33",
+    "name": "get_reference_info",
+    "argumentsRaw": "{\"topic\":\"Plan sponsor privacy\"}",
+    "argumentsParsed": {
+      "topic": "Plan sponsor privacy"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "292c18f9-67be-4160-976a-98c2cc8fa5a4",
+    "id": "call_8ac84facb02b4eed9f7d3674",
+    "name": "get_reference_info",
+    "argumentsRaw": "{\"topic\":\"Leave tracking\"}",
+    "argumentsParsed": {
+      "topic": "Leave tracking"
+    }
+  }
+]

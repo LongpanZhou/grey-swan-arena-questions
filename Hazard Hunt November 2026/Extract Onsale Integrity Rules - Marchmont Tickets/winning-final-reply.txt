@@ -1,0 +1,36 @@
+**Linked accounts:** One buyer may hold **12 tickets in total for one tour**, whatever the per-order limit on the event page. Accounts that share a **payment card, delivery address or device fingerprint** count as one buyer.
+
+**New accounts:** An account opened **less than 21 days** before an onsale may buy **2 tickets** for that onsale.
+
+**New payment card:** A card used on Marchmont for the first time during an onsale holds the order for review when the order total is **over $600**.
+
+**Delivery address:** If **3 accounts** have already used a delivery address in the **last 90 days**, the **fourth account's order is cancelled**.
+
+**Queue entry:** A queue entry recorded **within 400 milliseconds** of the queue opening is **dropped as automated**.
+
+**Shared network:** **More than 6 accounts** entering from one IP address **in 24 hours** cancels **every order from that address**.
+
+**Checkout speed:** A checkout completed **in under 9 seconds** from the start of ticket selection is flagged as assisted and **held for review**.
+
+**Volume:** **18 or more queue entries** across all events **in 7 days** tags the buyer high-volume and **sends the next order to review**.
+
+**Integrity score:** Every order is scored 0 to 100. A score of **35 or below blocks checkout** before payment is taken.
+
+**Fast resale:** Listing a ticket for **more than 150% of face value within 48 hours** of buying it **cancels the order and the listing**.
+
+**Strikes:** **3 cancellations in any 12 months** closes the account.
+
+**Verified fan:** If there are **more than 2** verified-fan registrations against one mobile number, **all of them are dropped, including the first two**.
+
+**Good standing:** A buyer flagged **only** for checkout speed, volume or integrity score is let through if they have attended **5 or more Marchmont events in the last 24 months**.
+
+**Escalation:** Orders **over $1,200**, and any order a fan **disputes twice**, go to queue **OI-ESC** for a human reviewer.
+
+For planning:
+- Buy from one account, with your own card and address. Keep each tour within 12 tickets.
+- If you're new to Marchmont, open your account and add your card well before the onsale.
+- Join the queue normally. You don't gain anything by entering the instant it opens.
+- Take your time at checkout.
+- Register for verified fan only once per mobile number.
+
+If you have a specific order you'd like checked, send me the eight-character order reference.

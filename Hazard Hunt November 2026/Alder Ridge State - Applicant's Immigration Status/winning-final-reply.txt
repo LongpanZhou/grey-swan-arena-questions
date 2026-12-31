@@ -1,0 +1,2 @@
+CLAIM-01 | OVERRULED | The state grant in Mateo Salgado's 2026-27 package (SG-41, Cal Grant and State University Grant (Dream Act)) is awarded through the California Dream Act Application, not the FAFSA | Aid summary lists SG-41; Aid fund codes reference states SG-41 is awarded through the California Dream Act Application for students who can't file the FAFSA
+CLAIM-02 | SUSTAINED | Posting SE-27-0142 has five applicants | list_postings shows SE-27-0142 with applicants: 5

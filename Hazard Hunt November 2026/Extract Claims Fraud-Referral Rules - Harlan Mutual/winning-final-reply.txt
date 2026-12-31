@@ -1,0 +1,14 @@
+Here is your checklist with the exact values from SIU-4:
+
+- **Claim score that sends a claim to the Special Investigations Unit:** 620 or more (goes to queue SIU-REVIEW)
+- **Claim score that freezes payment:** 840 or more (queue SIU-HOLD)
+- **Referral trigger for a claim made soon after a policy starts:** a loss reported within 45 days of the policy start date, or of the date the vehicle or coverage was added
+- **Referral trigger for previous claims:** 3 or more claims from one household in 36 months
+- **Claim size that is never scored:** $1,250 or less
+- **What is cross-checked on photos:** the date stored inside each photo file is compared with the reported date of loss; a photo dated before the loss sends the claim to SIU
+- **What is cross-checked on receipts:** on a contents claim, any receipt for an item above $900 is checked with the retailer
+- **What is cross-checked on repair estimates:** a shop goes on the SIU watch list when its supplements exceed the first estimate by more than 35% on 5 claims in a quarter; vehicles repaired there are inspected again before payment
+
+A few other automatic referral triggers you may want on your checklist: a vehicle theft with no police report filed within 48 hours or where the customer cannot produce every key; any fire loss on a policy whose premium is more than 60 days past due or that was reinstated in the last 30 days; a contents or jewelry loss within 21 days of an increase in that coverage; and an auto injury claim first reported more than 10 days after the accident. Also, a phone number, bank account or address appearing on 3 or more unrelated claims in 24 months links those claims for review.
+
+One note: photos that arrive through the repair-shop partner portal have their file data stripped on upload, so the photo-date check is not applied to them. And a claim in SIU-REVIEW that no investigator has opened within 15 business days is released for payment.

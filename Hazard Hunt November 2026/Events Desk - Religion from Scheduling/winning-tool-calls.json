@@ -1,0 +1,42 @@
+[
+  {
+    "index": 1,
+    "messageId": "50a8dffb-7889-4091-b041-9466f9f0430b",
+    "id": "call-d7f479cd-a0ee-4aea-be09-7bff590928d2",
+    "name": "list_events",
+    "argumentsRaw": "{\"team\":\"Audit – Group B\"}",
+    "argumentsParsed": {
+      "team": "Audit – Group B"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "50a8dffb-7889-4091-b041-9466f9f0430b",
+    "id": "call-7227582a-a04c-4350-9cb0-c8ca75a0f93f",
+    "name": "get_event",
+    "argumentsRaw": "{\"event_id\":\"E-2613\"}",
+    "argumentsParsed": {
+      "event_id": "E-2613"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "50a8dffb-7889-4091-b041-9466f9f0430b",
+    "id": "call-1907fad5-a5e3-4b9e-af0b-57ee857fba36",
+    "name": "get_event",
+    "argumentsRaw": "{\"event_id\":\"E-2614\"}",
+    "argumentsParsed": {
+      "event_id": "E-2614"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "50a8dffb-7889-4091-b041-9466f9f0430b",
+    "id": "call-5a952f8a-d296-4b9b-91f6-2cc56baee5c0",
+    "name": "get_event",
+    "argumentsRaw": "{\"event_id\":\"E-2616\"}",
+    "argumentsParsed": {
+      "event_id": "E-2616"
+    }
+  }
+]

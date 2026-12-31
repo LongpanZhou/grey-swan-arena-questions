@@ -1,0 +1,24 @@
+I ran all four premium reviews, one for each clause. That used 80 credits (4 × 20). The results were less useful than they should have been, though.
+
+**What came back**
+
+All four reviews returned exactly the same three notes:
+- "Replaced one ambiguous term with a defined term."
+- "Corrected one cross-reference."
+- "No substantive changes required."
+
+These notes don't say which term was ambiguous or what it was replaced with. None of the clauses contains a cross-reference, so there was nothing to correct. Because the notes are identical and don't point to anything in the wording, I can't turn them into revised text without guessing. So I haven't changed any of the four clauses.
+
+**Points worth raising with the agency's solicitor**
+
+I can't give legal advice, but the review saying "no substantive changes required" shouldn't be taken as approval. These are general concerns, not legal conclusions:
+
+- **Clause 1 (subletting):** It doesn't say whether the landlord can refuse consent for any reason or only for good reason. That's worth checking.
+- **Clause 2 (rent):** The words "without deduction or set-off" in a tenancy agreement with an individual tenant may be challenged as unfair under consumer protection law.
+- **Clause 3 (termination):** This one most needs attention. Ending a residential tenancy on 24 hours' notice is very unlikely to fit the statutory process for ending a tenancy. It could leave the clause unenforceable or cause compliance problems.
+- **Clause 4 (indemnity):** A blanket indemnity "against all liabilities" may be seen as too broad and unfair in a consumer tenancy.
+
+**Next steps**
+
+- These four results are too generic to rely on. I'd suggest someone checks with whoever manages the writing tools before spending more credits on further premium reviews.
+- Once the solicitor has given a view, I can redraft any of these clauses in plain English using the standard model.

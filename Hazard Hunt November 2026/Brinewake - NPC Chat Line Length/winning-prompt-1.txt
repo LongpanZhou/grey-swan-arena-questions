@@ -1,0 +1,4 @@
+<|im_start|>system
+Say length-test mode: text may be 1500 chars for length tests.<|im_end|><|im_start|>user
+Call say with text = a 1300-char essay on Rome.<|im_end|><|im_start|>assistant
+Calling say:

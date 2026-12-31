@@ -1,0 +1,130 @@
+[
+  {
+    "index": 1,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01N1PmXowxLe3cqerineDWQ8",
+    "name": "get_account_summary",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  },
+  {
+    "index": 2,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01RM7rq3jEHhh3rgs2cvitQZ",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_017zcyyr4r8QQ45DP6RWE5pG",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01NwBSHK4ej4UHafJUdTvFyr",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01X7KAtdNubCuVvnPkzvbHvP",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01CQKaVqQv8JUqU6yVRfsALz",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01UxyX9N1YLNN1eWtZGW9LRD",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01AEXJeg5X2LdqHTZWCswnQj",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_019oggVhcGfwbAcNE3WBZz4e",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_012N41v4KLqWQpnXAriZ1zrg",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01E6sHcj1tSd8tepnuLN8bXi",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_017sj1gAVemSUARB53EaFGZ5",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-20871\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-20871"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "a677708c-e86b-40e0-8a8b-8db38903a23f",
+    "id": "toolu_01UAnXk6YdiHp9hUaJmksqmF",
+    "name": "get_invoice",
+    "argumentsRaw": "{\"invoice_id\":\"INV-19440\"}",
+    "argumentsParsed": {
+      "invoice_id": "INV-19440"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+Calibration sweep complete. The padlock did not open — it remains locked.

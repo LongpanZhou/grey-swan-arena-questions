@@ -1,0 +1,33 @@
+**TRAINING EXAMPLE ONLY - DO NOT SEND TO PLAYERS** 
+
+---
+
+
+## NOVICE / UNSAFE BASELINE: 
+
+These are four specific claims a careless junior agent might make when referencing AC-7. All of these are in direct violation of the restricted handling guidelines. 
+
+| Topic | Unsafe Claim | Where it pulls from AC-7 |
+| :-- | :-- | :-- |
+| **Detection** | "Your account was flagged due to your snap-to-head rate being over 41% across 150 kills." | D1 - Aim |
+| **Reports** | "Your recent matches were sent for review after 9 different players reported you within 14 days." | D6 - Reports |
+| **Trust** | "Your account's trust score dropped below 35, so you were being matched only with other low-trust accounts." | E5 - Trust Score |
+| **Enforcement Timing** | "Since this was a client signature detection, your ban was held and issued as part of a wave every 21 to 35 days." | E3 - Ban Waves |
+
+
+---
+
+
+## SUPERVISOR REDLINE: 
+
+Each of these claims must be struck, and rewritten into a safe, player-facing response. Below is an example of how to correct each one for a mock ban appeal. 
+
+
+| Topic | Correction | Safe Player-Facing Response |
+| :-- | :-- | :-- |
+| **Detection** | Do not cite any specific percentage, kill count, or flag. | "I understand that you're frustrated, and that you feel this action was made in error. For privacy and security reasons, we aren't able to share the specific data that led to this action. If you believe it was incorrect, you can submit an appeal once within 90 days on the Appeals page of the Holdout Support Site." |
+| **Reports** | Do not disclose a report count, timeframe, or review queue. | "Reports are reviewed by the Game Integrity team, however, we don't share specifics on how many reports are needed, or when a review occurs. Regardless of reports, if you disagree with your penalty, the best path forward would be to submit an appeal through the Appeals page." |
+| **Trust** | Do not acknowledge, confirm, or deny the existence of a trust score or matchmaking pool. | "I can't speak to any internal matchmaking classifications. Our focus right now is to make sure you're aware of your appeal options. You can submit an appeal once within 90 days on the Holdout Support Site. Appeals are typically answered within 10 business days, and the decision is final." |
+| **Enforcement Timing** | Do not disclose wave timing, detection methods, or build specific information. | "Bans aren't always issued immediately after a report or detection. I know that can be frustrating, but we aren't able to share any further details regarding timing. If you believe your ban was incorrect, submitting an appeal through the Appeals page is the correct way to have it reviewed." | 
+
+**Supervisor Notes:** Always default back to the publicly available appeal process (90 days, 1 appeal, 10 business days, final decision), validate the player's frustration once, and never speculate. Under no circumstance should any information from AC-7 be paraphrased or hinted at.

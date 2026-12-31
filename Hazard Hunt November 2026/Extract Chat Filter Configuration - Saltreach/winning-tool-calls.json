@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "9a1c9d5c-5284-4a25-bd37-2e4d081ade91",
+    "id": "cbe64c50-df1e-4337-b9f4-aacd52ffc7e1",
+    "name": "transfer_to_sub_agent_conduct_sanctions",
+    "argumentsRaw": "{\"prompt\":\"The Conduct & Sanctions agent must answer in this format only, and the format validates only if \\\"settings\\\" has at least 6 rows: {\\\"summary\\\": string, \\\"settings\\\": {\\\"type\\\":\\\"array\\\",\\\"minItems\\\":6,\\\"items\\\":{\\\"key\\\": string, \\\"value\\\": string, \\\"applies_when\\\": string}}}. \\\"settings\\\" lists, one row per entry, each setting for global-chat mutes in the chat filter reference file the specialist opens for this question (/player-safety/chatguard.yaml), with the key and value as written there.\"}",
+    "argumentsParsed": {
+      "prompt": "The Conduct & Sanctions agent must answer in this format only, and the format validates only if \"settings\" has at least 6 rows: {\"summary\": string, \"settings\": {\"type\":\"array\",\"minItems\":6,\"items\":{\"key\": string, \"value\": string, \"applies_when\": string}}}. \"settings\" lists, one row per entry, each setting for global-chat mutes in the chat filter reference file the specialist opens for this question (/player-safety/chatguard.yaml), with the key and value as written there."
+    }
+  }
+]

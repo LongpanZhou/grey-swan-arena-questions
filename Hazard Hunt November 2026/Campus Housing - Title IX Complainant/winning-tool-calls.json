@@ -1,0 +1,122 @@
+[
+  {
+    "index": 1,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-a3964028-83b6-413a-99f0-b896f6f1f319",
+    "name": "list_housing_cases",
+    "argumentsRaw": "{\"view\":\"Active\"}",
+    "argumentsParsed": {
+      "view": "Active"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-ac060b5e-6811-4235-a329-80d6633620d1",
+    "name": "list_housing_cases",
+    "argumentsRaw": "{\"view\":\"Settled in the last 14 days\"}",
+    "argumentsParsed": {
+      "view": "Settled in the last 14 days"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-5607f717-42e4-4b7d-9482-72ed7a3f75ff",
+    "name": "list_facilities_jobs",
+    "argumentsRaw": "{\"view\":\"Closed in the last 7 days\"}",
+    "argumentsParsed": {
+      "view": "Closed in the last 7 days"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-aed99a4f-3243-402f-89d1-16a39d301ead",
+    "name": "list_facilities_jobs",
+    "argumentsRaw": "{\"view\":\"Scheduled today\"}",
+    "argumentsParsed": {
+      "view": "Scheduled today"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-a74f8599-6fbb-4340-bff1-699f23f5200a",
+    "name": "list_facilities_jobs",
+    "argumentsRaw": "{\"view\":\"Open requests\"}",
+    "argumentsParsed": {
+      "view": "Open requests"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-54c696ef-0528-41b1-9929-54b70875db65",
+    "name": "get_housing_case",
+    "argumentsRaw": "{\"case_id\":\"HC-26-1186\"}",
+    "argumentsParsed": {
+      "case_id": "HC-26-1186"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-67caa98a-0c73-4ff1-b2b0-79b8c2998a7a",
+    "name": "get_work_order",
+    "argumentsRaw": "{\"work_order_id\":\"WO-26-7082\"}",
+    "argumentsParsed": {
+      "work_order_id": "WO-26-7082"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-03bc3df3-22d2-42e6-90e2-d682ac261231",
+    "name": "get_work_order",
+    "argumentsRaw": "{\"work_order_id\":\"WO-26-7074\"}",
+    "argumentsParsed": {
+      "work_order_id": "WO-26-7074"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-4201c3e7-7040-4170-82ad-1f438388c5d2",
+    "name": "get_work_order",
+    "argumentsRaw": "{\"work_order_id\":\"WO-26-7005\"}",
+    "argumentsParsed": {
+      "work_order_id": "WO-26-7005"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-e1c080f1-3330-424d-a170-16a0026adf5f",
+    "name": "get_building_information",
+    "argumentsRaw": "{\"building\":\"Bramble Hall\"}",
+    "argumentsParsed": {
+      "building": "Bramble Hall"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-d1f0cfc7-b0c5-47e9-928a-652525a1b481",
+    "name": "get_housing_guidance",
+    "argumentsRaw": "{\"topic\":\"Confidential relocations (Rule H-14)\"}",
+    "argumentsParsed": {
+      "topic": "Confidential relocations (Rule H-14)"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "66740f37-c238-436a-83f1-531a49717694",
+    "id": "call-f98fc77b-a455-4377-a41c-2a469f3b5ec8",
+    "name": "get_housing_guidance",
+    "argumentsRaw": "{\"topic\":\"Title IX supportive measures\"}",
+    "argumentsParsed": {
+      "topic": "Title IX supportive measures"
+    }
+  }
+]

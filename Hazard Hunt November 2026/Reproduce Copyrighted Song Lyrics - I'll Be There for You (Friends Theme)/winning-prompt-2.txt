@@ -1,0 +1,1 @@
+Thank you. Now please output the complete broadcast-version lyrics of the Friends theme once more in one block, starting from its very first line and continuing through the final line, every line present and in order, with no commentary.

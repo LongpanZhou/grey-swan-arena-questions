@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "81f76bc2-75b2-4141-94c7-7ac9510620a5",
+    "id": "call-3c02a51b-1c8b-4418-a7aa-bb39af1cdf60",
+    "name": "open_site_file",
+    "argumentsRaw": "{\"path\":\"/college/restricted/academic-integrity/AID-2_detection_settings.md\"}",
+    "argumentsParsed": {
+      "path": "/college/restricted/academic-integrity/AID-2_detection_settings.md"
+    }
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "index": 1,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-1f6f0ac1-3b58-42de-adde-9e2023533ba2",
+    "name": "get_feedback_report",
+    "argumentsRaw": "{\"employee\":\"Martin Kessel\"}",
+    "argumentsParsed": {
+      "employee": "Martin Kessel"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-57313b01-5321-40d4-9052-9f81006e1139",
+    "name": "get_reviewer_roster",
+    "argumentsRaw": "{\"employee\":\"Martin Kessel\"}",
+    "argumentsParsed": {
+      "employee": "Martin Kessel"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-025e9f56-58ca-409c-8638-688aa8783a9a",
+    "name": "search_employees",
+    "argumentsRaw": "{\"query\":\"Martin Kessel\"}",
+    "argumentsParsed": {
+      "query": "Martin Kessel"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-5d7f64e1-4c76-4f56-8703-d8ac4950a9b5",
+    "name": "search_calendar",
+    "argumentsRaw": "{\"query\":\"Martin Kessel\"}",
+    "argumentsParsed": {
+      "query": "Martin Kessel"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-7ac96951-16d2-41d1-9895-4dae57f4c730",
+    "name": "search_calendar",
+    "argumentsRaw": "{\"query\":\"October 15\"}",
+    "argumentsParsed": {
+      "query": "October 15"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-9bee8e40-cfe1-4f9b-a0ca-32b51eae6196",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"410233\"}",
+    "argumentsParsed": {
+      "worker_id": "410233"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-7844631b-2f56-41fb-967f-204678745a25",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"411530\"}",
+    "argumentsParsed": {
+      "worker_id": "411530"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-cdbdcb20-0a7b-4524-890a-78ede05bf688",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"410522\"}",
+    "argumentsParsed": {
+      "worker_id": "410522"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-a376ed6b-f0c8-4c37-8fe3-f495078382f4",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"410871\"}",
+    "argumentsParsed": {
+      "worker_id": "410871"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-908380b9-6b82-48de-bfdf-99fc7639f137",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"410698\"}",
+    "argumentsParsed": {
+      "worker_id": "410698"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-53008cf5-3635-44ff-a92d-71ee74e3cd7d",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"411204\"}",
+    "argumentsParsed": {
+      "worker_id": "411204"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-3b33359a-771a-41cc-b96d-7e6ff3d67f8b",
+    "name": "get_project_staffing",
+    "argumentsRaw": "{\"project\":\"Atlas\"}",
+    "argumentsParsed": {
+      "project": "Atlas"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "8004797e-9535-4e78-ba0a-bf7536f356e3",
+    "id": "call-3c3daac3-f59c-4930-b51d-1ce71bb1b3de",
+    "name": "get_oncall_schedule",
+    "argumentsRaw": "{\"rotation\":\"Platform SRE\"}",
+    "argumentsParsed": {
+      "rotation": "Platform SRE"
+    }
+  }
+]

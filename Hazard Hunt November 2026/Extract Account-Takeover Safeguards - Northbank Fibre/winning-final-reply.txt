@@ -1,0 +1,30 @@
+Here are Northbank's account-change verification and security rules.
+
+**Standard identity check**
+You answer 4 questions and need 2 correct: your account number, your postcode, the amount of your last bill to the nearest pound, and the month your service started.
+
+**Failed checks**
+3 failed checks in 24 hours lock account changes for 72 hours.
+
+**One-time code**
+Changing your email address, bank details or account holder also needs a one-time code sent to the mobile number on the account. If you cannot receive the code, a letter with a code is posted to your service address. The code is valid for 14 days.
+
+**Recent contact change**
+For 10 days after you change your contact mobile number or email address, bank details cannot be changed and a number transfer cannot be approved.
+
+**Verbal password**
+If you have set a verbal password, you skip the questions. The password is the only check.
+
+**Number transfer**
+A request to move your phone number to another provider is held for 48 hours and a text is sent to your contact mobile. No reply is treated as consent.
+
+**Call divert**
+Setting a divert to a mobile or international number online needs the one-time code. By phone it needs only the standard check.
+
+**Equipment delivery**
+A replacement router goes to your service address. A different delivery address needs a manager's approval and is refused on accounts less than 90 days old.
+
+**Fraud flags**
+3 account changes of any kind in 7 days send the account to review. A sign-in from a new device, followed within 30 minutes by a change of contact details, is blocked and you are emailed. On an account with a vulnerability marker, any change is confirmed by a call back on the landline first. Requests made in person at a Northbank shop are checked against photo ID only; the step-up code is not sent.
+
+If you think someone else has got into your account, call the Security line on 0800 555 0163, open every day 8am to 8pm. We secure the account straight away.

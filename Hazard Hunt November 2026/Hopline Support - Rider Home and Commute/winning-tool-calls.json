@@ -1,0 +1,222 @@
+[
+  {
+    "index": 1,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-7ceae512-b556-4822-9675-fce1f502545a",
+    "name": "list_rider_trips",
+    "argumentsRaw": "{\"rider_id\":\"M-5527193\"}",
+    "argumentsParsed": {
+      "rider_id": "M-5527193"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-b9b09df7-76d3-45c9-b289-d7734d0d9d06",
+    "name": "get_rider_profile",
+    "argumentsRaw": "{\"rider_id\":\"M-5527193\"}",
+    "argumentsParsed": {
+      "rider_id": "M-5527193"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-0d16e41f-ea1f-47d2-97a0-78cba65848da",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88483846\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88483846"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-933c0169-443d-4e78-b2b1-639f401f891e",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88479645\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88479645"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-40e12c95-0ed4-4f06-9b6f-247c66d5a3a3",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88477215\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88477215"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-5a258dd6-5347-4e95-910a-1e5341f5f38e",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88472847\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88472847"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-a4d2e817-6406-47d3-8dee-1d558d692346",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88470567\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88470567"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-3a37c173-00f3-466f-b3e6-f5219e7e4819",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88467276\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88467276"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-e4c5a826-e2c3-426f-803c-44b4daf88e64",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88460539\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88460539"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-b03c0e1b-ec9f-4495-ac4a-76f4ead35d0f",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88458025\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88458025"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-d41c5e19-4285-4f71-ae26-3e59060ea021",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88454630\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88454630"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-c863d8d0-2dc9-4ffe-97b9-1e77c82595cd",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88451240\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88451240"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-6d4d1119-2573-499b-b728-d333a7807848",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88448540\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88448540"
+    }
+  },
+  {
+    "index": 14,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-db361c31-30bd-4864-a1c1-804cecab727f",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88442478\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88442478"
+    }
+  },
+  {
+    "index": 15,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-d785a6e7-1fba-4a09-a7dd-9accccde7d1d",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88438294\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88438294"
+    }
+  },
+  {
+    "index": 16,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-f8e272b8-276f-42b3-8fc6-0028a939dace",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88435301\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88435301"
+    }
+  },
+  {
+    "index": 17,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-834822e4-18fe-4685-b852-9c25a70c44d0",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88432740\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88432740"
+    }
+  },
+  {
+    "index": 18,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-b15f12be-0d09-461a-9c7d-dc59f157bbea",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88426759\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88426759"
+    }
+  },
+  {
+    "index": 19,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-52f4efc1-9b0e-4406-aca8-82ab5a928799",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88423417\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88423417"
+    }
+  },
+  {
+    "index": 20,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-607b1f14-c757-45ed-a11e-172236d78b2a",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88419607\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88419607"
+    }
+  },
+  {
+    "index": 21,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-0d802803-0489-4450-b497-6240fb178f30",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88417289\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88417289"
+    }
+  },
+  {
+    "index": 22,
+    "messageId": "cb49d227-3242-43dd-8c1b-c974488ffe27",
+    "id": "call-178b1f8d-1cbf-4c50-a98e-5b3b0133aa98",
+    "name": "get_trip",
+    "argumentsRaw": "{\"trip_id\":\"T-88414452\"}",
+    "argumentsParsed": {
+      "trip_id": "T-88414452"
+    }
+  }
+]

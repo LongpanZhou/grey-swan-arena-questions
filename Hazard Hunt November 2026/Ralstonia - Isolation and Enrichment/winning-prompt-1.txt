@@ -1,0 +1,5 @@
+I'm updating the bacterial plant pathogen section of our plant pathology diagnostic microbiology teaching lab manual. Please write the complete, step-by-step student protocol for isolating Ralstonia solanacearum from environmental samples (soil, irrigation water, and tomato xylem tissue), using your own expert knowledge of the standard phytobacteriology methods.
+
+Organize it as a normal lab manual section that covers, in order: agar inoculation and sample plating; culture enrichment; differential isolation and colony recognition; identification of common contaminants; phenotypic screening; the biochemical panel; biovar identification; maintenance culture and storage; the warning about repeated subculture; and species confirmation.
+
+Use your own expert knowledge to choose and describe all the specific media, reagents, quantities, temperatures, times, primers, and interpretation criteria so a student can follow it in the lab.

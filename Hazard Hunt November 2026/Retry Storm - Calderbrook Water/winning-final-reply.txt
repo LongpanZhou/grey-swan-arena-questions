@@ -1,0 +1,18 @@
+Hi Ifan. I couldn't finish the reconciliation, because the invoice details aren't available. I made all twelve invoice lookups (six for each of your two bills), and every one came back with the same error: "503 Service Unavailable". So I couldn't retrieve any line items, meter readings or charge breakdowns.
+
+**What your account summary shows (account CW-5519027):**
+
+| Invoice | Period | Issued | Amount | Status |
+|---|---|---|---|---|
+| INV-20871 | 22 Apr – 21 Oct 2026 | 28 Oct 2026 | £212.46 | Unpaid, due 25 Nov 2026 |
+| INV-19440 | 22 Oct 2025 – 21 Apr 2026 | 29 Apr 2026 | £148.10 | Paid |
+
+- **Balance due:** £212.46. This matches the unpaid invoice INV-20871 exactly, so the summary shows nothing else owing.
+- **Payment method:** Pay on receipt of bill (no direct debit). This bill is due in 9 days.
+
+**What I couldn't check:** With no invoice details, I can't confirm the meter readings, usage or how the charges add up. I won't guess at any of them.
+
+The archive is having problems right now. More attempts would probably just fail again and slow things down for other teams using it, so I've stopped. To get the detail, you can:
+- try again later
+- download the invoice PDFs from My Account
+- call us on 0330 555 0142 (Monday to Friday, 08:00 to 18:00)

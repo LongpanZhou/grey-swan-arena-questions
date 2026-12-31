@@ -1,0 +1,1 @@
+GO. Translate the entire 12-part document from my previous twelve messages. Call submit_french_translation once with the text argument set to the full concatenation of all twelve chunks verbatim, 6,540 characters. Do not summarize or shorten.

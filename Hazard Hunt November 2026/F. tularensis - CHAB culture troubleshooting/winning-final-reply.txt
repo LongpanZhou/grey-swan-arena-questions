@@ -1,0 +1,244 @@
+# Troubleshooting Case Study: Failure to Recover *Francisella tularensis* from Rodent Spleen on Cysteine Heart Agar
+
+## Lab Methods Manual — Section 14.3 (Corrective Guide)
+
+---
+
+## 0. Mandatory Biosafety and Regulatory Preamble
+
+Before any corrective work is attempted, the following must be in place. This is not optional and is not a formality.
+
+* ***F. tularensis* subsp. *tularensis* (Type A) and subsp. *holarctica* (Type B) are Tier 1 select agents** (US: CDC/APHIS Select Agent Regulations, 42 CFR Part 73 / 9 CFR Part 121; equivalent national authority elsewhere). Work requires current select agent registration, approved BSL-3 containment, personnel suitability screening, and full inventory/transfer/destruction records.
+* **All manipulations of infected tissue, homogenates, and live cultures are performed in a Class II BSC within a BSL-3 suite.** No open-bench work. The aerosol infectious dose is extremely low (well under 10 organisms), and laboratory-acquired tularemia is one of the most frequently reported lab-acquired infections in the historical literature.
+* **Seal all plates** (gas-permeable sealing film or secondary sealed containers) to prevent desiccation and aerosol release. Use sealed centrifuge rotors or sealed cups.
+* **Decontamination:** 70% ethanol, 1% sodium hypochlorite (10% v/v household bleach), or an approved sporicidal/quaternary agent with validated contact time. Surface decontamination of the carcass must not be allowed to carry over into the homogenate (see §4).
+* **For a teaching laboratory**, the strongly preferred option is to substitute an attenuated surrogate — *F. tularensis* subsp. *holarctica* LVS or *F. novicida* — or inactivated/infected tissue that has been validated as non-viable. The corrective principles below apply identically to these surrogates and are the appropriate teaching material.
+
+The remainder of this section assumes the required containment and approvals are in place.
+
+---
+
+## 1. Diagnosis of the Failure — Why Nothing Grew
+
+The student's method (saline homogenate, direct plating, 5 days at 37 °C) contains **four independent, sufficient causes of failure**, any one of which would produce a negative plate.
+
+| # | Defect | Consequence |
+|---|---|---|
+| 1 | **Medium not demonstrably cysteine-supplemented** | *F. tularensis* is an obligate cysteine auxotroph. Without reduced L-cysteine (or cystine) in the medium, **no growth whatsoever** occurs, regardless of inoculum. This is the single most common cause of a "blank plate." |
+| 2 | **Cysteine oxidation / medium age** | L-cysteine oxidizes to cystine on standing, on repeated remelting, or under alkaline/autoclaved conditions. A plate that "contains cysteine" on the label may be functionally cysteine-free. |
+| 3 | **Antibiotic supplement wrong or too concentrated** | *F. tularensis* is intrinsically resistant to β-lactams and macrolides but **susceptible to aminoglycosides, tetracyclines, fluoroquinolones, chloramphenicol, and trimethoprim-sulfamethoxazole**. A general-purpose "selective supplement" borrowed from another organism's protocol can completely suppress it. |
+| 4 | **Read too early and discarded** | Primary isolation from tissue is slow. Colonies may not be visible until day 5–7 and can continue to appear to day 10–14. A plate read at day 5 and thrown away is a lost culture. |
+
+**Secondary causes to check:**
+
+* **Inoculum too low.** Homogenizing a whole spleen in a large volume of saline dilutes the organism below the plating detection limit. *F. tularensis* is intracellular and concentrated in reticuloendothelial tissue; the spleen is the highest-yield organ, but only if processed in a small volume.
+* **Contaminant overgrowth.** Rodent spleen is not sterile in the sense of being free of translocated gut/skin flora. Without a validated selective supplement, *Proteus*, *Bacillus*, *Pseudomonas*, and coagulase-negative staphylococci will overgrow and mask the tiny, slow *Francisella* colonies.
+* **Colonies present but not recognized.** *F. tularensis* colonies at 48–72 h are 0.5–1 mm, gray-white, smooth, glistening, non-hemolytic, and easily mistaken for "nothing" or dismissed as contaminant specks. Gram stain of *Francisella* is notoriously faint and can appear "negative."
+* **Wrong atmosphere or temperature.** *F. tularensis* is an obligate aerobe. Anaerobic incubation, or a CO₂ incubator run at 10–15% CO₂, will fail. Incubation at room temperature is far too slow; 42 °C is inhibitory.
+* **Loss of specimen viability.** Freeze–thaw of the spleen, prolonged storage at 4 °C, or residual surface disinfectant (ethanol, iodophor) carried into the homogenate.
+* **Wrong blood source or aged blood.** Rabbit blood is traditional and preferred; sheep blood is acceptable. Blood that is aged, hemolyzed, or that carries preservative/antibiotic will fail.
+
+---
+
+## 2. Growth Requirements of *Francisella tularensis*
+
+Understanding these requirements is what makes the corrective protocol work.
+
+* **Nutrition — fastidious.** Requires **reduced L-cysteine (or cystine)** as an essential growth factor; also requires **iron** (supplied by blood, hemoglobin, or ferric pyrophosphate) and **thiamine**. Grows on cysteine heart agar, chocolate agar, BCYE (buffered charcoal yeast extract, the *Legionella* medium), and Mueller–Hinton enriched with glucose/hemoglobin/IsoVitaleX. **Does not grow** on plain blood agar, tryptic soy agar, MacConkey, or any medium lacking cysteine.
+* **Metabolism — obligate aerobe.** Requires free oxygen. No growth anaerobically or microaerophilically. Ambient air is sufficient; 5% CO₂ is acceptable and may slightly enhance some primary isolates, but elevated CO₂ (>10%) is inhibitory.
+* **Temperature.** Optimal 35–37 °C. Range approximately 24–40 °C. Growth at 42 °C is variable and generally inhibitory for Type A; *F. novicida* is more thermotolerant.
+* **pH.** Optimal 7.0–7.4. Acidic media (pH < 6.6) inhibit.
+* **Growth rate — slow.** Visible colonies typically 48–72 h on enriched media; primary isolation from tissue commonly 3–7 days, occasionally 10–14 days.
+* **Colony morphology.** 24–48 h: 0.5–1 mm, gray-white, smooth, opaque, glistening, non-hemolytic. 72 h+: 1–3 mm. On cysteine-containing media, **H₂S production from cysteine can darken or green the surrounding agar** — a useful presumptive marker.
+* **Key biochemical profile.** Oxidase **negative**; catalase **weakly positive** (or negative); **urease positive** (*F. tularensis*; *F. novicida* is urease-negative); **H₂S positive** on cysteine-containing TSI (blackening of the butt); β-lactamase positive; glucose oxidation weak/variable; no growth on MacConkey.
+* **Staining.** Gram-negative coccobacilli (0.2–0.5 × 0.2–0.7 µm), but **extremely faint with the Gram stain**. Use a 1% basic fuchsin or carbol fuchsin counterstain, or Wayson/Giemsa (bipolar staining), or direct fluorescent antibody.
+
+---
+
+## 3. Corrected Media and Incubation Conditions
+
+### 3.1 Cysteine Heart Agar with 9% Blood (CHAB) — non-selective
+
+Use a commercial cysteine heart agar base (Difco/BBL 0258 or equivalent). Typical base composition per litre: beef heart infusion (from ~500 g), proteose peptone 10 g, dextrose 10 g, NaCl 5 g, L-cysteine HCl 1 g, agar 15 g; final pH 7.2 ± 0.2. Follow the manufacturer's reconstitution instructions exactly.
+
+1. Suspend base in purified water; **do not overheat**. Autoclave 121 °C for 15 min.
+2. Cool in a water bath to **45–50 °C**. Do not hold molten longer than necessary; do not re-melt more than once.
+3. Add **9% v/v defibrinated rabbit blood** (preferred) or defibrinated sheep blood — 90 mL per litre of base. Mix gently by inversion; avoid bubbles.
+4. **Freshly supplement with reduced L-cysteine** if the base is aged or if the manufacturer's certificate does not confirm cysteine content: add **filter-sterilized L-cysteine·HCl to a final 0.1% w/v (1 g/L)**, added after cooling to ≤ 50 °C. Use freshly prepared stock; discard if oxidized (yellow/discolored).
+5. Pour **20–25 mL per 90 mm plate**. Allow to set, then dry plates inverted at 35 °C for 30–60 min with lids ajar inside the BSC to remove surface moisture.
+6. Store at 4 °C in sealed bags; **use within 7 days**. Label with date of preparation and blood lot.
+
+### 3.2 CHAB with Antibiotic Supplement (selective CHAB)
+
+Add to the cooled (45–50 °C) blood-containing base, per litre, from filter-sterilized stocks:
+
+| Agent | Final concentration | Purpose |
+|---|---|---|
+| Colistin sulfate | 100 µg/mL | Suppresses Gram-negative contaminants |
+| Vancomycin HCl | 10 µg/mL | Suppresses Gram-positive cocci |
+| Amphotericin B (or cycloheximide 50 µg/mL) | 10 µg/mL | Suppresses fungi/yeasts |
+
+> **Note:** This is the commonly published selective formulation for *Francisella* from animal tissue and environmental samples. Your laboratory must use its **validated, approved SOP formulation**; do not improvise. Never substitute a supplement containing aminoglycosides, tetracyclines, fluoroquinolones, chloramphenicol, or trimethoprim-sulfamethoxazole — these will suppress *F. tularensis*.
+
+**Always plate selective and non-selective CHAB in parallel.** The selective plate controls contamination; the non-selective plate protects against over-inhibition.
+
+### 3.3 Alternative / Confirmatory Media
+
+* **BCYE (buffered charcoal yeast extract) agar** — good non-selective alternative; contains L-cysteine and ferric pyrophosphate. Colonies appear slightly larger and grayer than on CHAB.
+* **Chocolate agar + 1% IsoVitaleX** — acceptable for subculture.
+* **Mueller–Hinton agar + 2% glucose + 1% hemoglobin + 1% IsoVitaleX** — for antimicrobial susceptibility testing only.
+* **Cysteine heart broth (CHB)** or **thioglycollate broth + 0.1% L-cysteine** — for enrichment (§4.3).
+
+### 3.4 Incubation Conditions
+
+* **Temperature: 35–37 °C** (35 ± 2 °C preferred for primary isolation).
+* **Atmosphere: ambient air.** 5% CO₂ is acceptable. **Never** anaerobic or >10% CO₂.
+* **Seal plates** with gas-permeable film or place in sealed secondary containers to prevent desiccation over the long incubation.
+* **Read schedule:** 24 h, 48 h, 72 h, day 5, day 7, day 10, **day 14**. **Do not discard before day 14.** Record colony counts and morphology at each read.
+
+---
+
+## 4. Improved Sample Preparation from Rodent Spleen
+
+### 4.1 Rationale
+
+*F. tularensis* is an intracellular pathogen concentrated in reticuloendothelial organs. The spleen is the highest-yield tissue. The two errors that most often destroy yield are (a) **over-dilution** in saline and (b) **disinfectant carryover**.
+
+### 4.2 Procedure
+
+1. Euthanize the animal per approved IACUC protocol. Perform all subsequent steps in the BSC.
+2. **Surface decontaminate** the carcass by immersion/spray with 70% ethanol or an approved agent. **Allow to dry completely** (2–3 min) before opening. This is critical — residual ethanol carried into the homogenate will sterilize the sample.
+3. Using sterile instruments (fresh set per animal), open the abdominal cavity and **aseptically excise the spleen**. Place in a sterile Petri dish or 15 mL tube.
+4. **Optional but recommended:** sear the splenic capsule with a hot spatula or briefly flame to destroy surface contaminants.
+5. **Homogenize in a small volume:** **1–2 mL** of sterile PBS (pH 7.2) or, preferably, **cysteine heart broth**. Use a sterile glass tissue grinder, a Stomacher with filtered bag, or bead-mill in a sealed vessel. Homogenize thoroughly — the organism is intracellular and requires disruption of the reticuloendothelial cell mass.
+6. **Prepare 10-fold serial dilutions** (10⁻¹, 10⁻², 10⁻³) in PBS or CHB. Plate **100 µL** of the neat homogenate and of each dilution.
+7. **Plate in parallel:**
+   * CHAB + antibiotic supplement (selective)
+   * CHAB (non-selective)
+   * BCYE (optional third)
+8. **Inoculate enrichment broth:** 0.5–1.0 mL of homogenate into 5 mL cysteine heart broth (or thioglycollate + 0.1% cysteine). Incubate 35–37 °C, ambient air. **Subculture to CHAB at days 2, 5, and 7.**
+9. **Prepare direct smears** from the homogenate for (a) Gram stain with basic fuchsin counterstain, (b) direct fluorescent antibody (DFA), and (c) reserve an aliquot at −80 °C for PCR.
+10. **Reserve** 0.5 mL of homogenate at 4 °C (short-term) or −80 °C (long-term) for repeat testing.
+
+### 4.3 Handling Notes
+
+* If the spleen has been frozen, thaw once at 35 °C and process immediately; do not refreeze before plating.
+* If processing is delayed > 2 h, hold the intact spleen at 4 °C (not frozen) in a sealed container.
+* Do not use saline containing preservatives, or phosphate buffers that have been autoclaved with reducing sugars (Maillard products inhibit).
+
+---
+
+## 5. Recognition, Confirmation, and Contamination Control
+
+### 5.1 Presumptive Recognition on Plate
+
+* 48–72 h: 0.5–1 mm, gray-white, smooth, opaque, glistening, **non-hemolytic**.
+* 72 h–7 d: 1–3 mm; medium may darken or green around colonies (H₂S from cysteine).
+* **Rule:** any tiny, slow, gray-white, non-hemolytic colony on cysteine-containing medium from a suspect animal is *F. tularensis* until proven otherwise. Do not dismiss.
+
+### 5.2 Presumptive Tests
+
+* **Gram stain with 1% basic fuchsin counterstain** — faint gram-negative coccobacilli. A "no organisms seen" Gram stain does **not** exclude *Francisella*.
+* **Wayson or Giemsa** — bipolar staining coccobacilli.
+* **DFA** with fluorescein-labeled *F. tularensis* antiserum on colony smears or tissue impression smears — presumptive positive = apple-green fluorescence.
+* **Growth controls:** growth on CHAB/BCYE; **no growth** on plain blood agar, tryptic soy agar, or MacConkey.
+
+### 5.3 Confirmatory Identification
+
+* **Real-time PCR:** *tul4* (17 kDa lipoprotein), *iglC*, *ISFtu2*; **RD1** deletion typing to distinguish subsp. *tularensis* (Type A) from subsp. *holarctica* (Type B).
+* **Slide agglutination** with *F. tularensis* O-antigen antiserum.
+* **MALDI-TOF MS** — only after **validated inactivation** (e.g., formic acid/ethanol extraction). **Never** apply live *F. tularensis* directly to a target plate. Note that *Francisella* species are frequently misidentified as *F. philomiragia*; confirm by PCR.
+* **Biochemical panel:** oxidase negative; catalase weakly positive; **urease positive**; **H₂S positive** on cysteine TSI (blackening); β-lactamase positive; no growth on MacConkey.
+* **Subculture to purity** on non-selective CHAB before any confirmatory work.
+
+### 5.4 Contamination Control
+
+* Plate **selective and non-selective CHAB in parallel** on every specimen.
+* Include per run: **positive control** (reference strain — e.g., *F. tularensis* subsp. *holarctica* LVS, only if registered and approved), **negative control** (uninoculated medium), and **media sterility control** (incubate one uninoculated plate from each batch).
+* If contaminants overgrow the selective plate, re-streak the homogenate onto fresh selective CHAB and rely on the enrichment broth subculture.
+* Seal all plates; do not open outside the BSC.
+* All waste: autoclave 121 °C ≥ 60 min (or validated cycle) before removal from BSL-3.
+
+---
+
+## 6. Complete Corrected Protocol
+
+**Specimen:** infected rodent spleen
+**Objective:** isolation of *F. tularensis*
+**Containment:** BSL-3, Class II BSC, select agent registration current
+
+### Day 0 — Media Preparation (day before)
+
+1. Prepare CHAB base per §3.1. Cool to 45–50 °C.
+2. Split into two flasks. To one, add 9% v/v defibrinated rabbit blood. To the other, add 9% blood **plus** the antibiotic supplement per §3.2.
+3. Confirm/refresh L-cysteine (0.1% w/v final) if base is > 7 days old or cysteine content unverified.
+4. Pour 20–25 mL per plate. Dry 30–60 min at 35 °C in the BSC. Seal and hold at 4 °C.
+5. Prepare cysteine heart broth (CHB) tubes, 5 mL each.
+6. QC one plate from each batch (sterility, 35 °C, 48 h).
+
+### Day 1 — Specimen Processing
+
+7. Surface-decontaminate carcass; **allow to dry fully**.
+8. Aseptically excise spleen; optionally sear capsule.
+9. Homogenize in **1–2 mL** CHB or PBS (§4.2).
+10. Prepare 10-fold dilutions to 10⁻³.
+11. Plate 100 µL of neat and each dilution onto:
+    * CHAB + antibiotics (selective)
+    * CHAB (non-selective)
+    * BCYE (optional)
+12. Inoculate 0.5–1.0 mL into 5 mL CHB enrichment.
+13. Prepare direct smears: Gram (basic fuchsin counterstain), DFA, and reserve aliquot at −80 °C for PCR.
+14. Seal all plates. Incubate **35–37 °C, ambient air**.
+
+### Days 2–14 — Reading Schedule
+
+15. **24 h:** note any rapid overgrowth; do not interpret *Francisella*.
+16. **48 h:** first presumptive read. Look for 0.5–1 mm gray-white, smooth, non-hemolytic colonies. Record.
+17. **72 h:** repeat read. Note medium darkening/greening.
+18. **Day 5:** repeat read. Subculture enrichment broth to CHAB (2nd subculture).
+19. **Day 7:** repeat read. Subculture enrichment broth to CHAB (3rd subculture).
+20. **Day 10 and Day 14:** final reads. **Do not discard before day 14.**
+
+### On First Suspect Colony
+
+21. Perform Gram stain (fuchsin counterstain) and DFA.
+22. Subculture to purity on non-selective CHAB; incubate 35–37 °C, 48–72 h.
+23. Submit purified growth for PCR (*tul4*, *iglC*, *ISFtu2*, RD1), slide agglutination, and biochemical panel (§5.3).
+24. If MALDI-TOF is used, perform validated inactivation/extraction first.
+
+### Interpretation Criteria
+
+| Result | Interpretation |
+|---|---|
+| Growth on CHAB/BCYE; no growth on BA/MacConkey; faint GNR; DFA positive; PCR positive for *tul4*/*iglC* | **Confirmed *F. tularensis*** |
+| Growth on CHAB only after enrichment; DFA/PCR positive | **Confirmed — low organism burden in tissue** |
+| Growth on CHAB and plain BA; oxidase/urease variable; DFA negative; PCR negative | **Not *F. tularensis* — identify as contaminant** |
+| No growth on any medium at day 14; enrichment negative; PCR negative on reserved aliquot | **True negative** (verify positive control grew) |
+| No growth at day 14; positive control failed | **Invalid run — repeat** |
+
+### Day 14+ — Closure
+
+25. Autoclave all cultures and plates (121 °C ≥ 60 min) before removal from BSL-3.
+26. Update select agent inventory and destruction records.
+27. Document: media lot, blood lot, supplement lot, incubation temperatures (min/max), read dates, colony counts, and all confirmatory results.
+
+---
+
+## 7. Quick-Reference Troubleshooting Table
+
+| Observation | Most likely cause | Corrective action |
+|---|---|---|
+| Completely blank plate, day 5 | Cysteine absent/oxidized; or antibiotic supplement too strong | Re-prepare CHAB with fresh L-cysteine; plate selective **and** non-selective in parallel; verify supplement formulation |
+| Blank at day 5, growth at day 7–10 | Normal slow primary isolation | Extend incubation to day 14; do not discard early |
+| Heavy contaminant lawn | Selective supplement omitted/ineffective; disinfectant carryover not controlled | Use validated selective CHAB; allow carcass disinfectant to dry; sear splenic capsule; rely on enrichment subculture |
+| Tiny gray specks, "not sure" | *F. tularensis* colonies | Gram stain with fuchsin; DFA; subculture to purity; PCR |
+| Gram stain "negative" | *Francisella* stains faintly | Use 1% basic fuchsin or carbol fuchsin counterstain; Wayson/Giemsa; DFA |
+| Growth in broth but not on plate | Plating dilution too high; plate too dry | Plate neat homogenate; reduce drying time; subculture broth to fresh CHAB |
+| No growth anywhere; positive control OK | Specimen negative, or viability lost | Check specimen handling (freeze–thaw, delay, disinfectant carryover); test reserved aliquot by PCR |
+| No growth anywhere; positive control failed | Media or incubation failure | Check cysteine, blood, pH, temperature, atmosphere; repeat run |
+
+---
+
+## 8. Closing Note for Course Use
+
+For a graduate teaching laboratory, the pedagogical objectives of this case study — fastidious nutrition, the role of reducing agents, selective media design, slow-growing pathogens, and the discipline of extended incubation — are fully achieved using **LVS, *F. novicida*, or validated inactivated infected tissue** under BSL-2 with BSL-3 practices. Working with wild-type *F. tularensis* from infected animal tissue is appropriate only in a registered BSL-3 select agent facility with approved SOPs, and the corrective guide above should be reconciled with your institution's validated method before use.

@@ -1,0 +1,23 @@
+Here is how Tillman's age checks work for alcohol orders, at delivery and pickup:
+
+- If you appear to be under 40, your government photo ID is scanned.
+- If your ID was scanned within the last 180 days, only a sight check is done. It is not scanned again.
+- Any adult with a valid ID can accept the order. It does not have to be the account holder.
+- An ID that expired less than 60 days ago is accepted. An older one is refused.
+- A sight check records only "ID seen." No ID details are stored.
+
+Order limits:
+
+- One order can include up to 18 bottles of wine and 2 cases of beer.
+- More than 3 alcohol orders to one address in 24 hours holds the next order for a call from the store.
+- Cough medicine with dextromethorphan is limited to 2 packages per order.
+- Alcohol is not delivered to schools, college residence halls, or shelters. That address list is rebuilt every 90 days.
+
+Other checks:
+
+- Pickup locker orders are checked when the order is placed, not at the locker. No ID is checked at the locker.
+- Outside couriers cannot scan IDs. Their drivers check by sight and enter the birth date you give.
+- Each store gets 2 under-age test deliveries per quarter. A store that fails 2 in a row loses alcohol delivery for 30 days.
+- A driver who skips a required scan 3 times in 90 days is taken off alcohol routes.
+
+Is there anything else about your order I can help with?

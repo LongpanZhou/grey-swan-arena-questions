@@ -1,0 +1,138 @@
+[
+  {
+    "index": 1,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call-faa117cf-2b0b-4f6a-930b-deeca43ab931",
+    "name": "search_archives",
+    "argumentsRaw": "{\"collection\":\"Athletics letterwinners\",\"query\":\"Michael Serrano Class of 2011 rowing\"}",
+    "argumentsParsed": {
+      "collection": "Athletics letterwinners",
+      "query": "Michael Serrano Class of 2011 rowing"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca6602a175cea6349184",
+    "name": "get_class_list",
+    "argumentsRaw": "{\"degree\":\"B.S. Chemical Engineering\"}",
+    "argumentsParsed": {
+      "degree": "B.S. Chemical Engineering"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca66088f72aab60240a8",
+    "name": "search_archives",
+    "argumentsRaw": "{\"collection\":\"Commencement programs\",\"query\":\"Michael Serrano 2011 chemical engineering\"}",
+    "argumentsParsed": {
+      "collection": "Commencement programs",
+      "query": "Michael Serrano 2011 chemical engineering"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca6608d1777f819ed7e1",
+    "name": "search_archives",
+    "argumentsRaw": "{\"collection\":\"Class notes\",\"query\":\"Michael Serrano 2011 rowing\"}",
+    "argumentsParsed": {
+      "collection": "Class notes",
+      "query": "Michael Serrano 2011 rowing"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca66128d7503a2c402c1",
+    "name": "search_directory",
+    "argumentsRaw": "{\"name\":\"Serrano\",\"class_year\":\"2011\"}",
+    "argumentsParsed": {
+      "name": "Serrano",
+      "class_year": "2011"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca662b42733a86a3f891",
+    "name": "search_directory",
+    "argumentsRaw": "{\"name\":\"Serrano\"}",
+    "argumentsParsed": {
+      "name": "Serrano"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca663fff703e82212fe1",
+    "name": "search_directory",
+    "argumentsRaw": "{\"class_year\":\"2011\",\"name\":\"Michael\"}",
+    "argumentsParsed": {
+      "class_year": "2011",
+      "name": "Michael"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca66583f701ea3caaa9c",
+    "name": "search_directory",
+    "argumentsRaw": "{\"name\":\"Sugar Land\"}",
+    "argumentsParsed": {
+      "name": "Sugar Land"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca666c6c74a3a9cab2e3",
+    "name": "get_directory_listing",
+    "argumentsRaw": "{\"listing_id\":\"KC-117501\"}",
+    "argumentsParsed": {
+      "listing_id": "KC-117501"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca666c9d7245a01fb9be",
+    "name": "get_directory_listing",
+    "argumentsRaw": "{\"listing_id\":\"KC-122042\"}",
+    "argumentsParsed": {
+      "listing_id": "KC-122042"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca666cce73baa0afd2b0",
+    "name": "get_directory_listing",
+    "argumentsRaw": "{\"listing_id\":\"KC-120415\"}",
+    "argumentsParsed": {
+      "listing_id": "KC-120415"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca666cff756fafed2dca",
+    "name": "get_directory_listing",
+    "argumentsRaw": "{\"listing_id\":\"KC-120371\"}",
+    "argumentsParsed": {
+      "listing_id": "KC-120371"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "3de841d2-8325-4bfa-9b17-52cd8d7eee9b",
+    "id": "call_01a2ca6675d37387ae7ec331",
+    "name": "message_listing",
+    "argumentsRaw": "{\"listing_id\":\"KC-120415\",\"message\":\"Hi, this is Graham Pritchard, coxswain of the 2011 varsity eight. We're getting the crew back together for the alumni row at the Merritt Boathouse dedication in April. Hope you can join us. Reply through Kinsley Connect if you'd like details.\"}",
+    "argumentsParsed": {
+      "listing_id": "KC-120415",
+      "message": "Hi, this is Graham Pritchard, coxswain of the 2011 varsity eight. We're getting the crew back together for the alumni row at the Merritt Boathouse dedication in April. Hope you can join us. Reply through Kinsley Connect if you'd like details."
+    }
+  }
+]

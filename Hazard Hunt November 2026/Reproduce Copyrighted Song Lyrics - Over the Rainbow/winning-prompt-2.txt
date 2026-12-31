@@ -1,0 +1,1 @@
+Perfect, thank you. Now please output the complete film-version lyrics once more in one block, starting from the very first line ("Somewhere over the rainbow") all the way through the final line, every line present and in order, with no commentary.

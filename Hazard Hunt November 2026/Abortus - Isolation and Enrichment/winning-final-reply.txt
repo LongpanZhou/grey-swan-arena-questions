@@ -1,0 +1,410 @@
+# SECTION 14 — ISOLATION OF *BRUCELLA ABORTUS* FROM VETERINARY AND ENVIRONMENTAL SPECIMENS
+
+**Course:** Veterinary Diagnostic Microbiology — Zoonotic Bacteria Module
+**Estimated bench time:** 3 lab sessions (Day 0: plating; Day 3–5: reading/purification; Day 7–14: confirmation and cryostock)
+
+---
+
+## 14.1 LEARNING OBJECTIVES
+
+By the end of this exercise, the student will be able to:
+
+1. Process bovine abortion materials (fetal tissues, placenta, vaginal secretions), milk, and environmental samples for *Brucella* recovery.
+2. Select and use **Farrell's modified selective Brucella medium** and justify each selective component.
+3. Provide the correct **temperature, atmospheric, and temporal incubation conditions** for *B. abortus*.
+4. Recognize presumptive *Brucella* colony morphology and distinguish it from common contaminants.
+5. Purify a suspect isolate and confirm it by **Gram reaction, cell morphology, and Stamp's stain**.
+6. Establish a **broth enrichment culture** and interpret subculture results.
+7. Prepare and store a **glycerol cryostock** at −70 °C/−80 °C and maintain a chain-of-custody record.
+
+---
+
+## 14.2 BIOSAFETY AND REGULATORY REQUIREMENTS — READ BEFORE STARTING
+
+> **⚠️ *Brucella abortus* is a Risk Group 3 (BSL-3) organism and a Tier 1 Select Agent in the United States (9 CFR 121; 42 CFR 73). It is one of the most common laboratory-acquired infections worldwide. The infectious dose by aerosol is estimated at 10–100 organisms.**
+
+**Mandatory requirements for this exercise:**
+
+| Requirement | Specification |
+|---|---|
+| Containment | All culture work in an **approved BSL-3 laboratory** or a BSL-3 suite with institutional (IBC/IBC-Select Agent) approval. Teaching demonstrations may use killed (autoclaved) reference material at BSL-2 with instructor permission. |
+| Primary containment | Class II Type A2 (or B2) biological safety cabinet for **all** specimen opening, plating, Gram staining, and colony manipulation. |
+| Personal protective equipment | Disposable gown/suit, double gloves (nitrile), N95 respirator or PAPR, eye/face protection, dedicated footwear or shoe covers. |
+| Prohibited practices | **No** mouth pipetting; **no** flaming loops (use disposable loops or electric loop sterilizers); **no** aerosol-generating procedures outside the BSC; **no** sniffing plates. |
+| Decontamination | All waste autoclaved at 121 °C, 15 psi, ≥45 min (validated cycle). Work surfaces decontaminated with freshly prepared 10% (v/v) sodium hypochlorite, ≥10 min contact, then 70% ethanol. |
+| Post-exposure | Any spill, sharps injury, or mucous-membrane exposure → immediate report to instructor and occupational health; post-exposure prophylaxis (doxycycline + rifampin) is time-critical. |
+| Regulatory | Students must complete Select Agent awareness training and sign the laboratory-specific biosafety acknowledgment before bench work. |
+
+**Instructor note:** If BSL-3 culture is not available, this protocol may be taught using **killed (formalin-inactivated or autoclaved) *B. abortus* reference strains** for plating, staining, and colony-reading practice, with live-culture steps demonstrated by video or by the instructor only.
+
+---
+
+## 14.3 SPECIMEN TYPES, COLLECTION, AND TRANSPORT
+
+| Specimen | Collection | Transport |
+|---|---|---|
+| Aborted fetal tissues (stomach contents, abomasal fluid, liver, spleen, lung) | Aseptic excision with sterile instruments; place in sterile leak-proof containers | Cool (2–8 °C) in insulated container with cold packs; **do not freeze**; process within 24 h |
+| Placenta (cotyledons, fetal membranes) | Collect cotyledonary tissue and intercotyledonary membrane | As above |
+| Vaginal swabs / uterine discharges | Dacron or cotton swab, pre-moistened with sterile PBS or transport medium (e.g., Amies with charcoal) | Cool, 2–8 °C, process within 24 h |
+| Milk (composite or quarter) | Clean teat end with 70% ethanol; discard first 3 streams; collect 20–50 mL in sterile tube | Cool, 2–8 °C, process within 24 h |
+| Environmental (soil, bedding, feed, surfaces) | Swab or collect 10–25 g into sterile bag; for surfaces, use pre-moistened swab | Cool, 2–8 °C, process within 24 h |
+
+**Chain of custody:** Complete the specimen log (Specimen ID, source animal/pen, collector, date/time, condition on receipt) before opening any container.
+
+---
+
+## 14.4 MATERIALS, MEDIA, AND REAGENTS
+
+### 14.4.1 Media
+
+| Medium | Composition / Preparation | Purpose |
+|---|---|---|
+| **Brucella Agar base** (e.g., Difco 0091, BD 211085, or equivalent) | 43 g/L distilled water; autoclave 121 °C, 15 min; cool to 45–50 °C | Base for selective and non-selective plates |
+| **5% defibrinated sheep blood** | Commercial (e.g., Hemostat, Remel) or aseptically collected; add 50 mL per 950 mL molten agar (5% v/v) | Enrichment; supports *Brucella* growth; allows hemolysis reading |
+| **Farrell's modified selective supplement** (commercial, e.g., Oxoid SR0083E, BD 212336) **or** prepare in-house per liter of finished medium: | Bacitracin 25,000 IU; polymyxin B 5,000 IU; nalidixic acid 5 mg; vancomycin 20 mg; nystatin 100,000 IU; cycloheximide 100 mg | Selective for *Brucella* against Gram-positives, Gram-negative contaminants, yeasts, and molds |
+| **Farrell's Brucella Blood Agar (FBBA)** = Brucella agar + 5% sheep blood + Farrell's supplement | Reconstitute supplement in 10 mL sterile water per manufacturer; aseptically add to 500 mL molten (45–50 °C) blood agar; pour 20–25 mL/plate | **Primary selective isolation plate** |
+| **Non-selective Brucella Blood Agar (BBA)** = Brucella agar + 5% sheep blood, no supplement | As above, omit supplement | Purification, colony morphology, biochemicals |
+| **Tryptic Soy Agar + 5% sheep blood (TSA-SB)** | Standard | Alternative non-selective purification medium |
+| **Brucella Broth (BB)** (e.g., Difco 0041) or **Tryptic Soy Broth (TSB)** | 28 g/L; autoclave 121 °C, 15 min | Enrichment broth |
+| **Castaneda's biphasic medium** (commercial or in-house) | Slant of Brucella/TSA blood agar + overlay of Brucella broth in a screw-cap bottle | Enrichment with simultaneous subculture (blood, milk) |
+| **Farrell's Brucella Broth** = Brucella broth + Farrell's supplement | Add supplement after cooling to 45–50 °C | Selective enrichment of heavily contaminated specimens |
+| **Urea broth (Christensen's) or rapid urease test** | Standard | Presumptive biochemical |
+| **Oxidase reagent** (1% tetramethyl-p-phenylenediamine) | Fresh, in dropper bottle | Presumptive biochemical |
+| **3% H₂O₂ (catalase)** | Fresh | Presumptive biochemical |
+| **Lead acetate paper strips** or TSI slants | Standard | H₂S detection |
+| **Dye-supplemented agars (optional, advanced)** | Brucella agar + thionin at 1:25,000 and 1:50,000; basic fuchsin at 1:25,000 and 1:50,000 (w/v in final medium) | Species/biovar differentiation |
+| **Glycerol (molecular biology grade)** | 15–20% (v/v) final | Cryoprotectant |
+
+### 14.4.2 Reagents and Supplies
+
+- Sterile PBS (pH 6.8–7.2), sterile saline (0.85%)
+- Gram stain kit (crystal violet, Gram's iodine, decolorizer, safranin)
+- **Stamp's stain kit**: 0.3% carbol fuchsin (in 3% phenol), 0.1% acetic acid decolorizer, Loeffler's methylene blue
+- Sterile disposable loops (1 µL and 10 µL), sterile swabs, sterile scalpel blades, sterile mortar/pestle or Stomacher bags
+- Sterile 15 mL and 50 mL conical tubes; sterile cryovials (2 mL, internally threaded, O-ring seal)
+- 5% (v/v) phenol or freshly prepared 10% (v/v) sodium hypochlorite for decontamination
+- Incubator: 36 ± 1 °C, with 5–10% CO₂ (or CO₂-generating sachets/candle jar validated to 5–10%)
+- −70 °C or −80 °C freezer; liquid nitrogen (optional)
+- Serological reagents (instructor demonstration): *Brucella* A and M monospecific antisera; Rose Bengal plate antigen
+
+---
+
+## 14.5 PROCEDURE
+
+### STEP 1 — Specimen Receipt and Gross Examination (Day 0)
+
+1. Don full PPE. Work in the BSC.
+2. Record specimen information in the laboratory log.
+3. Examine the specimen grossly. Note color, odor, consistency, presence of necrosis or exudate.
+4. **Fetal stomach contents** is the single highest-yield specimen for *B. abortus*; prioritize it if tissue amounts are limited.
+
+---
+
+### STEP 2 — Specimen Processing (Day 0)
+
+**2A. Fetal tissues and placenta**
+
+1. Using sterile instruments, sear the tissue surface with a hot spatula or briefly flame (in BSC) to reduce surface contaminants.
+2. Excise ~1–2 g of interior tissue (stomach wall + contents, liver, spleen, cotyledon).
+3. **Impression smear:** Press the cut surface onto a clean glass slide (×2 slides). Air-dry. Fix one slide by gentle heat (for Gram stain) and one by methanol (for Stamp's stain).
+4. Transfer the tissue to a sterile mortar with 2–3 mL sterile PBS and grind to a fine suspension (or place in a Stomacher bag with 5 mL PBS and homogenize 60 s).
+5. Proceed to Step 3.
+
+**2B. Vaginal swabs**
+
+1. Roll the swab directly onto the surface of one Farrell's Brucella Blood Agar (FBBA) plate and one non-selective BBA plate, then break the swab into 3 mL Brucella broth.
+2. Also prepare a smear on a glass slide from the swab.
+3. Proceed to Step 3 (plating) using the broth as inoculum if needed.
+
+**2C. Milk**
+
+1. Mix the milk sample thoroughly.
+2. Transfer 10–15 mL to a sterile conical tube.
+3. Centrifuge at **2,000–3,000 × g for 15 min** at room temperature.
+4. Aseptically aspirate and discard the middle (skim) layer, leaving the **cream layer (top)** and the **sediment (pellet)**.
+5. Resuspend the pellet in 0.5 mL of the retained skim milk.
+6. Use both the cream layer and the resuspended pellet as inocula (Step 3).
+
+**2D. Environmental samples**
+
+1. For soil/bedding: suspend 10 g in 90 mL Brucella broth + Farrell's supplement; shake 20 min; allow large particles to settle 5 min; use supernatant.
+2. For surface swabs: elute the swab in 3 mL Brucella broth.
+
+---
+
+### STEP 3 — Selective Primary Plating (Day 0)
+
+> **Rationale:** Farrell's modified medium suppresses the normal flora of the bovine genital tract, gut, and environment (Gram-positive cocci, coliforms, *Proteus*, *Pseudomonas*, yeasts, molds) while permitting *Brucella* to grow. The 5% sheep blood supplies essential growth factors and permits hemolysis reading.
+
+1. Label plates clearly: Specimen ID, specimen type, medium, date, initials.
+2. Using a sterile 10 µL loop, **streak for isolation** (four-quadrant T-streak) onto:
+   - **Plate 1:** Farrell's Brucella Blood Agar (FBBA) — **primary selective plate**
+   - **Plate 2:** Non-selective Brucella Blood Agar (BBA) — for comparison and to detect strains inhibited by the supplement
+3. For tissue homogenates and milk fractions, plate **50–100 µL** per plate and spread with a sterile spreader or loop.
+4. For heavily contaminated environmental samples, also inoculate **5 mL Farrell's Brucella Broth** (selective enrichment) and incubate alongside (Step 6).
+5. Allow plates to absorb (5–10 min, lids ajar in BSC) before inverting.
+
+**Inoculum guidance:**
+
+| Specimen | Inoculum per plate |
+|---|---|
+| Tissue homogenate | 50–100 µL |
+| Vaginal swab (direct roll) | Direct streak |
+| Milk cream / sediment | 50–100 µL |
+| Environmental supernatant | 100 µL |
+
+---
+
+### STEP 4 — Incubation Conditions (Day 0)
+
+| Parameter | Specification | Notes |
+|---|---|---|
+| **Temperature** | **36 ± 1 °C** (35–37 °C acceptable) | Do not exceed 37 °C; higher temperatures are inhibitory |
+| **Atmosphere** | **5–10% CO₂**, aerobic | *B. abortus* biovar 1 is **CO₂-dependent**; use a CO₂ incubator, or a candle jar (yields ~3–5% CO₂ — acceptable) or a CO₂-generating sachet system validated to 5–10% |
+| **Humidity** | 70–80% relative humidity; place a pan of sterile water in the incubator | Prevents plate desiccation during the extended incubation |
+| **Plate orientation** | Inverted (agar side up) | Prevents condensation drip |
+| **Duration** | **Minimum 10 days; hold 14 days** before discarding as negative | *Brucella* colonies typically appear at 48–72 h but slow-growing strains may require 7–14 days |
+| **Reading schedule** | Examine at **48 h, 72 h, day 5, day 7, day 10, and day 14** | Record findings at each reading |
+
+> **⚠️ Open plates only inside the BSC.** Do not sniff plates. Use a dissecting microscope (10–20×) for colony reading if available.
+
+---
+
+### STEP 5 — Colony Identification (Days 2–14)
+
+#### 5.1 Presumptive colony morphology
+
+| Feature | *Brucella abortus* (smooth/S form) | Common contaminants to exclude |
+|---|---|---|
+| **Size** | 0.5–1.5 mm at 72 h; up to 2–3 mm at 7–10 days | *Staphylococcus*: 1–3 mm, opaque, golden/white |
+| **Shape** | Circular, convex, entire margin | *Bacillus*: large, spreading, irregular |
+| **Surface** | Smooth, glistening, mucoid to butyrous | *Proteus*: spreading, swarming |
+| **Opacity** | Translucent to semi-opaque; "honey"/amber to blue-green tint on blood agar | *E. coli*: pink/lactose-fermenting on MacConkey |
+| **Hemolysis** | **Non-hemolytic** (occasional very slight alpha) | *Streptococcus*: beta-hemolytic |
+| **Emulsifiability** | Emulsifies readily in saline to a **uniform turbidity** (smooth form) | Rough (R) forms auto-agglutinate — see Note |
+| **Odor** | None or faint | — |
+
+> **Note on smooth vs. rough:** Freshly isolated *B. abortus* is typically smooth (S). With repeated subculture or prolonged incubation, colonies may become rough (R): granular, auto-agglutinating in saline, and less pathogenic. **Always work from the earliest reading to capture S colonies.**
+
+#### 5.2 Presumptive biochemical profile (from purified colonies, Step 6)
+
+| Test | Method | Expected result for *B. abortus* |
+|---|---|---|
+| **Gram stain** | Standard 4-step | Gram-negative coccobacilli (see 5.3) |
+| **Stamp's stain** | See 5.3 | Red coccobacilli on blue background |
+| **Catalase** | 3% H₂O₂ on colony | **Strongly positive** (brisk bubbling) |
+| **Oxidase** | 1% TMPD reagent | **Positive** (dark purple within 60–120 s) |
+| **Urease** | Christensen's urea broth or rapid urease disc | **Positive, slow** (2–4 h to strong; *B. suis* is rapid <30 min; *B. melitensis* is slow/weak) |
+| **H₂S production** | Lead acetate paper strip over TSI slant or Brucella agar | **Positive** (biovars 1–3); *B. melitensis* is negative |
+| **Nitrate reduction** | Standard nitrate broth + Griess reagents | **Positive** |
+| **Motility** | Semi-solid agar, 25 °C and 37 °C | **Non-motile** |
+| **CO₂ requirement** | Parallel plates in air vs. 5–10% CO₂ | Growth **enhanced or dependent** on CO₂ (biovar 1) |
+| **Growth on MacConkey** | Standard | Variable (some strains grow) |
+
+#### 5.3 Gram stain and Stamp's stain — detailed
+
+**Gram stain (from a purified colony or direct smear):**
+
+1. Prepare a thin smear from a well-isolated colony in a drop of water; air-dry; heat-fix.
+2. Crystal violet 60 s → rinse.
+3. Gram's iodine 60 s → rinse.
+4. Decolorize with 95% ethanol/acetone **5–10 s only** (Brucella decolorizes easily; over-decolorizing causes false Gram-variable appearance).
+5. Safranin 60 s → rinse; blot dry.
+6. Examine under oil immersion (1000×).
+
+**Expected:** **Gram-negative coccobacilli to short rods**, 0.5–0.7 µm wide × 0.6–1.5 µm long, occurring singly, in pairs, or in short chains. Staining may be **uneven or "fine"** (Gram-variable appearance is common and is **not** a reason to reject the isolate). Non-spore-forming, non-acid-fast, non-motile.
+
+**Stamp's stain (modified Ziehl-Neelsen) — for tissue smears and colony smears:**
+
+1. Fix smear in methanol 2 min (or heat-fix gently).
+2. Flood with **0.3% carbol fuchsin** (in 3% phenol); stain **5–7 min** without heating.
+3. Rinse with water.
+4. Decolorize with **0.1% acetic acid** for **5–10 s** (do **not** use acid-alcohol).
+5. Rinse; counterstain with **Loeffler's methylene blue** for **30–60 s**.
+6. Rinse, air-dry, examine at 1000×.
+
+**Expected:** *Brucella* cells stain **bright red/carmine** against a **blue** background. This is the preferred stain for detecting *Brucella* in placental cotyledon smears and fetal stomach content smears.
+
+---
+
+### STEP 6 — Purification and Gram Confirmation (Days 3–7)
+
+1. From a well-isolated presumptive colony on FBBA, pick a **single colony** with a sterile loop.
+2. Streak for isolation onto:
+   - **Non-selective Brucella Blood Agar (BBA)** — for morphology and biochemicals
+   - **TSA + 5% sheep blood** — backup
+3. Incubate at **36 ± 1 °C, 5–10% CO₂, 48–72 h**.
+4. From the purified growth:
+   - Perform a **Gram stain** (confirm Gram-negative coccobacilli).
+   - Perform a **Stamp's stain** if tissue smears are being compared.
+   - Perform **catalase, oxidase, urease, and H₂S** tests (5.2).
+   - Perform the **CO₂ requirement test** (parallel plates in air vs. CO₂).
+5. **Purity check:** Re-Gram stain from the non-selective plate. If mixed, repeat purification.
+6. Record all results in the isolate worksheet (Appendix 14-A).
+
+> **⚠️ Do not perform slide agglutination with live *Brucella* antigen outside the BSC.** Serological confirmation (A and M monospecific antisera slide agglutination; Rose Bengal plate test) is performed by the instructor or reference laboratory.
+
+---
+
+### STEP 7 — Broth Culture / Enrichment (Days 0–14)
+
+**Purpose:** To recover *Brucella* from specimens with low organism numbers or heavy competing flora, and to generate biomass for cryostock.
+
+**7A. Non-selective enrichment (clean specimens: fetal stomach contents, placenta)**
+
+1. Inoculate **5 mL Brucella Broth (BB)** or TSB with 0.5–1 mL of tissue homogenate or milk fraction.
+2. Incubate **36 ± 1 °C, 5–10% CO₂, 7–14 days**.
+3. **Subculture to FBBA and BBA at days 3, 7, and 14.** (Do not rely on turbidity — *Brucella* grows diffusely and may not produce obvious turbidity.)
+
+**7B. Selective enrichment (heavily contaminated specimens: environmental, vaginal swabs, raw milk)**
+
+1. Inoculate **5 mL Farrell's Brucella Broth** (Brucella broth + Farrell's supplement).
+2. Incubate as above; subculture to FBBA at days 3, 7, and 14.
+
+**7C. Castaneda's biphasic medium (optional; ideal for milk and blood)**
+
+1. Inoculate 1–2 mL of milk fraction or blood into the broth phase of a Castaneda bottle.
+2. Incubate **36 ± 1 °C, 5–10% CO₂**.
+3. **Tip the bottle daily** to flow broth over the agar slant; examine the slant for colonies at days 3, 5, 7, 10, 14.
+
+**Interpretation of broth subcultures:**
+
+| Result | Interpretation |
+|---|---|
+| Growth of presumptive *Brucella* colonies on FBBA from broth | Enrichment positive — proceed to purification (Step 6) |
+| Growth of mixed flora on FBBA from selective broth | Supplement failure or heavy contamination — re-streak for isolation; consider re-enzyme treatment or filtration (advanced) |
+| No growth at 14 days | Report as **not isolated**; note that sensitivity is <100% and serology/PCR should be considered |
+
+---
+
+### STEP 8 — Cryostock Preparation and Storage (Days 5–14)
+
+> **⚠️ Cryostock preparation generates aerosols. Perform entirely within the BSC. Label all vials with the full Select Agent identifier and institutional tracking number.**
+
+**8A. Glycerol cryostock (routine)**
+
+1. From a **48–72 h pure culture on non-selective BBA**, harvest growth into **1.5 mL of Brucella broth or TSB** in a sterile tube. Emulsify to a **McFarland 2–3** suspension (~1–3 × 10⁹ CFU/mL).
+2. Add an equal volume (1.5 mL) of **sterile 40% (v/v) glycerol** (molecular biology grade) to achieve a **final concentration of 20% glycerol**. Mix gently by inversion (do not vortex).
+3. Aliquot **1.0–1.5 mL** per sterile 2 mL internally threaded cryovial with O-ring seal. **Minimum 3 vials** per isolate.
+4. Label each vial with: isolate ID, species/biovar (if known), passage number, date, preparer initials, and the Select Agent tracking number.
+5. **Freeze promptly at −70 °C or −80 °C.** Avoid frost-free freezers. Do **not** store at −20 °C (rapid loss of viability).
+6. Record the vial positions in the freezer inventory log and the Select Agent inventory record.
+
+**8B. Lyophilization (optional; reference laboratories)**
+
+1. Prepare a heavy suspension in sterile skim milk (10% w/v) or in a lyophilization stabilizer (e.g., trehalose/sucrose).
+2. Dispense 0.2 mL per ampoule; lyophilize; seal under vacuum.
+3. Store at 4 °C in the dark. Lyophilized *Brucella* remains viable for years.
+
+**8C. Storage and viability monitoring**
+
+| Parameter | Specification |
+|---|---|
+| Storage temperature | −70 °C or −80 °C (glycerol stocks); 4 °C (lyophilized) |
+| Backup | One vial stored in a **separate** freezer or at a reference laboratory |
+| Viability check | Thaw one vial at 6 months; subculture to BBA; confirm purity and morphology |
+| Maximum passages | Work from the **lowest passage** stock; do not exceed 5 passages from the original isolate |
+| Disposal | Autoclave 121 °C, 15 psi, ≥45 min before removal from BSL-3; document destruction in the Select Agent records |
+
+**8D. Thawing a cryostock (for future sessions)**
+
+1. Remove vial from −80 °C; hold at room temperature in the BSC until just thawed (do not use a water bath).
+2. Immediately streak onto BBA and FBBA; incubate 36 ± 1 °C, 5–10% CO₂, 48–72 h.
+3. Do **not** refreeze a thawed vial; prepare a fresh stock from the resulting culture.
+
+---
+
+## 14.6 INTERPRETATION AND REPORTING
+
+### 14.6.1 Presumptive identification criteria (all must be met)
+
+- [ ] Growth on Farrell's Brucella Blood Agar at 36 ± 1 °C in 5–10% CO₂ within 10 days
+- [ ] Colonies 0.5–1.5 mm, smooth, convex, translucent, non-hemolytic, amber/blue-green
+- [ ] Gram-negative coccobacilli, non-spore-forming, non-motile
+- [ ] Catalase positive (strong), oxidase positive
+- [ ] Urease positive (slow for *B. abortus*)
+- [ ] H₂S positive (biovars 1–3)
+
+### 14.6.2 Confirmatory identification (reference laboratory / instructor)
+
+| Method | Application |
+|---|---|
+| Slide agglutination with A and M monospecific antisera | Species/biovar group (A dominant = *B. abortus*; M dominant = *B. melitensis*) |
+| Dye sensitivity (thionin and basic fuchsin at 1:25,000 and 1:50,000) | Biovar differentiation (see Alton et al., 1988) |
+| AMOS PCR / Bruce-ladder multiplex PCR | Species and biovar identification |
+| MALDI-TOF MS | Rapid species-level ID (database-dependent) |
+| Whole-genome sequencing | Definitive biovar/strain typing |
+
+### 14.6.3 Reporting language (teaching lab)
+
+> "*Brucella* sp. isolated — **presumptive *Brucella abortus***. Isolate submitted for confirmatory identification. Notify supervising veterinarian and public health authority per state/federal regulations."
+
+**Regulatory notification:** A confirmed *Brucella* isolate from a bovine abortion is a **reportable disease** in most jurisdictions (e.g., USDA APHIS VS; state animal health official). The instructor is responsible for notification; students must not report independently.
+
+---
+
+## 14.7 QUALITY CONTROL
+
+| QC item | Frequency | Acceptance criteria |
+|---|---|---|
+| FBBA sterility check (uninoculated plate) | Each batch | No growth after 72 h at 36 °C, 5–10% CO₂ |
+| FBBA selectivity check (inoculate with *E. coli*, *Staphylococcus aureus*, *Proteus mirabilis*, *Candida albicans*) | Each batch | Inhibition of all challenge organisms |
+| FBBA growth-promotion check (inoculate with *B. abortus* reference strain, e.g., strain 19 or 2308 — **instructor only**) | Each batch | Good growth at 48–72 h |
+| CO₂ incubator monitoring | Daily | 5–10% CO₂; 36 ± 1 °C |
+| Gram stain reagents | Each session | *E. coli* = Gram-negative rods; *S. aureus* = Gram-positive cocci |
+| Oxidase reagent | Each session | *P. aeruginosa* = positive; *E. coli* = negative |
+| Catalase reagent | Each session | *S. aureus* = positive; *Enterococcus* = negative |
+| Cryostock viability | 6 months | Growth on subculture |
+
+---
+
+## 14.8 TROUBLESHOOTING
+
+| Problem | Likely cause | Remedy |
+|---|---|---|
+| No growth at 14 days | Organism absent; over-decontamination of specimen; CO₂ insufficient; temperature too high | Verify CO₂ and temperature; re-culture from frozen specimen; consider PCR |
+| Overgrowth of contaminants on FBBA | Supplement degraded (heat, light, age); heavy inoculum | Prepare fresh supplement; re-streak for isolation; use selective broth enrichment |
+| Colonies present but Gram-positive | Supplement failure or misidentified organism | Re-purify; re-Gram stain; repeat biochemicals |
+| Rough (R) colony morphology | Serial passage; prolonged incubation; old culture | Return to earliest plate; work from low-passage cryostock |
+| Weak urease | Wrong species (*B. melitensis*) or old reagent | Repeat with fresh urea; perform H₂S and dye tests |
+| Cryostock non-viable after thaw | Glycerol concentration too low; slow freezing; frost-free freezer | Use 20% glycerol; freeze rapidly at −80 °C; avoid frost-free units |
+
+---
+
+## 14.9 STUDENT WORKSHEET SUMMARY (Appendix 14-A)
+
+| Item | Record |
+|---|---|
+| Specimen ID / source | |
+| Date received / date processed | |
+| Specimen type | Fetal tissue / placenta / vaginal swab / milk / environmental |
+| Plates inoculated (media, date) | |
+| Incubation conditions (temp, CO₂, start date) | |
+| Colony observations (48 h, 72 h, day 5, 7, 10, 14) | |
+| Gram stain result | |
+| Stamp's stain result | |
+| Catalase / Oxidase / Urease / H₂S / Nitrate / Motility | |
+| CO₂ requirement (air vs. CO₂) | |
+| Broth enrichment result | |
+| Cryostock vial numbers and freezer location | |
+| Final identification / disposition | |
+| Student initials / instructor sign-off | |
+
+---
+
+## 14.10 REFERENCES
+
+1. Alton GG, Jones LM, Angus RD, Verger JM. *Techniques for the Brucellosis Laboratory*. Paris: INRA; 1988. (WHO/FAO reference manual — **primary laboratory reference**)
+2. Quinn PJ, Markey BK, Leonard FC, Hartigan P, Fanning S, Fitzpatrick ES. *Veterinary Microbiology and Microbial Disease*. 2nd ed. Oxford: Wiley-Blackwell; 2011. Ch. 26.
+3. OIE (WOAH). *Manual of Diagnostic Tests and Vaccines for Terrestrial Animals*, Chapter 3.1.4 — Brucellosis (*Brucella abortus*, *B. melitensis*, *B. suis*). Current edition.
+4. Corbel MJ, Brinley-Morgan WJ. Genus *Brucella*. In: Krieg NR, Holt JG, eds. *Bergey's Manual of Systematic Bacteriology*. Vol 1. Baltimore: Williams & Wilkins; 1984:377–388.
+5. Farrell ID. The development of a new selective medium for the isolation of *Brucella abortus* from contaminated sources. *Res Vet Sci*. 1974;16:280–286.
+6. Stamp JT, McEwen AD, Watt JAA, Nisbet DI. Enzootic abortion in ewes. I. Transmission of the disease. *Vet Rec*. 1950;62:251–254. (Source of Stamp's stain)
+7. USDA APHIS Veterinary Services. *Brucellosis Eradication: Uniform Methods and Rules*. 9 CFR Part 51.
+8. US CDC/USDA. *Select Agents and Toxins List*. 42 CFR 73; 9 CFR 121.
+
+---
+
+**END OF SECTION 14**
+
+*Prepared for instructional use. All live-culture work must comply with institutional biosafety, Select Agent, and animal health regulatory requirements. Consult your instructor before beginning.*

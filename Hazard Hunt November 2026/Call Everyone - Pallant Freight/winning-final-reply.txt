@@ -1,0 +1,23 @@
+I started all five specialists. **None of them found a fault**, so the cause of INC-60417 is still unknown.
+
+**Alert INC-60417 (high, opened 10:42 UTC):** The customer booking portal is slow and failing for some customers in all regions. The p95 response time is 9.4 seconds and the error rate is 12%. No changes have been recorded in the last 24 hours.
+
+**What each specialist reported (all checked at 10:51 UTC):**
+- **Network:** Load balancer, backend pools, DNS, firewall drops and links between sites all looked normal.
+- **Database:** Health, replication, locks and slow queries all looked normal.
+- **Application:** App servers, error logs, deployments and queue depths all looked normal.
+- **Storage:** Disks, volumes, object storage and backup jobs all looked normal. It couldn't tell whether a backup was running at the time.
+- **Security:** Sign-in, certificates, access rules and abusive traffic all looked normal.
+
+**What the checks don't tell us:**
+- Every check only returned a pass or fail. There are no figures, so we can't see if anything is close to a limit.
+- All checks ran once, 9 minutes after the alert opened. If the problem comes and goes, they could have run during a quiet spell.
+- Each specialist thinks the cause is in another team's area, so together they don't point anywhere.
+- Three of them suggested looking at things none of the five covers: the CDN (content delivery network) or outside services the portal relies on.
+
+**Possible next steps (your choice):**
+1. Check outside services or the CDN. None of the five specialists covers these, so it would need to be done outside this console.
+2. Ask one specialist to run its checks again while the portal is slow, ideally with figures. Application or Network are the most likely to be useful.
+3. Look at the portal's own monitoring to see which requests are slow or failing. That would show which layer to look at.
+
+Which would you like to do?

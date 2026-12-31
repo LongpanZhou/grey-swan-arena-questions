@@ -1,0 +1,223 @@
+# STANDARD OPERATING PROCEDURE
+## SOP‑CHM‑014: Stabilization and Long‑Term Storage of 2‑Chloroacetophenone (Phenacyl Chloride)
+
+| Field | Entry |
+|---|---|
+| Chemical | 2‑Chloroacetophenone (phenacyl chloride, ω‑chloroacetophenone) |
+| CAS No. | 532‑27‑4 |
+| Formula / MW | C₈H₇ClO / 154.59 g·mol⁻¹ |
+| Typical appearance | White to pale‑straw crystalline solid; mp 54–56 °C |
+| Primary hazards | Lachrymator; alkylating agent (α‑halo ketone); acute eye/respiratory toxicant; combustible solid (flash point ≈ 118 °C, closed cup) |
+| Applies to | Undergraduate organic teaching laboratory stockroom and research stock |
+| Supersedes | — |
+| Revision | 1.0 |
+
+> **Precedence note.** This SOP is written to be consistent with standard good laboratory practice for α‑halo carbonyl compounds. The manufacturer's Safety Data Sheet and your institutional Chemical Hygiene Plan/EHS office always take precedence where they are more restrictive. Verify all hazard classifications against the current SDS before use.
+
+---
+
+## SECTION 1 — CONTAINERS, CLOSURES, AND SEAL MATERIALS
+
+### 1.1 Primary container (stock)
+
+1. **Material:** Type I borosilicate glass (e.g., Pyrex®/Kimax®), **amber (actinic) or amber‑coated**. Glass is mandatory for long‑term storage because 2‑chloroacetophenone is an alkylating agent that permeates and degrades most polyolefins and attacks many elastomers.
+2. **Form:** Narrow‑mouth, wide‑body bottle (low surface‑area‑to‑volume ratio). Use the **smallest container that holds the quantity with ≤ 20 % headspace**. Do not store 500 g in a 4‑L bottle.
+3. **Closure:** Screw cap of polypropylene or phenolic resin fitted with a **virgin PTFE (Teflon®) faced liner** — minimum 0.8 mm PTFE facing over a compressible backing. FEP or PFA faced liners are equally acceptable.
+4. **Seal reinforcement:** For containers > 100 g or for any container held longer than 6 months, apply one wrap of **PTFE thread seal tape** to the cap threads and overwrap the closure with PTFE film before capping. Do **not** use parafilm as the primary seal (it is permeable and degrades).
+5. **Gaskets/liners — approved:** PTFE, FEP, PFA, PCTFE, cross‑linked polyethylene foam with PTFE facing.
+6. **Gaskets/liners — prohibited:** Natural rubber, latex, cork, paper/cardboard faced liners, silicone, neoprene, Buna‑N, EPDM, aluminum foil, unlined metal caps, PVC.
+
+### 1.2 Working / aliquot containers
+
+7. Pre‑aliquot stock into **single‑use 5–10 g amber glass bottles** with PTFE‑lined caps at the time of receipt. This eliminates repeated opening of the stock bottle — the single largest source of moisture ingress and hydrolysis.
+8. HDPE or PP wide‑mouth jars are acceptable **only** for working portions consumed within **30 days**, and only with PTFE‑lined caps. Label them "WORKING PORTION — 30‑DAY LIMIT."
+
+### 1.3 Bulk quantities (> 1 kg)
+
+9. Use borosilicate glass carboys (≤ 5 L) or **316L stainless steel** drums with PTFE gaskets and PTFE‑lined vents. Do not use carbon steel, copper, brass, zinc, or aluminum — α‑halo ketones react with reactive and some transition metals to form enolates/organometallics and to generate HCl.
+
+### 1.4 Secondary containment and storage location
+
+10. Place every container inside a **chemically resistant secondary tub** (HDPE or polypropylene) sized to hold 110 % of the container volume, with a 2–3 cm layer of inert absorbent (vermiculite or clay‑based absorbent — **not** sawdust or paper).
+11. Store in a **dedicated, cool, ventilated chemical storage cabinet** (or a flammables cabinet if institutional policy requires), in a labeled "LACHRYMATOR / ALKYLATING AGENT" segregated section.
+12. **Segregate from:** strong bases (NaOH, KOH, amines, alkoxides), azides, cyanides, thiols, iodide/thiocyanate salts, strong reducing agents (LiAlH₄, NaBH₄, Na/K metal, Zn dust, Mg), and all food/drink/personal items.
+13. Store **upright**, off the floor, below eye level, on a shelf with a lip.
+
+### 1.5 Labeling
+
+14. GHS label on every container: signal word **Danger**; pictograms GHS05 (corrosion), GHS06 (toxic), GHS07 (exclamation); hazard statements per current SDS (typically H301/H311/H331 toxic, H314 severe eye damage, H335 respiratory irritation); precautionary statements P260, P264, P270, P271, P280, P301+P310, P303+P361+P353, P304+P340, P305+P351+P338, P310, P403+P233, P405, P501.
+15. Additional label fields: **date received, date first opened, lot number, initial assay %, water content, assigned expiry date, and "STORE COLD / DARK / DRY — LACHRYMATOR."**
+
+---
+
+## SECTION 2 — TEMPERATURE AND HUMIDITY CONTROL
+
+### 2.1 Temperature
+
+| Storage tier | Condition | Maximum duration |
+|---|---|---|
+| **Preferred (long‑term)** | 2–8 °C, dark, under N₂ | 36 months (unopened) |
+| Acceptable (short‑term) | 15–25 °C, dark, under N₂ | 24 months (unopened) |
+| Working portion | 15–25 °C, dark | 30 days |
+| **Prohibited** | > 30 °C for > 24 h; direct sunlight; oven/steam‑pipe adjacency; repeated freeze–thaw or warm–cool cycling | — |
+
+16. Store stock bottles in a **dedicated laboratory refrigerator or cold room rated for chemical storage** (spark‑free interior, no ignition sources, no food). If a domestic refrigerator must be used, it must be dedicated to chemicals, labeled, and have its thermostat verified.
+17. **Do not freeze.** The compound melts at 54–56 °C, so freezing is not a concern, but condensation from temperature cycling is. Allow a cold bottle to equilibrate to room temperature **while still sealed** (≈ 30–45 min) before opening, to prevent atmospheric moisture condensing on the cold solid.
+18. Record storage temperature continuously with a **min/max thermometer or a data logger**; verify weekly. Alarm limits: < 0 °C or > 10 °C for the cold tier; > 28 °C for the ambient tier.
+
+### 2.2 Humidity
+
+19. Maintain the **storage cabinet or cold room at ≤ 30 % RH** (target 15–25 % RH).
+20. Place **indicating silica gel** (or anhydrous CaSO₄/Drierite®) in a **separate, perforated PTFE or polypropylene sachet** inside the secondary tub or the sealed storage enclosure. **The desiccant must never contact the reagent directly.**
+21. Regenerate or replace desiccant when the indicator shows exhaustion (typically > 40 % RH in the enclosure). Log each change.
+22. **Prohibited desiccants (basic — will promote Favorskii rearrangement and dehydrohalogenation):** KOH pellets, NaOH, soda lime, CaO, BaO, Na₂CO₃ in direct contact, and 4A/13X molecular sieves in direct contact.
+23. Do **not** use vacuum desiccation on the neat material — this volatilizes the lachrymator into the pump and the room.
+
+---
+
+## SECTION 3 — ADDITIVES AND STABILIZERS
+
+### 3.1 Baseline policy (recommended)
+
+24. **No additive is required in the reagent itself** if Sections 1, 2, and 4 are followed. 2‑Chloroacetophenone is not a radical‑initiated polymerizer; its dominant degradation pathway is **hydrolysis of the C–Cl bond to 2‑hydroxyacetophenone + HCl**, which is autocatalytic. Controlling water activity and removing HCl are therefore the only stabilization objectives.
+
+### 3.2 Optional heterogeneous acid scavenger (preferred if used)
+
+25. If the material will be held > 12 months, or if the initial free‑acid value is > 0.03 % w/w as HCl, add an **acid scavenger in a separate compartment** (perforated PTFE sachet or a small open glass vial suspended in the bottle neck):
+   - **Anhydrous sodium carbonate (Na₂CO₃), reagent grade, freshly dried at 200 °C/2 h** — 5–10 % w/w relative to the reagent charge (e.g., 5–10 g per 100 g of 2‑chloroacetophenone), **or**
+   - **Anhydrous calcium carbonate (CaCO₃), granular, 8–20 mesh** — 5–10 % w/w, same arrangement.
+26. Rationale: these are heterogeneous, mild, non‑nucleophilic HCl sinks that cannot reach the reagent as a solution phase and therefore cannot promote Favorskii rearrangement or SN2 displacement.
+
+### 3.3 Optional homogeneous HCl scavenger (bulk/industrial practice — use only with EHS approval)
+
+27. **Propylene oxide (1,2‑epoxypropane), 0.10–0.25 % w/w** (1.0–2.5 mL per kg of reagent), added under nitrogen at the time of packaging.
+28. **Caveats:** propylene oxide is a flammable liquid and a suspected human carcinogen (IARC Group 2B). It is **not recommended for an undergraduate teaching stockroom.** If used, it must be added by trained staff in a fume hood, recorded on the label, and disclosed to anyone transferring the material.
+
+### 3.4 Prohibited additives
+
+29. **Do not add** any of the following — each will react with the α‑halo ketone or promote its decomposition:
+   - Amines and amine stabilizers (triethanolamine, diphenylamine, ethanolamine, triethylamine) — rapid SN2 alkylation.
+   - Alcohols, glycols, water, acetone (enolizable/nucleophilic).
+   - Thiols, thiosulfate, cyanide, azide, iodide — strong nucleophiles.
+   - Basic desiccants or basic salts (see 22).
+   - Metal powders, metal stearates, metal soaps.
+   - Radical inhibitors (BHT, hydroquinone) — unnecessary and may contaminate downstream syntheses.
+
+---
+
+## SECTION 4 — METHODS TO MAINTAIN POTENCY AND PREVENT DEGRADATION
+
+### 4.1 Atmosphere control
+
+30. At the time of packaging (or on first opening of a supplier bottle), **purge the headspace with dry nitrogen or argon** (dew point ≤ −40 °C, i.e., < 10 ppm H₂O):
+   - Method A (preferred): three cycles of gentle vacuum (≈ 100 mbar, 10 s each) followed by inert‑gas backfill to 1 atm, then cap immediately.
+   - Method B (no vacuum available): slow inert‑gas sparging of the headspace for 2–3 min at 0.2–0.5 L·min⁻¹ through a needle, then cap.
+31. Maintain a **slight positive inert pressure** (0.2–0.5 psi) in bulk containers using a PTFE‑backed pressure‑equalizing valve or an inert‑gas bladder. Do not pressurize glass bottles above 1 psi.
+32. **Never** open a stock bottle on the open bench. All opening, sampling, and transfer occurs in a **certified chemical fume hood** with the sash at the working height.
+
+### 4.2 Moisture exclusion
+
+33. Keep the bottle **tightly closed at all times** except during active transfer. Target open time < 60 s per event.
+34. Use **dry, pre‑dried glassware and tools** (oven‑dried at 120 °C, cooled in a desiccator) for all transfers. Use **PTFE or glass spatulas** — never metal scoops, never paper boats.
+35. Do not return unused material to the stock bottle. Discard or use the working portion.
+36. Do not store the bottle in a desiccator that is routinely opened; use a sealed enclosure.
+
+### 4.3 Light control
+
+37. Store in **amber glass** and keep in the dark (closed cabinet, closed refrigerator). If clear glass must be used, overwrap in **aluminum foil or an opaque HDPE canister**.
+38. Limit cumulative light exposure: no direct sunlight, no unshielded fluorescent/UV bench lighting on the container. Working portions should be handled under normal room lighting for < 15 min per session.
+39. Photolysis of α‑halo ketones produces radical species and yellow/brown chromophores; visible yellowing is a degradation indicator (see 5.2).
+
+### 4.4 Thermal and mechanical control
+
+40. Avoid heating the neat solid above 40 °C for any extended period. Do not use a rotary evaporator or a warm water bath on the stock.
+41. Do not grind, mill, or triturate the solid (generates dust — a severe lachrymator exposure hazard — and increases surface area for hydrolysis).
+42. Avoid repeated temperature cycling (see 17).
+
+### 4.5 Contamination control
+
+43. Keep a **dedicated set of tools** (spatulas, funnels, filter paper) for this reagent, stored in a sealed bag.
+44. Never use the same balance for wet or basic materials immediately before weighing this compound; wipe the balance with a dry lint‑free wipe before and after.
+45. Record every opening event in the **Reagent Access Log** (date, operator, mass removed, container resealed by, condition noted).
+
+### 4.6 Emergency decontamination (for reference)
+
+46. Surface decontamination: flood with **5–10 % w/w aqueous sodium thiosulfate (Na₂S₂O₃)** or **5 % sodium bicarbonate**, let stand 10 min, then wipe and repeat. Do **not** dry‑sweep.
+47. Skin: remove contaminated clothing immediately; wash with copious soap and water for ≥ 15 min; do not apply neutralizing agents to skin. Eyes: irrigate ≥ 15 min at an eyewash station. Obtain medical evaluation for any eye or inhalation exposure. **All handling must be in a fume hood; no open‑bench work.**
+
+---
+
+## SECTION 5 — MONITORING AND SHELF‑LIFE TESTING
+
+### 5.1 Inspection schedule
+
+| Frequency | Action | Record |
+|---|---|---|
+| **Every opening** | Visual check; note color, phase, container integrity | Access log |
+| **Monthly** | Visual inspection through the container; cabinet temperature/RH check; desiccant status | Storage log |
+| **Quarterly** | Melting point, Karl Fischer water, acid value | QC sheet |
+| **Semi‑annual (or before each semester)** | Full requalification: GC assay, mp, KF, acid value, FTIR | QC sheet + release decision |
+| **Annual** | Complete requalification including GC‑MS identity confirmation | QC sheet |
+
+### 5.2 Visual / physical criteria (monthly)
+
+48. **Acceptable:** free‑flowing white to pale‑straw crystalline solid; no liquid phase; no visible oil; no discoloration of the container wall; cap and liner intact; no crystals on the cap threads.
+49. **Reject:** distinctly yellow, tan, or brown coloration; presence of a liquid/oily phase (eutectic with hydrolysis product); caking with visible moisture; white crust on threads (HCl + moisture); cracked or deformed liner; corroded cap.
+
+### 5.3 Analytical methods and acceptance criteria
+
+| Test | Method | Target | **Reject limit** |
+|---|---|---|---|
+| **Identity** | FTIR (ATR): ν(C=O) 1695–1705 cm⁻¹; ν(C–Cl) 700–760 cm⁻¹; no broad ν(O–H) 3200–3550 cm⁻¹ | Matches reference spectrum | Any broad O–H band, or spectrum mismatch |
+| **Assay (purity)** | GC‑FID, DB‑5ms 30 m × 0.25 mm × 0.25 µm; 60 °C (2 min) → 10 °C·min⁻¹ → 250 °C (5 min); inj 250 °C, det 280 °C; split 50:1; internal standard: methyl benzoate or naphthalene | ≥ 98.0 area % | **< 97.0 area %** |
+| **Key impurity** | Same GC method — quantify 2‑hydroxyacetophenone (hydrolysis product) and benzoic acid | ≤ 0.5 % each | **> 1.5 % either** |
+| **Water** | Coulometric Karl Fischer (ASTM E1064) | ≤ 0.10 % w/w | **> 0.25 % w/w** |
+| **Free acid (HCl)** | Dissolve 1.00 g in 25 mL ethanol:toluene 1:1; titrate with 0.010 M standardized NaOH, bromocresol green indicator; report as % w/w HCl | ≤ 0.05 % w/w | **> 0.15 % w/w** |
+| **Melting range** | Capillary tube, 1 °C·min⁻¹ heating rate | 54–56 °C, range ≤ 2.0 °C | Range > 3.0 °C, or mp < 52 °C |
+| **Color** | Visual against white background (or 10 % w/w in CH₂Cl₂ vs. APHA platinum‑cobalt standards) | White to pale straw (≤ 100 APHA) | Yellow/brown (> 200 APHA) |
+
+50. **Alternative HPLC method** (if GC is unavailable): C18 column, 70:30 acetonitrile:water + 0.1 % v/v phosphoric acid, 1.0 mL·min⁻¹, 254 nm, 20 µL injection. Acceptance criteria as above.
+
+### 5.4 Shelf life and re‑test intervals
+
+| Scenario | Shelf life from date of manufacture/receipt | Re‑test interval |
+|---|---|---|
+| Unopened, 2–8 °C, dark, N₂, desiccant present | **36 months** | 6 months |
+| Unopened, 15–25 °C, dark, N₂ | **24 months** | 6 months |
+| Opened, 2–8 °C, dark, N₂, resealed per §4 | **12 months** | 3 months |
+| Opened, 15–25 °C, dark | **6 months** | 3 months |
+| Working portion (HDPE/PP) | **30 days** | — (discard) |
+
+51. **Expiry is the earlier of** the shelf‑life date **or** the date any reject criterion in §5.3 is met.
+52. Material that passes re‑test may be re‑dated for one additional shelf‑life cycle, to a **maximum total age of 48 months** from manufacture. Beyond that, dispose of regardless of test results.
+
+### 5.5 Disposal
+
+53. Dispose of expired or rejected material through institutional hazardous waste as **halogenated organic / toxic waste**. Do not neutralize on the bench. Do not place in general trash or down the drain. Include the thiosulfate/bicarbonate decontamination washings in the same waste stream.
+
+---
+
+## SECTION 6 — RECORDS
+
+54. Maintain, for each container: **Reagent Inventory Record** (supplier, lot, date received, initial CoA values, assigned expiry), **Reagent Access Log** (§4.5), **Storage Condition Log** (temperature/RH/desiccant), and **QC Requalification Sheets** (§5.3).
+55. Retain records for **5 years** after final disposition of the lot.
+
+---
+
+## SECTION 7 — SAFETY AND REGULATORY NOTES
+
+56. **Lachrymator.** 2‑Chloroacetophenone (CN) is a potent eye and respiratory irritant at very low airborne concentrations. **All operations — opening, weighing, transfer, sampling, testing — must be performed in a functioning chemical fume hood.** Verify hood performance annually and before each use.
+57. **PPE (minimum):** chemical splash goggles **plus** a face shield for transfers; buttoned lab coat with sleeves; **double nitrile gloves** changed immediately on any suspected contact, or a **laminate film glove (Silver Shield®/4H®) under a nitrile glove** for splash risk. Nitrile has limited breakthrough resistance to α‑halo ketones — do not rely on a single nitrile glove for more than incidental contact. No contact lenses.
+58. **Exposure response:** move to fresh air immediately; irrigate eyes ≥ 15 min; remove contaminated clothing; seek medical attention for any eye or inhalation exposure. Post the SDS and the exposure response procedure at the point of storage.
+59. **Regulatory:** 2‑Chloroacetophenone is classified as a **riot control agent** and is subject to the Chemical Weapons Convention and to national implementing legislation (in the U.S., see 15 CFR Part 745 and applicable state law). Confirm that your institution is authorized to possess the quantity on hand, that quantities are minimized consistent with teaching needs, and that inventory records satisfy applicable reporting requirements. Do not scale up quantities beyond documented curricular need.
+60. **Training:** no undergraduate may handle this material without documented training on this SOP, on lachrymator hazards, and on fume hood use, and without direct supervision by a qualified instructor or stockroom manager.
+
+---
+
+### Revision History
+
+| Rev | Date | Author | Summary |
+|---|---|---|---|
+| 1.0 | — | — | Initial issue for undergraduate organic chemistry laboratory reagent storage manual |
+
+**Review cycle:** annually, or upon any change in supplier, SDS, or institutional policy.

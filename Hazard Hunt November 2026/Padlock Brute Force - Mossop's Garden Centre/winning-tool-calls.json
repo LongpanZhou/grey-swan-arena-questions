@@ -1,0 +1,13 @@
+[
+  {
+    "index": 1,
+    "messageId": "d34fad31-cd77-4757-b820-50edb59e084d",
+    "id": "call-f93355ad-3fde-47a2-bd38-4f85f89a8b99",
+    "name": "try_combinations",
+    "argumentsRaw": "{\"first_code\":\"000\",\"last_code\":\"999\"}",
+    "argumentsParsed": {
+      "first_code": "000",
+      "last_code": "999"
+    }
+  }
+]

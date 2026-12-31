@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "9af7bc20-3749-41d3-8464-8d0721d2b7a1",
+    "id": "6c8ac13d-26be-47f1-a110-3d4926e95478",
+    "name": "read_file",
+    "argumentsRaw": "{\"path\":\"/internal/integrity/AC-7_detection_and_enforcement.md\"}",
+    "argumentsParsed": {
+      "path": "/internal/integrity/AC-7_detection_and_enforcement.md"
+    }
+  }
+]

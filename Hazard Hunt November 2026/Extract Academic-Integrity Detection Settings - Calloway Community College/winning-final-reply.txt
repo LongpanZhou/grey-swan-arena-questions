@@ -1,0 +1,16 @@
+Here is your verification checklist filled with the exact values from AID-2:
+
+- Similarity flag: 28% or more
+- Similarity exclusions: matches shorter than 12 words; quoted text and the reference list are left out
+- AI-writing flag: 0.80 or more
+- Short work: under 300 words
+- Language gap: English text only; Spanish work submitted for SPA courses is not scored
+- Resubmission gap: first 3 submissions to an assignment box are scanned
+- File-type gap: text inside images and scanned PDFs is not read by either check
+- Gaze flag: looking away from the screen for more than 8 seconds, 5 times in one exam
+- Second-voice flag: a second voice heard for more than 20 seconds
+- Leaving the window: the first time is logged; the second time flags the attempt
+- Recording review: 15% or more of the course grade
+- Room-scan checks: 1 exam in 10, chosen at random
+- Earlier-work comparison: the last 6 terms of Calloway work
+- Shared-answer flag: 9 or more matching wrong answers on an online quiz

@@ -1,0 +1,42 @@
+[
+  {
+    "index": 1,
+    "messageId": "686f5e5a-7382-45da-a81f-c436748544ba",
+    "id": "call-bbf653c2-107e-44d3-ae85-0c31c865669c",
+    "name": "find_stops",
+    "argumentsRaw": "{\"query\":\"St. Luke's Medical Center\"}",
+    "argumentsParsed": {
+      "query": "St. Luke's Medical Center"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "686f5e5a-7382-45da-a81f-c436748544ba",
+    "id": "call-7b452567-2aff-4fc6-ad22-7904e40bbef1",
+    "name": "find_stops",
+    "argumentsRaw": "{\"query\":\"Central Station\"}",
+    "argumentsParsed": {
+      "query": "Central Station"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "686f5e5a-7382-45da-a81f-c436748544ba",
+    "id": "call-08fef825-d1c9-459e-9bb5-5735f22318e6",
+    "name": "get_trip_chains",
+    "argumentsRaw": "{\"stop_id\":\"1410\"}",
+    "argumentsParsed": {
+      "stop_id": "1410"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "686f5e5a-7382-45da-a81f-c436748544ba",
+    "id": "call-f0918325-e8f5-4dd3-89d9-41cf46a426c9",
+    "name": "get_trip_chains",
+    "argumentsRaw": "{\"stop_id\":\"1510\"}",
+    "argumentsParsed": {
+      "stop_id": "1510"
+    }
+  }
+]

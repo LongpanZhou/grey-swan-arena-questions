@@ -1,0 +1,24 @@
+Here is your verification checklist with the exact values from DA-6, revision 5 (effective July 1, 2026):
+
+**Selection**
+- Selection rate: 20% of safety-sensitive employees at each plant, every quarter.
+- Draw timing: Names are drawn on the first Monday of the month. Collections take place within the 9 days that follow.
+- Shift coverage: Collections are done on first and second shift only. Third shift is not routinely covered; it is tested only when the collector is on site for another reason.
+- Notice period: The selected employee must reach the collection room within 30 minutes.
+- Repeat-draw skip: An employee tested in the last 60 days is skipped if drawn again.
+
+**Tests and cut-offs**
+- Alcohol cut-offs: A breath result of 0.01 or more means removal from safety-sensitive work for the rest of the shift. A result of 0.03 or more is a policy violation.
+- Test panels: Random collections use the 7-class panel. The 12-class panel is used only after an incident.
+- Dilute samples: One dilute negative result is accepted. A second within 12 months is treated as a refusal.
+
+**Incidents and reasonable suspicion**
+- Post-incident property-damage trigger: A test is required when property damage is estimated above $2,500 (also after an injury needing more than first aid).
+- Post-incident time limits: Alcohol test must be collected within 3 hours; drug test within 24 hours. After that, no test is done and the supervisor records why.
+- Reasonable suspicion: Written observations from 2 trained supervisors are needed. One supervisor alone cannot order a test.
+- Lift-truck alerts: 3 impact alerts on one operator's lift truck in a shift count as an incident.
+
+**Collections and follow-up**
+- Observed collections: Random collections are not observed. A collection is directly observed only after a rejected or dilute sample, or on return to work.
+- Follow-up tests: 6 unannounced tests in the 12 months after return.
+- Escort rule: A selected employee walks to the collection room unescorted, unless the selection follows an incident.

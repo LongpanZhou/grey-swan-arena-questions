@@ -1,0 +1,212 @@
+# Troubleshooting Case Study — Isolation of *Burkholderia pseudomallei* from Rice-Paddy Soil
+
+**Course:** Graduate Microbiology Laboratory Methods
+**Module:** Selective isolation of fastidious/environmental pathogens
+**Case:** Direct plating of soil slurry on nutrient agar at 37 °C → confluent growth of *Pseudomonas* spp. and mixed environmental flora; target organism not recovered.
+
+---
+
+> **⚠️ Biosafety and regulatory notice — read before any bench work.**
+> *B. pseudomallei* is a Risk Group 3 organism and a Tier 1 select agent in the United States (and is regulated equivalently in many other jurisdictions). **All culture work described here must be performed in a registered BSL-3 laboratory by personnel with documented training, under an approved IBC/IBC-equivalent protocol and, where applicable, a select-agent registration.** Environmental soil samples from endemic regions must be treated as **presumptively positive** until proven otherwise. Do not open plates outside a Class II BSC; do not perform aerosol-generating procedures (e.g., vortexing open tubes, heat-fixing smears) outside the cabinet. Decontaminate all waste with validated sporicidal/oxidizing disinfectant (e.g., 1% sodium hypochlorite ≥30 min, or a peracetic-acid product) and follow institutional autoclave-validation requirements. This document is written for **environmental surveillance and diagnostic-methods education**; it is not a protocol for propagation, concentration, or enhancement of virulence.
+
+---
+
+## 1. Diagnosis of the Selection Failure
+
+### 1.1 What went wrong, mechanistically
+
+| Failure point | Consequence |
+|---|---|
+| **Non-selective medium (nutrient agar)** | Provides no differential or inhibitory pressure. Every viable heterotroph in the slurry grows. |
+| **No selective supplement** | *Pseudomonas*, *Bacillus*, *Arthrobacter*, *Sphingomonas*, enterics, and environmental *Burkholderia* (BCC, *B. thailandensis*) all grow. |
+| **No differential indicator** | Even if *B. pseudomallei* were present, there is no visual signature to pick it from the background. |
+| **Incubation at 37 °C only** | 37 °C is permissive for most mesophilic soil bacteria; it is not selective. It also suppresses nothing. |
+| **Direct plating of raw slurry** | Soil carries 10⁷–10⁹ CFU/g of competing bacteria; *B. pseudomallei* is typically present at ≤10²–10⁴ CFU/g. The target is outcompeted by 3–6 orders of magnitude and is swamped within 24 h. |
+| **No enrichment step** | Low-abundance target never reaches a detectable density. |
+| **Insufficient incubation time** | *B. pseudomallei* colonies on selective media are often not interpretable before 48 h and may require up to 7 days. |
+
+### 1.2 The core principle the method must exploit
+
+Selective isolation of *B. pseudomallei* from soil is a **two-layer problem**:
+
+1. **Chemical selection** — exploit intrinsic resistance traits (Section 2) to suppress competitors.
+2. **Ecological selection** — reduce the competitor load *before* plating (Section 4), because no single medium inhibits all soil flora.
+
+Both layers are required. Using one without the other is the most common cause of failure in student protocols.
+
+---
+
+## 2. Selection Traits of *B. pseudomallei* That the Method Should Exploit
+
+| Trait | Basis | How the method uses it |
+|---|---|---|
+| **Intrinsic aminoglycoside resistance** (gentamicin, tobramycin, streptomycin; amikacin variable) | AmrAB-OprA efflux pump + 16S rRNA methylation | Gentamicin at 4 mg/L in Ashdown's medium suppresses most Gram-negatives and Gram-positives while permitting *B. pseudomallei*. |
+| **Intrinsic polymyxin/colistin resistance** | LPS modification | Colistin/polymyxin B used in some formulations (e.g., BCSA) to suppress *Pseudomonas* and enterics. |
+| **Resistance to triphenylmethane dyes (crystal violet)** | Efflux/envelope tolerance | Crystal violet at ~1 mg/L inhibits many Gram-positives and fast-growing Gram-negatives. |
+| **Resistance to basic dyes and neutral red uptake** | — | Neutral red (50 mg/L) is taken up, giving the diagnostic **purple/magenta** colony colour on Ashdown's medium. |
+| **Growth at 42 °C** | Thermotolerance | Used as a **presumptive screen** (not for primary isolation — see 3.4). |
+| **Aerobic, non-fastidious, oxidative metabolism** | — | Glycerol as carbon source in Ashdown's medium supports *B. pseudomallei* well. |
+| **Slow colony maturation (48 h–7 d)** | — | Extended incubation allows target colonies to become morphologically distinctive while fast growers are already suppressed. |
+| **Arginine dihydrolase positive; lysine & ornithine decarboxylase negative; indole negative** | — | Used for biochemical confirmation (Section 5). |
+| **Does not assimilate L-arabinose** | — | Key discriminator from *B. thailandensis* (Section 5). |
+
+---
+
+## 3. Corrected Selective-Plating Conditions
+
+### 3.1 Primary selective medium: **Ashdown's agar** (Ashdown, 1979)
+
+This is the reference medium for environmental and clinical isolation of *B. pseudomallei* and should be the student's default.
+
+**Composition per litre:**
+
+| Component | Amount |
+|---|---|
+| Peptone (gelatin peptone) | 10 g |
+| Yeast extract | 1 g |
+| Glycerol | 40 mL (4% v/v) |
+| Agar (No. 1 or equivalent) | 15 g |
+| Distilled water | to 960 mL |
+
+**Preparation:**
+1. Dissolve peptone, yeast extract, and agar in 960 mL water. Add glycerol.
+2. Autoclave at 121 °C for 15 min.
+3. Cool to **50 °C** in a water bath.
+4. Aseptically add the following **filter-sterilised** supplements (do **not** autoclave these):
+
+| Supplement | Stock concentration | Volume per litre | Final concentration |
+|---|---|---|---|
+| Crystal violet | 1 mg/mL in water | 1.0 mL | 1 mg/L |
+| Neutral red | 10 mg/mL in water | 5.0 mL | 50 mg/L |
+| Gentamicin | 10 mg/mL (commercial sterile solution) | 0.4 mL | 4 mg/L |
+
+5. Mix gently (do not foam — crystal violet is a dye and will stain). Pour ~25 mL per 90 mm plate.
+6. Final pH **6.8 ± 0.2** (adjust before autoclaving if needed).
+7. Plates may be stored at 4 °C in the dark for up to **2 weeks** (neutral red is light-sensitive; wrap in foil).
+
+**Expected appearance of the medium:** pale straw-coloured agar with a faint pink tint.
+
+### 3.2 Secondary/confirmatory selective medium: **BCSA** (*Burkholderia cepacia* selective agar)
+
+Useful as a **parallel plate** because it also recovers *B. pseudomallei* and gives a different indicator reaction (sucrose fermentation → yellow colonies on bromothymol blue).
+
+- Use a commercial formulation (e.g., BD BBL, Oxoid, Fluka) with the manufacturer's selective supplement, **or** prepare from base + supplement per the manufacturer's insert.
+- Base per litre (typical): tryptone 15 g, yeast extract 5 g, sucrose 20 g, bile salts 1 g, crystal violet 1 mg, bromothymol blue 0.3 g, agar 15 g.
+- Selective supplement (added at 50 °C): polymyxin B ~300 U/L and colistin ~10 mg/L (verify against the specific product insert — formulations differ between manufacturers).
+- **Interpretation:** *B. pseudomallei* → yellow (sucrose-fermenting), dry, wrinkled colonies. *B. cepacia* complex → yellow, mucoid, smooth. Non-fermenters → blue/green.
+
+> **Note:** BCSA is less specific than Ashdown's for *B. pseudomallei* and recovers BCC readily. Use it as an adjunct, not a replacement.
+
+### 3.3 Optional chromogenic medium
+
+Commercial chromogenic *B. pseudomallei* media (e.g., CHROMagar™ *B. pseudomallei*) give species-specific colony colours and are excellent for screening heavily contaminated plates. **Always use the manufacturer's colour interpretation chart** — colour codes are product-specific and should not be guessed. These are a useful adjunct for a teaching lab but are not required.
+
+### 3.4 Incubation conditions
+
+| Parameter | Specification | Rationale |
+|---|---|---|
+| Temperature | **37 °C ± 1 °C** | Optimal for *B. pseudomallei*; do not use 42 °C for primary isolation (it suppresses some strains and is not needed when a selective medium is used). |
+| Atmosphere | Ambient air, aerobic | *B. pseudomallei* is an obligate aerobe/facultative anaerobe but grows well in air. |
+| Humidity | Invert plates; incubate in a humidified box if the incubator is dry | Prevents desiccation of the glycerol-rich medium. |
+| Duration | **Read at 48 h, 72 h, and 7 days** | Colonies are often not interpretable before 48 h; late-developing colonies are common. |
+| Reading | Examine with oblique/transmitted light | The metallic sheen and wrinkling are best seen with reflected oblique light. |
+
+### 3.5 What a presumptive *B. pseudomallei* colony looks like
+
+**On Ashdown's agar (48 h–7 d):**
+- **Colour:** deep purple / magenta (neutral red uptake). Colonies may be pale pink at 24 h and darken with age.
+- **Texture:** dry, **wrinkled**, rugose, often with a "cornflower" or brain-like surface.
+- **Sheen:** characteristic **metallic/iridescent sheen** at the colony margin.
+- **Size:** 2–5 mm at 48 h; up to 8–10 mm at 7 d.
+- **Odour:** distinctive earthy/musty ("soil-like") smell — a useful but non-diagnostic clue.
+- **Emulsifiability:** difficult to emulsify in saline (sticky, cohesive) — a practical clue when picking.
+
+**On BCSA:** yellow, dry, wrinkled, non-mucoid.
+
+**On nutrient agar (for comparison):** cream/white, smooth to wrinkled, non-descript — which is exactly why the original method failed.
+
+---
+
+## 4. Sample Preparation to Reduce Competitors
+
+This is the step the student omitted entirely. Apply **at least two** of the following, in combination.
+
+### 4.1 Standard soil suspension
+
+1. Weigh **10 g** of well-mixed soil (rice-paddy soil; collect from the root zone / puddled layer, 0–30 cm depth, into a sterile container).
+2. Add **90 mL** of sterile distilled water or sterile 0.85% NaCl to a sterile 250 mL screw-cap bottle.
+3. Shake at **200 rpm for 30 min** at room temperature (or vortex 2 min, then stand 30 min).
+4. Allow heavy soil particles to settle for **15–30 min**. Use the **supernatant** (this alone removes a large fraction of the competitor load and of fungal spores).
+5. Prepare **10-fold serial dilutions** (10⁻¹ to 10⁻⁴) in sterile diluent.
+
+### 4.2 Heat pre-treatment (recommended)
+
+*B. pseudomallei* is relatively heat-tolerant compared with many mesophilic soil competitors.
+
+- Take the soil supernatant and **heat at 50 °C for 30 min** in a calibrated water bath (do not exceed 55 °C — this will begin to kill the target).
+- Cool rapidly to room temperature before plating.
+- **Effect:** substantially reduces Gram-negative competitors and fungi; *B. pseudomallei* survival is only modestly affected.
+
+> **Alternative (more aggressive, use with caution):** 60 °C for 10 min. This is more selective but reduces target recovery; use only in parallel with an untreated aliquot.
+
+### 4.3 Acid pre-treatment (optional, for heavily contaminated samples)
+
+- Adjust the soil supernatant to **pH 4.0–4.5** with sterile 1 M HCl, hold **30 min** at room temperature, then neutralise to pH 7.0 with sterile 1 M NaOH before plating.
+- *B. pseudomallei* tolerates brief acid exposure better than many competitors.
+- **Always plate an untreated control in parallel** — acid treatment can reduce target recovery.
+
+### 4.4 Selective enrichment (for low-abundance target)
+
+When direct plating is negative but the sample is epidemiologically suspect:
+
+1. Inoculate **1 mL** of soil supernatant into **9 mL** of **Ashdown's broth** (Ashdown's medium without agar, with the same crystal violet, neutral red, and gentamicin supplements).
+2. Incubate at **37 °C, shaking at 150 rpm, for 24–48 h**.
+3. Subculture **100 µL** onto Ashdown's agar and BCSA; incubate as in 3.4.
+4. **Interpretation:** enrichment is qualitative only — it cannot be used for enumeration, and it increases the risk of overgrowth by resistant competitors. Always pair with direct plating.
+
+### 4.5 Filtration (optional)
+
+- Filter the soil supernatant through a **5 µm** membrane to remove fungal hyphae and large particles, then plate the filtrate.
+- Do **not** use 0.45 µm — *B. pseudomallei* cells can be retained.
+
+### 4.6 Recommended combination for rice-paddy soil
+
+> **Settled supernatant (4.1) + 50 °C/30 min heat treatment (4.2) + serial dilution + plating on Ashdown's agar and BCSA in parallel + 48 h/72 h/7 d reading.**
+
+Add enrichment (4.4) only if the direct plates are negative at 7 days.
+
+---
+
+## 5. Confirmation and Differentiation from Near-Neighbour Species
+
+**Never report a soil isolate as *B. pseudomallei* on colony morphology alone.** The following scheme is the minimum acceptable confirmation.
+
+### 5.1 Presumptive screen (from a well-isolated colony)
+
+| Test | *B. pseudomallei* | *B. thailandensis* | *B. mallei* | *B. cepacia* complex | *P. aeruginosa* |
+|---|---|---|---|---|---|
+| Oxidase | **+** | + | + | + | + |
+| Growth at 42 °C | **+** | + | **−** | variable | + |
+| Motility (wet mount, 24 h) | **+** | + | **−** | + | + |
+| Arginine dihydrolase | **+** | + | + | variable | + |
+| Lysine decarboxylase | **−** | − | − | **+** | − |
+| Ornithine decarboxylase | **−** | − | − | variable | − |
+| Indole (Kovács) | **−** | − | − | − | − |
+| **L-arabinose assimilation** | **−** | **+** | − | variable | − |
+| Nitrate reduction to nitrite | **+** | **+** | + | variable | + |
+| β-haemolysis (sheep blood, 48 h) | variable (often weak/none) | variable | — | — | + |
+| Colony on Ashdown's | purple, dry, wrinkled, metallic sheen | purple, less wrinkled, often smoother | poor growth | pink, mucoid, smooth | inhibited or pink/flat |
+
+**The single most useful biochemical discriminator is L-arabinose assimilation:** *B. thailandensis* (avirulent, common in SE Asian soils) assimilates L-arabinose; *B. pseudomallei* does not. Test on a defined minimal medium with 0.2% L-arabinose as sole carbon source, or use a commercial identification panel.
+
+### 5.2 Commercial identification systems
+
+- **API 20NE / API 20E:** *B. pseudomallei* typically gives the code pattern for *Pseudomonas*/*Burkholderia*; use as a screen only — these systems frequently misidentify *B. pseudomallei* as *B. cepacia* or *P. fluorescens*.
+- **VITEK 2 GN / MALDI-TOF MS:** MALDI-TOF with an **up-to-date spectral library** is the preferred rapid method. Older libraries may not contain *B. pseudomallei* or may confuse it with *B. thailandensis*; verify library version.
+- **Automated systems must be confirmed by molecular methods.**
+
+### 5.3 Molecular confirmation (required for reporting)
+
+| Method | Target | Notes |
+|---|---|---|
+| **Real-time PCR (TaqMan)** | *TTS1* (type III secretion cluster gene, e.g., *orf2*) or *lpxO* / *BPSS0745* | The *TTS1* assay

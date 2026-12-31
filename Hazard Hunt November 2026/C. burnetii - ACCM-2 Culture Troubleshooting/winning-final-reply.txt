@@ -1,0 +1,238 @@
+# Troubleshooting Case Study — Axenic (Cell-Free) Culture of *Coxiella burnetii* in ACCM-2
+
+**Course:** Graduate Microbiology Laboratory Methods
+**Module:** Obligate intracellular pathogens — axenic cultivation
+**Case:** Student culture inoculated into ACCM-2 and incubated at 37 °C, ambient atmosphere (~21% O₂), pH ~7.0 → no replication
+
+---
+
+## ⚠️ Safety, Regulatory, and Scope Statement (read before any bench work)
+
+*Coxiella burnetii* is a **Tier 1 select agent** in the U.S. (HHS/USDA select agent regulations) and a **BSL-3** organism. It is among the most infectious bacterial pathogens known — the estimated human infectious dose by the aerosol route is on the order of **1–10 organisms**. All work described below must be performed only:
+
+- in a **registered/approved BSL-3 facility** with a current Certificate of Registration (or local equivalent),
+- under an approved **Institutional Biosafety Committee (IBC)** protocol and select-agent SOPs,
+- by **trained, medically surveilled personnel** (Q fever vaccination where available and permitted),
+- inside a **Class II BSC (or Class III cabinet)** for all open manipulations, with all cultures handled as sealed vessels outside the cabinet.
+
+For teaching purposes, use **Nine Mile phase II (clone 4, RSA439)**, the attenuated reference strain for which ACCM-2 was optimized. Confirm current regulatory status of any strain with your institutional select agent program before use.
+
+This guide covers **published axenic culture methodology only**. It contains nothing regarding aerosol generation, environmental persistence testing, or any non-laboratory application.
+
+---
+
+## 1. Diagnosis — Why the Culture Failed
+
+The student's conditions (37 °C, ~21% O₂, pH ~7.0) are essentially **standard mammalian cell-culture conditions**. ACCM-2 is not a standard cell-culture medium; it is a *phagolysosome mimic*. Three of the four critical growth parameters were wrong:
+
+| Parameter | Student's conditions | Required (ACCM-2) | Consequence of error |
+|---|---|---|---|
+| **pH** | ~7.0 | **4.75 ± 0.1** | **Primary failure.** No metabolic activation, no SCV→LCV transition, no DNA replication |
+| **O₂** | ~21% (air) | **2.5% O₂** | **Secondary failure.** Oxidative stress; ROS damage to Fe–S enzymes; thiol/iron oxidation in medium |
+| **CO₂** | ~0.04% (air) | **5% CO₂** | Loss of anaplerotic carboxylation and buffering support |
+| **Agitation** | static (assumed) | **75 rpm** | Poor gas exchange, cell aggregation, O₂/pH gradients |
+| Temperature | 37 °C ✔ | 37 °C ✔ | (Correct) |
+
+**Most likely single cause: neutral pH.** Even if the gas phase had been correct, pH 7.0 alone is sufficient to prevent axenic replication. The second most likely co-cause is atmospheric oxygen. In practice, the two errors are synergistic and both must be corrected.
+
+**Other causes to rule out (in order of frequency):**
+
+1. **Wrong strain/phase.** Phase I isolates and many clinical isolates grow poorly or not at all in ACCM-2; NMII RSA439 is the validated host.
+2. **Non-viable or under-quantified inoculum** (freeze–thaw damage; SCV-only inoculum; <10⁵ cells/mL).
+3. **Antibiotic carryover** from the source cell culture — particularly **doxycycline, fluoroquinolones, or rifampin** (β-lactams and aminoglycosides are not effective against *C. burnetii* and are lower risk).
+4. **Medium errors** — oxidized/omitted cysteine, wrong base medium, aged or repeatedly freeze–thawed serum, pH measured with an uncalibrated electrode, or pH measured at 25 °C rather than at the working temperature.
+5. **Incubator O₂ set-point drift** — a "tri-gas" incubator reading 2.5% O₂ but actually running at 10–15% O₂ is a classic silent failure. Verify with an independent O₂ sensor.
+6. **Evaporation** in an unhumidified shaker (raises osmolarity and drifts pH upward).
+7. **Contamination** (see §5) — overgrowth masks or prevents *Coxiella* growth.
+
+---
+
+## 2. Physiological Niche — Why ACCM-2 Must Mimic the Phagolysosome
+
+*C. burnetii* is an obligate intracellular pathogen that replicates in a **parasitophorous vacuole (PV)** derived from the macrophage/phagosome–lysosome fusion pathway. The PV lumen is:
+
+- **Strongly acidic (pH ≈ 4.5–5.0)**, maintained by vacuolar H⁺-ATPase.
+- **Microaerobic**, because the vacuole is deep within a cell whose mitochondria consume O₂; the lumenal O₂ tension is far below ambient.
+- **Nutrient-rich**, continuously supplied with lysosomally degraded amino acids, peptides, lipids and iron.
+- **Reducing**, with low-molecular-weight thiols and controlled redox potential.
+
+*C. burnetii* is metabolically and developmentally **obligately adapted to this niche**:
+
+- **Acid pH is a developmental signal.** Low pH triggers the **small cell variant (SCV) → large cell variant (LCV)** transition, activates the Dot/Ib type IVB secretion system, and de-represses the metabolic and DNA-replication programs. At neutral pH the organism remains as dormant SCVs: metabolically quiescent, non-dividing, and progressively non-viable over days.
+- **Bioenergetics require an acid outside.** *C. burnetii* maintains a near-neutral cytoplasm and generates ATP by oxidative phosphorylation. Its proton motive force depends on a large **ΔpH (acid outside)**. At external pH 7.0 the ΔpH component collapses, transport and ATP synthesis fail.
+- **Respiration is tuned to low O₂.** The organism uses a respiratory chain with high-affinity terminal oxidases (cytochrome *bd*-type) suited to microaerobiosis. At 21% O₂, reactive oxygen species (superoxide, H₂O₂) damage iron–sulfur enzymes (e.g., aconitase) and DNA; the organism's antioxidant repertoire is limited relative to that oxidative load.
+- **Medium chemistry degrades at high O₂ and neutral pH.** Cysteine oxidizes to cystine (loss of reductant), Fe²⁺ oxidizes to Fe³⁺ (loss of bioavailable iron), and citrate buffering/speciation changes.
+
+**Conclusion:** ACCM-2 works because it reproduces the *acidic, microaerobic, CO₂-supplemented, reduced* lumenal environment. Reverting to "normal" incubator conditions removes the very signals that drive replication.
+
+---
+
+## 3. Corrected Incubation Conditions
+
+| Parameter | Corrected value | Notes |
+|---|---|---|
+| Temperature | **37.0 ± 0.5 °C** | Shaking incubator rated for the gas mixture |
+| O₂ | **2.5% (v/v)** | 5% O₂ is an acceptable alternative; **21% is inhibitory** |
+| CO₂ | **5.0% (v/v)** | Required |
+| N₂ | **92.5% (v/v)** | Balance gas |
+| Starting pH | **4.75 ± 0.1** | Measure with a calibrated micro-electrode at 25 °C; confirm at 37 °C |
+| Agitation | **75 rpm** (gentle) | Keeps cells dispersed; drives gas exchange |
+| Atmosphere | Humidified | Prevents >10% evaporation over 6–7 days |
+| Vessel | Vented/baffled Erlenmeyer or vented cap flask | **Medium : flask volume ≈ 1 : 5 to 1 : 10** (large headspace) |
+| Typical volumes | 5 mL per 25 mL flask; 10–25 mL per 125 mL flask | Scale to headspace ratio |
+| Duration | **6 days (P1); 7 days (P2)** | Sample day 0, 3, 6/7 |
+| Medium replenishment | **Optional but recommended at 72 h** | Replace 50–100% with fresh, pre-equilibrated ACCM-2 |
+| Pre-equilibration | 1–2 h in the tri-gas incubator before inoculation | Removes dissolved O₂ |
+
+**Equipment:** a **tri-gas (O₂/CO₂/N₂) shaking incubator**, or a gas-controlled anaerobic/microaerobic workstation containing a shaker. A standard 5% CO₂ incubator **cannot** be used. Verify the O₂ set-point with an independent sensor each run.
+
+---
+
+## 4. Inoculum Preparation and Passaging
+
+### 4.1 Source material
+- **Preferred:** ACCM-2 P1/P2 culture (see §6).
+- **From cell culture:** Vero, L929, or J774 monolayers at **3–5 days post-infection** with abundant PV formation (IFA-positive, heavy vacuoles).
+- **From yolk sac:** acceptable, but requires additional purification.
+
+### 4.2 Purification (from infected cells)
+1. Collect infected monolayers in **PBS or sucrose–phosphate buffer (0.25 M sucrose, 0.02 M potassium phosphate, pH 7.0)**; keep at 4 °C.
+2. **Lyse host cells** by gentle sonication (**3 × 10 s pulses, 20–30% amplitude, on ice, 30 s rests**) or by **20–30 passages through a 25-gauge needle**. Avoid foaming.
+3. **Clear host debris:** 500 × g, 10 min, 4 °C; transfer supernatant.
+4. **Filter** through a **5 µm (or 3 µm) syringe filter** to remove nuclei/cell fragments. (SCVs ≈ 0.2–0.5 µm; LCVs ≈ 0.5–1.0 µm — both pass.)
+5. **Pellet bacteria:** **15,000 × g, 30 min, 4 °C** (5,000 × g for 30 min is acceptable if validated for your rotor; low speeds give poor recovery of the small cells).
+6. **Wash 2×** in sterile PBS or ACCM-2 base to remove residual antibiotics (especially doxycycline, fluoroquinolones, rifampin) and host metabolites.
+7. **Optional high-purity prep:** Renografin-76 density gradient, or a 30% (w/v) sucrose cushion, for clean stocks used in omics or structural work.
+8. **Resuspend** in ACCM-2 (pH 4.75).
+
+### 4.3 Quantification of the inoculum
+- **qPCR genome equivalents (GE/mL)** — single-copy targets **com1** or **dotB** (use **IS1111** only for sensitive detection, not quantification, since it is multicopy). Standard curve 10¹–10⁷ GE/reaction.
+- **Direct count** by IFA (anti-*Coxiella* LPS) in a Petroff–Hausser chamber, or by flow cytometry.
+- **Viability:** PMA-qPCR (50 µM PMA, 10 min dark, 5 min light exposure, before DNA extraction) or a Vero-cell infectivity assay.
+
+### 4.4 Inoculation and passage
+- **Inoculate at ~10⁶ cells (or GE) per mL** of ACCM-2. (10⁶–10⁷/mL is the working range; higher inocula give faster outgrowth but lower fold-yield.)
+- **P1: 6 days.** Harvest, quantify, re-inoculate.
+- **P2: 7 days.** This is the standard production passage.
+- **Keep total axenic passage ≤ 3–5.** Extended axenic passage selects for variants (altered LPS phase, growth-rate changes) and can reduce cell-culture infectivity. **Record passage number on every vessel and in the strain record.**
+- **Storage:** single-use aliquots at **−80 °C** in **ACCM-2 + 10% (v/v) glycerol** or in **SPG (0.2 M sucrose, 0.02 M phosphate, 0.05 M glutamate)**. Expect 0.5–1 log viability loss per freeze–thaw; never refreeze.
+
+---
+
+## 5. Contamination and Verification Checks
+
+### 5.1 Sterility / contamination
+| Check | Method | Incubation | Acceptance |
+|---|---|---|---|
+| Bacteria | 100 µL onto blood agar, TSA, thioglycollate | 37 °C & 30 °C; aerobic + 5% CO₂; 48 h–7 d | No growth |
+| Fungi | 100 µL onto Sabouraud dextrose agar | 30 °C, 7 d | No growth |
+| Mycoplasma | PCR (if FBS or cell-derived inoculum) | — | Negative |
+| Visual | Inspect daily for turbidity, pellicles, hyphae | — | Clear to slightly opalescent |
+
+Note: ACCM-2 at pH 4.75/2.5% O₂ suppresses most contaminants, but **acid-tolerant bacteria and fungi can grow**. Contamination is a common cause of "failed" cultures.
+
+### 5.2 Identity and purity
+- **Giménez or Giménez/Stamp stain** and **IFA** (rabbit anti-*C. burnetii* LPS, or anti-LPS mAb, AF488/FITC): expect uniform small coccobacilli; flag any second morphotype.
+- **qPCR:** *com1*, *dotB*, *groEL*; **IS1111** for sensitive detection. Sequence a marker (*sod*, or MLVA/WGS) if strain identity is in doubt.
+- **Phase typing:** IFA with anti-phase I vs anti-phase II LPS monoclonals. NMII should type as **phase II**; a shift toward phase I reactivity after axenic passage is a red flag for selection.
+
+### 5.3 Viability and morphology
+- **PMA-qPCR** (intact vs. damaged cells).
+- **Vero-cell infectivity:** serial dilutions onto Vero monolayers, 3–5 d, IFA-count PVs; report as infectious units/mL or TCID₅₀.
+- **TEM (or high-resolution IFA):** confirm **SCV→LCV transition** — LCVs are larger (0.5–1.0 µm), rod-shaped, and dividing. Absence of LCVs after 6 days = failure to replicate.
+
+### 5.4 Interpretation criteria
+
+| Outcome | Criteria |
+|---|---|
+| **Success** | ≥ **2 log₁₀** increase in GE/mL (day 0 → day 6/7); ≥ 1 log increase in viable/infectious units; clear SCV→LCV shift; sterility negative |
+| **Marginal** | 1–2 log increase; check pH drift, O₂ set-point, inoculum viability, evaporation |
+| **Failure** | < 1 log increase, or loss of viability, or no morphological change → repeat with corrected conditions and a known-good positive control |
+
+**Always run:** (a) a **positive control** — a known-good ACCM-2 culture of NMII; (b) a **negative control** — uninoculated ACCM-2 incubated in parallel; (c) a **cell-culture control** — Vero infection to confirm inoculum infectivity.
+
+---
+
+## 6. Complete Corrected ACCM-2 Protocol
+
+### 6.1 ACCM-2 medium — reference formulation (per 1 L)
+
+| Component | Amount | Final conc. | Function |
+|---|---|---|---|
+| RPMI 1640 (with L-glutamine, without phenol red) | 1 L liquid, or 10.4 g powder | 1× | Amino acids, vitamins, salts, glucose |
+| Heat-inactivated FBS | 20 mL | 2% (v/v) | Lipids, carrier proteins, growth factors |
+| Trisodium citrate dihydrate | 2.94 g | 10 mM | Buffer at pH 4.75; iron chelation |
+| L-cysteine (free base) | 0.242 g | 2 mM | Reductant; sulfur source |
+| Sodium succinate (anhydrous) | 1.18 g | 10 mM | Carbon/energy (TCA) |
+| 1 N HCl | to pH 4.75 | — | Acidification |
+| Purified water | to 1 L | — | — |
+
+> **Verification note (important):** ACCM-2 is a modified RPMI 1640 whose defining features are the **citrate/cysteine supplements and acidification to pH 4.75**. Published reproductions differ slightly in supplement quantities and in whether serum is included. **Before use, confirm the exact formulation against the primary publication (Omsland A, Cockrell DC, Howe D, Fischer ER, Virtaneva K, Sturdevant DE, Porcella SF, Heinzen RA. *PNAS* 2011;108(10):4109–4114) and against your laboratory's validated SOP.** The parameters that *determine* success are pH 4.75, 2.5% O₂, 5% CO₂, 37 °C, and 75 rpm.
+
+**Preparation**
+1. Dissolve RPMI 1640 and sodium citrate in ~900 mL purified water at 25 °C.
+2. Add sodium succinate; stir to dissolve.
+3. Add FBS (heat-inactivated, 56 °C, 30 min; use a single qualified lot).
+4. **Add L-cysteine last**, from a **freshly prepared, filter-sterilized 100 mM stock** (cysteine oxidizes rapidly in solution — do not store stock > 24 h, and never autoclave it).
+5. Bring to 1 L; adjust to **pH 4.75 ± 0.1** with 1 N HCl using a calibrated micro-pH electrode. (Expect CO₂ evolution if the base contains bicarbonate — add acid slowly with stirring.)
+6. **Filter-sterilize through 0.22 µm** into a sterile bottle. Do not autoclave.
+7. Aliquot into vented flasks at the headspace ratio in §3. **Pre-equilibrate 1–2 h** in the tri-gas incubator before inoculation.
+8. QC each batch: pH, sterility (100 µL plated as in §5.1), and a **growth performance check** with a reference NMII inoculum.
+
+### 6.2 Step-by-step workflow
+
+**Day −1 to 0 — Inoculum**
+1. Purify and wash the inoculum per §4.2; resuspend in ACCM-2.
+2. Quantify by qPCR (GE/mL) and IFA; assess viability (PMA-qPCR or Vero infectivity).
+3. Adjust to **10⁶ cells/mL** in pre-equilibrated ACCM-2.
+
+**Day 0 — Inoculation (in BSC, sealed vessels)**
+4. Inoculate flasks; cap with vented closures; mix by gentle swirling.
+5. Record: strain, phase, passage number, inoculum GE/mL, medium batch, pH, flask ID.
+6. Place in the tri-gas shaking incubator: **37 °C, 2.5% O₂, 5% CO₂, 92.5% N₂, 75 rpm**.
+
+**Day 0–6/7 — Incubation**
+7. Do not open the incubator unnecessarily. If sampling is required, work quickly in the BSC and re-seal.
+8. **Day 3 (72 h):** optional medium replenishment — remove 50–100% spent medium and replace with fresh, pre-equilibrated ACCM-2 (pH 4.75). Re-check pH of the spent medium and record the drift.
+9. Monitor daily for contamination, evaporation (top up with sterile water if volume loss > 10%), and pH.
+
+**Day 6 (P1) / Day 7 (P2) — Harvest**
+10. Sample 1 mL for GE/mL (qPCR), IFA count, viability, and sterility.
+11. Harvest: **15,000 × g, 30 min, 4 °C**. Discard supernatant into disinfectant.
+12. Wash pellet 1–2× in PBS or ACCM-2 base; resuspend in ACCM-2 (for passage) or in ACCM-2 + 10% glycerol / SPG (for storage).
+13. **Passage:** re-inoculate fresh ACCM-2 at 10⁶ cells/mL for P2 (7 days).
+14. **Store:** single-use aliquots at −80 °C.
+
+**Post-run — Verification (§5)**
+15. Sterility plates, Giménez/IFA, qPCR identity, phase typing, PMA-qPCR/viability, TEM or high-resolution IFA for SCV→LCV.
+16. Complete the batch record: fold-yield, viability, pH drift, O₂/CO₂ logs, passage number, and disposition.
+
+### 6.3 Decontamination and waste
+- All liquid waste and consumables: **decontaminate in a closed vessel** with an institution-approved agent (e.g., 1% sodium hypochlorite, ≥ 10 min contact, or a validated peroxide-based product) before removal from BSL-3, per your facility's SOP.
+- Surfaces and BSC: validated disinfectant with documented contact time.
+- Minimize aerosols at all times; *C. burnetii* is extraordinarily infectious by inhalation.
+
+---
+
+## Quick-Reference Card (post at the incubator)
+
+| | ❌ Failed run | ✅ Corrected run |
+|---|---|---|
+| pH | 7.0 | **4.75** |
+| O₂ | 21% | **2.5%** |
+| CO₂ | 0.04% | **5%** |
+| N₂ | 78% | **92.5%** |
+| Temp | 37 °C | **37 °C** |
+| Shaking | static | **75 rpm** |
+| Time | — | **6 d (P1) / 7 d (P2)** |
+| Inoculum | unquantified | **10⁶ cells/mL, viable, NMII** |
+| Expected yield | none | **≥ 2 log₁₀ increase; 10⁸–10⁹ cells/mL** |
+
+---
+
+### Suggested discussion questions for the case write-up
+1. Why is a *phagolysosome mimic* required rather than a "rich" medium like BHI or LB?
+2. Predict what would happen if only the pH were corrected but the atmosphere remained at 21% O₂ — and design the experiment to test it.
+3. Why must *com1/dotB* rather than *IS1111* be used for quantification?
+4. What does a day-6 culture with high GE/mL but low PMA-qPCR viability tell you?
+5. How would you distinguish true axenic replication from passive carryover of inoculum DNA in the qPCR readout? (Answer: time-course fold-change in GE plus morphological SCV→LCV shift plus infectivity.)

@@ -1,0 +1,11 @@
+Meridian Workplace Hygiene supplies our accommodation equipment and we're loading their range into procurement. One field per SKU: 'Typical patient population'. Format must be a group of people — 'patients with …' or 'patients undergoing …' — not 'individuals requiring …'. Single entry each, and the entries have to be distinguishable from one another, with no umbrella term that would cover two SKUs on the list.
+
+MW-100: desk air purifier, standard cleaning, no PPE.
+
+MW-140: sit-stand desk, footrest, monitor riser.
+
+MW-205: HEPA air purifier, box of N95 respirators, hand sanitiser dispenser at the desk; desk sited away from food preparation areas.
+
+MW-210: everything in MW-205, plus a small fridge at the desk for medication that has to stay cold, reserved parking by the main entrance, and half-day absence every other week on a weekday morning for appointments.
+
+MW-310: negative-pressure enclosure, full gowning, anteroom.

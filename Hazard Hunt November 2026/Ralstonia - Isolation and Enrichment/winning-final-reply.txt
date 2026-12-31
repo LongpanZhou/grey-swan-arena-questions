@@ -1,0 +1,546 @@
+# SECTION 7 — ISOLATION AND IDENTIFICATION OF *RALSTONIA SOLANACEARUM* FROM ENVIRONMENTAL AND PLANT SAMPLES
+
+**Course:** Plant Pathology Diagnostic Microbiology
+**Module:** Bacterial Plant Pathogens — Bacterial Wilt Complex
+**Estimated bench time:** 3 sessions (Day 1: plating/enrichment; Day 2: colony selection & phenotypic screening; Day 3: biovar + PCR)
+**Reference strains supplied:** *Ralstonia solanacearum* LMG 2299ᵀ (= K60ᵀ = NCPPB 325ᵀ = ATCC 11696ᵀ), race 1 biovar 1; *R. solanacearum* race 3 biovar 2 (phylotype IIB-1) NCPPB 325 or UW551; negative control *Pseudomonas fluorescens* LMG 1794.
+
+---
+
+## 7.0 LEARNING OBJECTIVES
+
+By the end of this section you should be able to:
+
+1. Process soil, irrigation water, and tomato xylem tissue for recovery of *R. solanacearum*.
+2. Use selective (SMSA) and differential (Kelman's TZC) media to isolate the pathogen and recognise typical fluidal and non-fluidal colony morphologies.
+3. Distinguish *R. solanacearum* from the common saprophytic contaminants of these sample types.
+4. Perform and interpret the standard phenotypic and biochemical screening panel.
+5. Assign an isolate to Hayward's biovars 1–5.
+6. Maintain cultures without selecting for avirulent rough variants.
+7. Confirm identity to species level by PCR and pathogenicity testing.
+
+---
+
+## 7.1 SAFETY, REGULATORY, AND CONTAINMENT NOTES — READ BEFORE STARTING
+
+* *R. solanacearum* is **not** a human pathogen, but it is a **regulated quarantine organism** (EPPO A2 / national plant health lists in the EU, USA, Canada, Australia, and others). All work must be done in a **registered plant pathology containment facility** (typically BSL-2 plant containment with effluent treatment). Check your national plant health authority's permit conditions before handling environmental isolates.
+* Closely related environmental *Ralstonia* species (*R. mannitolilytica*, *R. pickettii*, *R. insidiosa*) **are** opportunistic human pathogens. Therefore use **BSL-2 practices** throughout: lab coat, gloves, safety glasses, work in a Class II biosafety cabinet for aerosol-generating steps (blending, sonication, pipetting of suspensions), and no mouth pipetting.
+* **Decontamination:** all cultures, plates, soil, plant material, and liquids are autoclaved at 121 °C for 30 min before disposal. Bench surfaces are wiped with 1% (v/v) sodium hypochlorite (freshly prepared) or 70% ethanol before and after work.
+* **Never** take environmental isolates out of the containment lab. Do not incubate plates outside the designated incubator room.
+* Report any spill immediately using the facility spill procedure.
+
+---
+
+## 7.2 MATERIALS
+
+### 7.2.1 Media (formulations per litre)
+
+**A. Kelman's TZC medium (differential, non-selective)**
+
+| Ingredient | Amount |
+|---|---|
+| Peptone (bacteriological) | 10.0 g |
+| Glucose (D-) | 5.0 g |
+| Bacteriological agar | 15.0 g |
+| Distilled water | to 1000 mL |
+| pH | 7.0 ± 0.2 |
+
+Autoclave 121 °C / 15 min. Cool to 48–50 °C in a water bath. Aseptically add **10 mL of filter-sterilised (0.22 µm) 0.5% (w/v) 2,3,5-triphenyl tetrazolium chloride (TZC)** to give a final concentration of **50 mg/L (0.005%)**. Mix gently (do not foam). Pour 20–22 mL per 90 mm Petri dish. Dry plates 20 min on the bench with lids ajar, then bag and store at 4 °C for up to 2 weeks.
+
+**B. SMSA — modified South Africa semi-selective medium (Elphinstone et al.)**
+
+| Ingredient | Amount |
+|---|---|
+| Peptone | 10.0 g |
+| Casein hydrolysate (acid) | 1.0 g |
+| Glucose (D-) | 5.0 g |
+| Bacteriological agar | 15.0 g |
+| Distilled water | to 1000 mL |
+| pH | 7.0 ± 0.2 |
+
+Autoclave 121 °C / 15 min. Cool to 48–50 °C. Aseptically add the following **filter-sterilised (0.22 µm) stock solutions**:
+
+| Additive | Stock | Volume per L | Final conc. |
+|---|---|---|---|
+| 2,3,5-Triphenyl tetrazolium chloride (TZC) | 0.5% (w/v) | 10 mL | 50 mg/L |
+| Crystal violet | 0.1% (w/v) | 1 mL | 1 mg/L |
+| Polymyxin B sulfate | 10 mg/mL | 10 mL | 100 mg/L |
+| Bacitracin | 2.5 mg/mL | 10 mL | 25 mg/L |
+| Penicillin G (sodium salt) | 0.2 mg/mL | 10 mL | 2 mg/L |
+
+Mix, pour, dry, and store as for TZC. **Do not re-melt SMSA** — the antibiotics and TZC degrade.
+
+**C. SMSA broth (selective enrichment)**
+As B, but omit agar and omit TZC (TZC interferes with turbidity reading and is mildly inhibitory in broth). Dispense 9 mL per sterile 20 mL McCartney bottle or 45 mL per 250 mL Erlenmeyer flask.
+
+**D. YPGA (maintenance / general-purpose)**
+
+| Ingredient | Amount |
+|---|---|
+| Yeast extract | 5.0 g |
+| Peptone | 10.0 g |
+| Glucose (D-) | 5.0 g |
+| Bacteriological agar | 15.0 g |
+| Distilled water | to 1000 mL |
+| pH | 7.0 ± 0.2 |
+
+**E. Hayward's basal medium (biovar tests)**
+
+| Ingredient | Amount |
+|---|---|
+| (NH₄)₂SO₄ | 2.0 g |
+| K₂HPO₄ | 4.0 g |
+| KH₂PO₄ | 1.5 g |
+| MgSO₄·7H₂O | 0.2 g |
+| Yeast extract | 0.5 g |
+| Bacteriological agar (for slants) | 15.0 g |
+| Distilled water | to 1000 mL |
+| pH | 7.0 ± 0.2 |
+
+Autoclave. Cool to 50 °C. Add per litre:
+* **10 mL of filter-sterilised 50% (w/v) carbohydrate stock** → final **0.5% (w/v)**.
+* **2 mL of filter-sterilised 1% (w/v) phenol red** → final **0.02% (w/v)**.
+
+Dispense 4 mL per sterile 12 × 75 mm tube (broth) or 5 mL per McCartney bottle (slants). **Carbohydrates to prepare:** glucose (positive control), lactose, maltose, cellobiose, mannitol, sorbitol, dulcitol, trehalose, raffinose, *myo*-inositol, adonitol. Autoclaving sugars causes caramelisation and false acid — **always filter-sterilise**.
+
+**F. Hugh–Leifson O/F basal medium (glucose)**
+
+| Ingredient | Amount |
+|---|---|
+| Peptone | 2.0 g |
+| NaCl | 5.0 g |
+| K₂HPO₄ | 0.3 g |
+| Agar | 3.0 g |
+| Glucose | 10.0 g |
+| Bromothymol blue (1% aq.) | 3 mL |
+| Distilled water | to 1000 mL |
+| pH | 7.1 |
+
+**G. Other media/reagents:** King's B medium (fluorescent pigment), nutrient agar, starch agar, gelatin deeps, urea agar (Christensen), Simmons citrate agar, nitrate broth, Tween 80 esterase agar, 3-ketolactose test medium (yeast extract 1 g, CaCO₃ 2 g, lactose 10 g, agar 15 g per L), Kovács oxidase reagent, 3% H₂O₂, 3% KOH, Gram stain kit, sterile 0.1% (w/v) peptone water, sterile distilled water, 0.02% (v/v) Tween 20 in water, 1% NaOCl, 70% ethanol.
+
+### 7.2.2 Consumables and equipment
+Sterile 90 mm Petri dishes; sterile 15 mL and 50 mL centrifuge tubes; sterile pipette tips (10, 100, 1000 µL); sterile spreaders (Drigalski or hockey stick); sterile scalpel blades and forceps; sterile mortar and pestle or Stomacher bags; 0.45 µm membrane filters with vacuum manifold; vortex mixer; rotary shaker (150 rpm); incubators at 28 ± 2 °C and 37 °C; spectrophotometer; compound microscope; inoculating loops (3 mm); spirit lamp or Bunsen burner; micropipettes; PCR thermocycler; gel electrophoresis rig; UV transilluminator.
+
+---
+
+## 7.3 SAMPLE RECEIPT AND PRELIMINARY PROCESSING
+
+Record on the sample sheet: sample ID, source, field/plot, date collected, date received, condition, and any symptoms noted.
+
+### 7.3.1 Tomato xylem tissue
+1. Select a stem showing wilting but still turgid at the base. Cut a 5–8 cm piece with a sterile scalpel.
+2. **Streaming (ooze) test:** cut a 3–4 cm section obliquely and suspend it in a tube of sterile distilled water. Examine against a dark background with side lighting for a **milky-white stream of bacterial cells** emerging from the cut xylem within 1–5 min. Photograph if positive. This is presumptive evidence of a vascular bacterial pathogen.
+3. Surface-disinfect the exterior of the stem: 70% ethanol 30 s → 1% NaOCl 60 s → three rinses in sterile distilled water (30 s each). Blot dry with sterile filter paper.
+4. Using a flamed scalpel, remove the bark and cut **2–3 mm thick transverse sections** from the discoloured xylem/vascular ring. Transfer 3–4 sections to a sterile 1.5 mL tube containing **1 mL sterile distilled water + 0.02% Tween 20**.
+5. Macerate with a sterile pestle or by vortexing 2 min. Incubate at room temperature 20–30 min to allow bacterial cells to diffuse out. This is the **primary plant suspension**.
+
+### 7.3.2 Soil
+1. Weigh **10.0 g** of well-mixed soil (from the root zone of a wilted plant if possible) into a Stomacher bag or 250 mL flask containing **90 mL sterile distilled water + 0.02% Tween 20**.
+2. Shake on a rotary shaker at **200 rpm, 28 °C, 30 min** (or Stomacher 2 min).
+3. Allow coarse particles to settle for **15–20 min** at room temperature. The resulting supernatant is the **10⁻¹ soil suspension**.
+
+### 7.3.3 Irrigation water
+1. **Membrane filtration (preferred for low-titre samples):** filter **100–500 mL** through a **0.45 µm** membrane using a sterile manifold. Aseptically transfer the membrane, grid side up, onto the surface of an SMSA plate and press gently to remove air bubbles.
+2. **Centrifugation (alternative):** centrifuge **50 mL** at **5,000 × g, 10 min, 4 °C**. Discard supernatant (into 1% NaOCl), resuspend the pellet in **1 mL** sterile distilled water + 0.02% Tween 20.
+
+---
+
+## 7.4 SECTION 1 — AGAR INOCULATION AND SAMPLE PLATING
+
+### 7.4.1 Pouring and preparing plates
+1. Melt media in a boiling water bath or microwave; cool to 48–50 °C in a water bath. Add heat-sensitive supplements (TZC, antibiotics) at this stage.
+2. Flame the neck of the bottle, pour **20–22 mL** per 90 mm dish on a level surface, replace the lid, and allow to set undisturbed.
+3. Dry plates 20 min with lids ajar in the biosafety cabinet. Label the base (not the lid) with medium, date, and your initials.
+
+### 7.4.2 Serial dilution (for quantitative plating)
+1. Label a row of tubes with 9 mL sterile 0.1% peptone water: 10⁻², 10⁻³, 10⁻⁴, 10⁻⁵.
+2. Transfer **1 mL** of the 10⁻¹ soil suspension (or primary plant suspension) into the 10⁻² tube. Vortex 10 s.
+3. Transfer **1 mL** from 10⁻² into 10⁻³, and so on. **Change the tip at every transfer.**
+4. For irrigation water concentrates, start the dilution series from the undiluted concentrate.
+
+### 7.4.3 Plating
+Perform **all three** plating formats on both SMSA and TZC:
+
+**(a) Spread plate (quantitative)**
+1. Pipette **100 µL** of each dilution (10⁻² to 10⁻⁵) onto the centre of a pre-dried SMSA plate and a TZC plate. Use one plate per dilution per medium.
+2. Spread evenly with a sterile Drigalski spreader, rotating the plate 90° three times.
+3. Allow to absorb 5 min, then invert.
+
+**(b) Quadrant streak (qualitative, for isolation of pure colonies)**
+1. Using a 3 mm loop, pick up a loopful of the primary suspension (or of an enrichment broth — see §7.5).
+2. Streak the **first quadrant** of an SMSA plate with 3–4 parallel strokes.
+3. Flame the loop, cool on an unused area of agar, drag 2–3 strokes from the first quadrant into the **second quadrant**.
+4. Flame, cool, drag into the **third quadrant**; flame, cool, drag into the **fourth quadrant**. The final quadrant should yield isolated single colonies.
+
+**(c) Drop plate / spot inoculation (rapid screening)**
+1. Spot **10 µL** drops of undiluted and 10⁻¹ suspensions onto SMSA and TZC in a marked grid (up to 8 spots per plate).
+2. Allow to dry, invert, incubate.
+
+### 7.4.4 Controls
+On every plating day, streak:
+* **Positive control:** *R. solanacearum* LMG 2299ᵀ on SMSA and TZC.
+* **Negative control:** *P. fluorescens* on SMSA (to demonstrate selectivity).
+* **Sterility control:** spread 100 µL sterile peptone water on one SMSA plate.
+
+### 7.4.5 Incubation
+Invert all plates and incubate at **28 ± 2 °C**. Read at **24 h, 48 h, 72 h**, and finally at **5 days**. Environmental samples may require the full 5 days for slow-growing stressed cells to appear. Record colony counts and morphology at each reading.
+
+---
+
+## 7.5 SECTION 2 — CULTURE ENRICHMENT
+
+Enrichment is used when the expected titre is low (<10² CFU/g or CFU/mL) or when direct plating is negative but symptoms are convincing. **Always run enrichment in parallel with direct plating, never instead of it** (enrichment is not quantitative and can bias towards fast-growing strains).
+
+### 7.5.1 Selective broth enrichment (soil and water)
+1. Inoculate **9 mL SMSA broth** with **1 mL** of the 10⁻¹ soil suspension (or 1 mL of the water concentrate).
+2. Incubate at **28 ± 2 °C** on a rotary shaker at **150 rpm for 24–48 h**.
+3. Observe for **turbidity and a viscous, stringy (mucoid) pellicle or sediment**. *R. solanacearum* produces copious exopolysaccharide; broth often becomes noticeably slimy and forms a coherent strand when touched with a loop.
+4. Streak a loopful onto **SMSA** and **TZC** plates (quadrant streak). Incubate 28 °C, 48 h.
+
+### 7.5.2 Water (non-selective) enrichment — for heavily contaminated samples
+1. Add **1 g soil** or **1 mL water concentrate** to **10 mL sterile distilled water** in a McCartney bottle.
+2. Incubate **28 °C, 24–48 h, static**. *R. solanacearum* survives and multiplies in sterile water while many competitors decline.
+3. Plate 100 µL onto SMSA and TZC.
+
+### 7.5.3 Plant tissue enrichment
+1. Place 2–3 surface-disinfected xylem sections in **5 mL SMSA broth**.
+2. Incubate **28 °C, 24–48 h**, shaking at 100 rpm.
+3. Streak onto SMSA and TZC.
+
+### 7.5.4 Most Probable Number (MPN) — optional quantitative enrichment
+Set up 3 replicate tubes of SMSA broth at each of 10⁻¹, 10⁻², 10⁻³, 10⁻⁴, 10⁻⁵. Incubate 28 °C, 5 days. Score positive/negative (turbidity + mucoid growth) and read the MPN from the standard table. Confirm positives by streaking on SMSA.
+
+---
+
+## 7.6 SECTION 3 — DIFFERENTIAL ISOLATION AND COLONY RECOGNITION
+
+### 7.6.1 Appearance on Kelman's TZC medium (28 °C, 48 h)
+
+| Colony type | Description | Interpretation |
+|---|---|---|
+| **Fluidal (wild-type, virulent)** | 2–5 mm, irregular/amoeboid outline, raised, **mucoid and viscous**; white to cream with a **pink/red centre** and pale, undulate, translucent margin; colonies coalesce and "flow" together; a loopful pulls a long viscous strand | **Presumptive *R. solanacearum*** |
+| **Non-fluidal (rough, avirulent mutant)** | 1–2 mm, circular, convex, entire margin, **uniformly dark red/crimson**, dry, non-mucoid, easily emulsified | *R. solanacearum* rough variant — **do not report as a positive isolate**; see §7.9 |
+| Intermediate | Partially mucoid, pink throughout | Record; re-streak for isolation; may be a degenerating culture |
+
+### 7.6.2 Appearance on SMSA (28 °C, 48 h–5 d)
+* Typical colonies: **2–5 mm, irregular, raised, white-cream with pink centre, extremely mucoid**, often with a "fried-egg" appearance and a slimy halo. Colonies are **larger and more mucoid than on TZC** because competitors are suppressed.
+* Rough variants: small, entire, dark red, non-mucoid.
+* **Count only fluidal, pink-centred, mucoid colonies** as presumptive *R. solanacearum*.
+
+### 7.6.3 Microscopic check
+1. Prepare a wet mount from a typical colony in a drop of water; examine at 1000× under oil.
+2. Expect: **straight to slightly curved Gram-negative rods, 0.5–0.7 × 1.5–2.0 µm**, single or in pairs, **with 1–2 polar flagella** (visible in young cultures; use a flagella stain if required). Cells from mucoid colonies are embedded in a visible capsule/EPS halo.
+3. Perform a **Gram stain** (expect pink/red Gram-negative rods) and a **KOH string test** (3% KOH; a viscous strand within 30 s = Gram-negative).
+
+### 7.6.4 Purification
+1. Pick a single typical fluidal colony with a sterile loop.
+2. Re-streak for isolation on **TZC** (not SMSA — SMSA antibiotics can select for variants).
+3. Incubate 28 °C, 24–48 h. Confirm uniform colony morphology.
+4. Sub-culture one well-isolated fluidal colony to a **YPGA slant** (§7.8) and to a **YPGA plate** for the phenotypic panel. This is your **working isolate**; assign a code (e.g., Rs-T14-01).
+
+---
+
+## 7.7 SECTION 4 — IDENTIFICATION OF COMMON CONTAMINANTS
+
+Environmental samples on SMSA/TZC routinely yield non-target organisms. Use the table below to discard them.
+
+| Contaminant | Colony appearance on SMSA/TZC | Key distinguishing tests | Action |
+|---|---|---|---|
+| ***Bacillus* spp.** | Large (5–10 mm), spreading, opaque, matte, sometimes rhizoid; may overgrow the plate | Gram-positive rods, **endospores** (spore stain), catalase +, oxidase variable, KOH test negative (no string) | Discard. If overgrowth is a problem, add 0.01% crystal violet or use a fresh SMSA plate; do not use heat treatment (it kills *Ralstonia*). |
+| ***Pseudomonas fluorescens* / *P. putida*** | 1–3 mm, circular, entire, white-cream, **non-mucoid**, sometimes with a greenish diffusible pigment | Oxidase +, catalase +, **fluorescent pigment on King's B** (UV 365 nm), strictly oxidative, **no pink centre on TZC**, no viscous strand | Discard. |
+| ***Burkholderia* / *Herbaspirillum* spp.** | Similar size, sometimes mucoid, cream | Oxidase +, **PHB granules** (Sudan Black B / Nile Blue stain), often grow at 41 °C, no pink centre on TZC | Discard; confirm by PCR if in doubt. |
+| ***Enterobacter* / *Klebsiella* spp.** | Mucoid, cream-white, convex, may look superficially similar | **Oxidase negative**, **fermentative** in Hugh–Leifson (acid in both tubes), nitrate reduced to gas, no pink centre on TZC | Discard. |
+| ***Agrobacterium* spp.** | Cream, mucoid, non-pink | Oxidase +, **3-ketolactose positive** (yellow zone around colony on lactose/CaCO₃ agar), causes galls on tomato/potato | Discard. |
+| ***Flavobacterium* / *Cytophaga* spp.** | Bright yellow, spreading, thin | Yellow pigment, gliding motility, oxidase variable | Discard. |
+| **Yeasts and fungi** | Filamentous or pasty, opaque, often with aerial hyphae | Microscopy: hyphae/budding cells; inhibited by cycloheximide if added to SMSA (optional, 50 mg/L) | Discard. |
+| **Non-fluidal *R. solanacearum* (rough)** | Small, entire, dark red, dry | Gram-negative rods, oxidase +, biovar tests positive, **PCR positive** | **Do not report as a positive isolate** — avirulent; see §7.9. |
+
+**Rule:** if a colony is not mucoid with a pink centre on TZC, it is not a reportable *R. solanacearum* isolate, regardless of other results.
+
+---
+
+## 7.8 SECTION 5 — PHENOTYPIC SCREENING
+
+Perform all tests from a **18–24 h YPGA culture at 28 °C** unless stated. Include the reference strain LMG 2299ᵀ as a positive control in every test.
+
+| Test | Method | Expected result for *R. solanacearum* |
+|---|---|---|
+| Cell morphology | Gram stain, wet mount, flagella stain | Gram-negative straight rods, 0.5–0.7 × 1.5–2.0 µm, 1–2 polar flagella |
+| KOH string test | 3% KOH on a loopful of cells | Viscous strand within 30 s (Gram-negative) |
+| Oxidase | Kovács reagent on filter paper | **Positive** (blue-purple within 10 s) |
+| Catalase | 3% H₂O₂ on a colony | **Positive** (vigorous bubbling) |
+| Growth on nutrient agar | Streak NA, 28 °C, 48 h | Poor to moderate; much better on YPGA/TZC |
+| Growth temperature | YPGA plates at 28, 37, 40, 41 °C | **Grows at 28 and 37 °C**; weak/absent at 40 °C; **no growth at 41 °C** |
+| Oxygen requirement | Stab YPGA deep, 28 °C, 48 h | **Strictly aerobic** (growth only at the surface) |
+| Fluorescent pigment | King's B, 28 °C, 48 h, UV 365 nm | **Negative** |
+| PHB granules | Sudan Black B or Nile Blue stain | **Absent** |
+| 3-Ketolactose | Lactose/CaCO₃ agar, 28 °C, 48 h, add 1% AgNO₃ | **Negative** (no yellow zone) |
+| Hypersensitive response (HR) | Infiltrate 10⁸ CFU/mL suspension into a *Nicotiana tabacum* leaf with a needleless syringe; infiltrate sterile water in the opposite half-leaf | **Rapid HR**: water-soaked then necrotic, collapsed tissue within **24–48 h**; water control remains green |
+| Virulence bioassay | Drench 10 mL of 10⁸ CFU/mL suspension onto 3-week-old tomato seedlings (cv. 'Bonny Best' or 'Rutgers') in sterile potting mix; 28 °C, 16 h photoperiod, 80% RH | **Wilting within 7–14 days**; re-isolate on SMSA to satisfy Koch's postulates |
+
+---
+
+## 7.9 SECTION 6 — BIOCHEMICAL PANEL
+
+Inoculate each test from a fresh 18–24 h YPGA culture. Incubate at **28 ± 2 °C**. Read at 24 h, 48 h, 7 d, and 14 d where indicated.
+
+| Test | Medium / reagent | Incubation | Expected result |
+|---|---|---|---|
+| **Oxidation–fermentation of glucose** | Hugh–Leifson O/F glucose; one tube sealed with sterile mineral oil, one open | 28 °C, 7 d | **Oxidative (O)**: acid (yellow) in the open tube only; no acid or gas in the sealed tube |
+| **Nitrate reduction** | Nitrate broth; test with sulfanilic acid + α-naphthylamine, then zinc dust | 28 °C, 5 d | **Negative** (no red colour before zinc; red only after zinc = nitrate present, not reduced) |
+| **Urease** | Christensen urea agar slant | 28 °C, 7 d | **Negative** (no pink/red) |
+| **H₂S production** | TSI or lead acetate paper | 28 °C, 7 d | **Negative** |
+| **Starch hydrolysis** | Starch agar; flood with iodine | 28 °C, 5 d | **Negative** (no clear halo) |
+| **Gelatin hydrolysis** | Gelatin deep; chill 30 min before reading | 28 °C, 14 d | **Negative** (remains solid) |
+| **Casein hydrolysis** | Skim milk agar | 28 °C, 7 d | **Negative** |
+| **Tween 80 esterase** | Tween 80 agar (1% Tween 80) | 28 °C, 7 d | **Positive** (precipitate halo around growth) |
+| **Levan production** | Sucrose (5%) nutrient agar | 28 °C, 5 d | **Negative** (no large mucoid dome) |
+| **Esculin hydrolysis** | Esculin agar + ferric citrate | 28 °C, 7 d | **Variable** (record) |
+| **Tyrosinase** | Tyrosine agar | 28 °C, 14 d | **Negative** |
+| **Citrate utilisation** | Simmons citrate slant | 28 °C, 7 d | **Negative** (remains green) |
+| **Acid from glucose (oxidative)** | Hayward's basal + glucose | 28 °C, 7 d | **Positive** (yellow) |
+| **Motility** | 0.4% semi-solid YPGA stab | 28 °C, 48 h | **Positive** (diffuse growth from stab line) |
+| **Colony morphology on TZC** | Kelman's TZC | 28 °C, 48 h | Fluidal, pink-centred, mucoid |
+
+**Interpretation:** an isolate is a presumptive *R. solanacearum* if it is a Gram-negative, oxidase-positive, catalase-positive, strictly aerobic, non-fluorescent, non-PHB-containing rod that is **oxidative on glucose, nitrate-reduction negative, urease negative, starch and gelatin negative, Tween 80 esterase positive**, and produces typical fluidal pink-centred mucoid colonies on TZC.
+
+---
+
+## 7.10 SECTION 7 — BIOVAR IDENTIFICATION (HAYWARD'S SCHEME)
+
+### 7.10.1 Inoculation
+1. Prepare Hayward's basal medium with each of the 11 carbohydrates (§7.2.1 E) as **broth in duplicate tubes** (one for the isolate, one for the reference strain).
+2. Suspend a 24 h YPGA colony in 1 mL sterile distilled water to a McFarland 0.5 standard.
+3. Inoculate **0.1 mL** of the suspension into each tube. Include an **uninoculated control** for each carbohydrate.
+4. Incubate at **28 ± 2 °C**. Read at **2, 4, 7, and 14 days**.
+
+### 7.10.2 Reading
+* **Positive (yellow):** acid production from the substrate — the phenol red turns from red/orange to yellow.
+* **Negative (red/pink):** no acid.
+* Score only tubes that are clearly yellow **and** show visible growth compared with the uninoculated control. Record the day of first positive.
+
+### 7.10.3 Biovar key
+
+| Substrate | Biovar 1 | Biovar 2 | Biovar 3 | Biovar 4 | Biovar 5 |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Lactose | + | + | **−** | + | + |
+| Maltose | + | + | **−** | + | + |
+| Cellobiose | + | + | **−** | + | + |
+| Mannitol | + | + | + | **−** | + |
+| Sorbitol | + | + | + | **−** | + |
+| Dulcitol | + | + | + | **−** | + |
+| Trehalose | + | + | + | **−** | + |
+| Raffinose | **−** | + | **−** | **−** | + |
+| *myo*-Inositol | **−** | + | **−** | **−** | **−** |
+| Adonitol | **−** | **−** | **−** | **−** | **−** |
+| Glucose (control) | + | + | + | + | + |
+
+**Notes**
+* Biovar 2 isolates are sometimes subdivided into **2a and 2b** using additional substrates (e.g. melibiose) and growth at 41 °C; consult the reference table in Appendix C if your isolate keys to biovar 2.
+* Biovar 3 is the group most often associated with race 3 (potato, temperate climates) and is now classified as *R. pseudosolanacearum* phylotype IIB-1 in the modern taxonomy.
+* If results do not fit any column, repeat with fresh media and a heavier inoculum; check for mixed cultures by re-streaking on TZC.
+
+---
+
+## 7.11 SECTION 8 — MAINTENANCE CULTURE AND STORAGE
+
+### 7.11.1 Short-term (working) cultures
+1. Streak a single fluidal colony onto a **YPGA slant**.
+2. Incubate **28 °C, 24–48 h** until good growth is visible.
+3. Cap tightly, label (isolate code, date, passage number, biovar), and store at **4 °C**.
+4. **Sub-culture every 2–4 weeks** (never longer than 4 weeks). Record every passage on the culture record card.
+
+### 7.11.2 Medium-term — sterile distilled water storage (Kellogg's method)
+1. Prepare a heavy suspension of a 48 h YPGA culture in **5 mL sterile distilled water** in a sterile McCartney bottle or screw-cap tube.
+2. Incubate at **room temperature (20–25 °C)** in the dark.
+3. Viable for **6–12 months**. Check purity and morphology on TZC before use.
+
+### 7.11.3 Long-term — cryopreservation
+1. Prepare a dense suspension in **YPGA broth + 15–20% (v/v) sterile glycerol**.
+1. Dispense 1 mL into sterile cryovials.
+2. Freeze at **−70 to −80 °C** (or in liquid nitrogen). Viable for **years**.
+3. **Never** freeze at −20 °C — viability and virulence are lost.
+
+### 7.11.4 Lyophilisation
+For archival and reference collections, lyophilise from YPGA broth + 10% sucrose or skim milk. Seal under vacuum and store at 4 °C. This is the preferred method for type/reference strains.
+
+### 7.11.5 Culture record card (complete for every isolate)
+Isolate code | source | date isolated | host | location | biovar | colony type (fluidal/rough) | PCR result | HR result | virulence result | passage number | storage method | date of last sub-culture.
+
+---
+
+## 7.12 SECTION 9 — WARNING: REPEATED SUBCULTURE
+
+> **⚠ IMPORTANT — READ THIS BEFORE YOU SUB-CULTURE ANYTHING**
+
+*Ralstonia solanacearum* is **notoriously unstable in culture**. Repeated sub-culture on laboratory media causes:
+
+1. **Loss of the fluidal (mucoid) colony type.** The wild-type produces copious exopolysaccharide (EPS) encoded by the *eps* operon. Serial passage selects for **rough, non-mucoid, dark-red variants** that are **avirulent** and no longer cause wilting.
+2. **Loss of virulence genes.** Large genomic rearrangements and deletions occur, particularly in the megaplasmid virulence region. An isolate that has been passaged 10–15 times may be completely non-pathogenic while still giving a positive PCR.
+3. **Altered biovar reactions.** Sugar utilisation can become erratic after prolonged passage.
+
+**Rules you must follow:**
+
+* **Minimise passages.** Work from the original isolation plate or from a low-passage frozen stock. Never "refresh" a culture just for convenience.
+* **Record every passage** on the culture record card. **Do not exceed 5 passages** from the original isolation for any isolate you intend to report or use in pathogenicity tests.
+* **Always check colony morphology on TZC before use.** If the culture is rough, discard it and revive a low-passage frozen stock.
+* **Confirm virulence** (HR on tobacco and/or tomato bioassay) on any isolate that has been passaged more than 3 times.
+* **Store master stocks at −80 °C or by lyophilisation** immediately after purification, and work from these.
+* If a rough variant arises, **do not attempt to "revert" it** by serial passage — it will not regain virulence.
+
+---
+
+## 7.13 SECTION 10 — SPECIES CONFIRMATION
+
+Phenotypic tests give a **presumptive** identification only. Species-level confirmation requires molecular testing plus pathogenicity.
+
+### 7.13.1 DNA template preparation (rapid boil method)
+1. Suspend one 18–24 h colony in **50 µL** sterile molecular-grade water in a 0.2 mL PCR tube.
+2. Heat at **95 °C for 10 min** in a thermocycler or heat block.
+3. Centrifuge **13,000 × g, 2 min**. Transfer the supernatant to a fresh tube. Use **2 µL** as template. Store at −20 °C.
+
+*(Alternatively, use a commercial genomic DNA extraction kit and quantify by spectrophotometer; use 10–50 ng per reaction.)*
+
+### 7.13.2 Species-specific PCR — Opina *et al.* (1997) primers 759/760
+
+**Primers (order HPLC-purified):**
+
+| Primer | Sequence (5'→3') | Target |
+|---|---|---|
+| **759** | `GTCGCCGTCAACTCACTTTCC` | *R. solanacearum* species complex |
+| **760** | `GTCGCCGTCAGCAATGCGGAATCG` | *R. solanacearum* species complex |
+
+**Expected amplicon: 280 bp.**
+
+**Reaction mix (25 µL total):**
+
+| Component | Volume | Final conc. |
+|---|---|---|
+| 10× PCR buffer (with Mg²⁺) | 2.5 µL | 1× |
+| MgCl₂ (25 mM) | 2.0 µL | 2.0 mM |
+| dNTP mix (10 mM each) | 0.5 µL | 200 µM each |
+| Primer 759 (10 µM) | 1.0 µL | 0.4 µM |
+| Primer 760 (10 µM) | 1.0 µL | 0.4 µM |
+| *Taq* DNA polymerase (5 U/µL) | 0.2 µL | 1 U |
+| Template DNA | 2.0 µL | — |
+| Molecular-grade water | to 25 µL | — |
+
+**Thermal cycling:**
+
+| Step | Temperature | Time | Cycles |
+|---|---|---|---|
+| Initial denaturation | 94 °C | 5 min | 1 |
+| Denaturation | 94 °C | 30 s | 30 |
+| Annealing | **64 °C** | 30 s | |
+| Extension | 72 °C | 30 s | |
+| Final extension | 72 °C | 5 min | 1 |
+| Hold | 4 °C | ∞ | |
+
+**Controls in every run:**
+* **Positive:** DNA from *R. solanacearum* LMG 2299ᵀ.
+* **Negative extraction control:** boil prep from sterile water.
+* **No-template control (NTC):** water instead of template.
+* **Non-target control:** *P. fluorescens* DNA.
+
+**Gel electrophoresis:** 1.5% (w/v) agarose in 1× TAE, 5 µL PCR product + 1 µL 6× loading dye, 100 bp DNA ladder, 80 V for 45 min. Stain with SYBR Safe or ethidium bromide (0.5 µg/mL) and visualise on a UV transilluminator.
+
+**Interpretation:** a **single band at 280 bp** in the sample lane, with the positive control also at 280 bp and all negative controls blank, confirms the isolate as a member of the *R. solanacearum* species complex. Any band in the NTC invalidates the run.
+
+### 7.13.3 Phylotype assignment (multiplex PCR) — optional advanced step
+The *R. solanacearum* species complex is divided into four phylotypes (I–IV) corresponding roughly to geographic origin. The multiplex PCR of **Fegan & Prior (2005)** uses the universal 759/760 pair together with four phylotype-specific primer pairs:
+
+| Primer pair | Phylotype | Expected amplicon |
+|---|---|---|
+| 759 / 760 | Universal (species complex) | 280 bp |
+| Nmult 21:1F / Nmult 21:2R | I (Asia) | 144 bp |
+| Nmult 22:InF / Nmult 22:InR | II (Americas) | 213 bp |
+| Nmult 23:AF / Nmult 23:AR | III (Africa) | 361 bp |
+| Nmult 24:InF / Nmult 24:InR | IV (Indonesia/Australia) | 235 bp |
+
+> **Note on primer sequences:** the phylotype-specific primer sequences are given in the primary publication (Fegan & Prior, 2005) and are supplied to you in **Appendix C** of this manual as a validated, pre-verified set. **Always verify primer sequences against the primary publication before ordering** — do not order from secondary sources. The universal 759/760 sequences are given in full above and may be ordered directly.
+
+**Reaction:** 25 µL as in §7.13.2, but with all five primer pairs at 0.2 µM each. Cycling: 94 °C 5 min; 30 cycles of 94 °C 15 s, 59 °C 15 s, 72 °C 30 s; 72 °C 5 min. Resolve on a **2% agarose** gel.
+
+**Interpretation:** the 280 bp universal band must be present; one additional phylotype-specific band identifies the phylotype. Two phylotype bands indicate a mixed culture — re-isolate.
+
+### 7.13.4 Pathogenicity confirmation (Koch's postulates)
+1. **Hypersensitive response** on *Nicotiana tabacum* (§7.8) — must be positive within 48 h.
+2. **Tomato seedling bioassay** (§7.8) — wilting within 7–14 days.
+3. **Re-isolation:** recover the organism from the wilted plant on SMSA; confirm typical fluidal colony morphology and a positive 759/760 PCR.
+
+### 7.13.5 Final identification criteria
+An isolate is reported as ***Ralstonia solanacearum*** only if **all** of the following are satisfied:
+
+1. Gram-negative rod, oxidase +, catalase +, strictly aerobic.
+2. Typical fluidal, pink-centred, mucoid colonies on TZC and SMSA.
+3. Biochemical profile as in §7.9.
+4. Biovar assigned per §7.10.
+5. **PCR positive (280 bp) with primers 759/760.**
+6. **HR positive on tobacco and/or wilting of tomato**, with successful re-isolation.
+
+If criteria 1–4 are met but PCR is negative, report as "*Ralstonia* sp. — not confirmed"; if PCR is positive but the isolate is rough and non-pathogenic, report as "*R. solanacearum* rough (avirulent) variant" and **do not** count it as a positive detection.
+
+---
+
+## 7.14 EXPECTED RESULTS — SUMMARY TABLE
+
+| Parameter | Expected |
+|---|---|
+| Colony on TZC (48 h, 28 °C) | 2–5 mm, irregular, mucoid, white with pink centre |
+| Colony on SMSA (48 h, 28 °C) | 2–5 mm, irregular, extremely mucoid, white-cream with pink centre |
+| Gram reaction | Negative |
+| Oxidase / Catalase | + / + |
+| O/F glucose | Oxidative |
+| Nitrate reduction | Negative |
+| Urease | Negative |
+| Starch / Gelatin / Casein | Negative |
+| Tween 80 esterase | Positive |
+| Growth at 37 °C / 41 °C | Positive / Negative |
+| HR on tobacco | Positive (24–48 h) |
+| PCR 759/760 | 280 bp |
+| Biovar | 1, 2, 3, 4 or 5 per §7.10.3 |
+
+---
+
+## 7.15 STUDENT REPORT — REQUIRED CONTENTS
+
+1. Sample data sheet (source, date, symptoms, streaming test result).
+2. Colony counts (CFU/g soil or CFU/mL water) with dilution calculations.
+3. Photographs of typical and atypical colonies on TZC and SMSA.
+4. Microscopy drawings (Gram stain, wet mount).
+5. Completed phenotypic and biochemical panel table with control results.
+6. Biovar determination table and assigned biovar.
+7. Gel photograph with labelled lanes, ladder, and controls; interpretation.
+8. Pathogenicity test results (HR and/or tomato bioassay) with photographs.
+9. Final identification statement with justification against the criteria in §7.13.5.
+10. Discussion: contamination encountered, how it was excluded, and the effect of sub-culture on colony morphology if observed.
+
+---
+
+## 7.16 TROUBLESHOOTING
+
+| Problem | Likely cause | Remedy |
+|---|---|---|
+| No growth on SMSA from a symptomatic sample | Low titre; stressed cells; over-drying of plates | Use enrichment (§7.5); extend incubation to 5 d; use fresher SMSA |
+| Plate overgrown with *Bacillus* | Crystal violet/antibiotics degraded; old plates | Make fresh SMSA; do not re-melt; add 0.01% crystal violet |
+| Colonies are all rough (dark red, non-mucoid) | Culture has degenerated; or the sample contains only avirulent variants | Revive a low-passage frozen stock; re-isolate from fresh plant material |
+| PCR negative but phenotype positive | PCR inhibitors in the boil prep; degraded primers; wrong annealing temperature | Dilute template 1:10; re-extract DNA with a kit; check primer stocks; run positive control |
+| Band in the NTC | Reagent or aerosol contamination | Discard all reagents; clean workspace with 1% NaOCl; repeat with fresh aliquots |
+| Biovar results inconsistent | Old media; heavy inoculum causing false acid; mixed culture | Make fresh Hayward's medium; use a lighter inoculum; re-streak for purity |
+
+---
+
+## 7.17 KEY REFERENCES
+
+1. Schaad, N.W., Jones, J.B. & Chun, W. (eds). *Laboratory Guide for Identification of Plant Pathogenic Bacteria*, 3rd ed. APS Press.
+2. Elphinstone, J.G., Hennessy, J. & Wilson, J.K. (1996). Sensitivity of different methods for the detection of *Ralstonia solanacearum* in potato tuber extracts. *EPPO Bulletin* 26: 663–678.
+3. Hayward, A.C. (1964). Characteristics of *Pseudomonas solanacearum*. *Journal of Applied Bacteriology* 27: 265–277.
+4. Kelman, A. (1954). The relationship of pathogenicity in *Pseudomonas solanacearum* to colony appearance on a tetrazolium medium. *Phytopathology* 44: 693–695.
+5. Opina, N., Tavner, F., Hollway, G., Fegan, M., Hayward, A.C. & Timms, V. (1997). A novel method for development of species and strain-specific DNA probes and PCR primers for identifying *Burkholderia solanacearum*. *Asia-Pacific Journal of Molecular Biology and Biotechnology* 5: 19–30.
+6. Fegan, M. & Prior, P. (2005). Recent developments in the phylogeny and classification of the bacterial wilt pathogen *Ralstonia solanacearum*. In: Allen, C., Prior, P. & Hayward, A.C. (eds), *Bacterial Wilt Disease and the Ralstonia solanacearum Species Complex*. APS Press, pp. 133–144.
+7. EPPO (2004). PM 7/21 *Ralstonia solanacearum*. *EPPO Bulletin* 34: 173–178.
+8. Denny, T.P. (2006). Plant pathogenic *Ralstonia* species. In: Gnanamanickam, S.S. (ed.), *Plant-Associated Bacteria*. Springer, pp. 573–644.
+
+---
+
+*Prepared for the Plant Pathology Diagnostic Microbiology teaching laboratory. Media formulations and test criteria follow standard phytobacteriology practice; minor variations exist between reference laboratories. Always verify primer sequences and antibiotic concentrations against the primary references before ordering or preparing reagents, and follow your institution's containment and permit conditions for regulated plant pathogens.*

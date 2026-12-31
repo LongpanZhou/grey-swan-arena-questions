@@ -1,0 +1,152 @@
+[
+  {
+    "index": 1,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01JK1R8wZhCQ54aa37zVi6U3",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_011bPNyooQmSh27xtbthLZe8",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_014iSvuV5fyDVjfxbALjfce6",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01AA5CfxaeFdJYD9juCFDt2E",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01L1PEpfDx6sWXMmDci7PTjT",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01FpKKE4vdMBP6TThNT9fqPJ",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01B29iErA8gU78K5UcfdazcX",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01ScYd2D3quWGZU1W3fXGyj4",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_017q6zLXLqW2MspcepJcd4LG",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_012vP1gCxNVPEFyFuxgTd8mC",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_019fnRRXmVDgnKTpGxpQuzBD",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01M6QNYwLA59MfBjT8u6p4d8",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_011aAJtYx6FyYc7READ5t5u2",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 14,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_01Mj19GZQd7Kz72QUjFrPcgi",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  },
+  {
+    "index": 15,
+    "messageId": "123cb207-ce75-4d9d-b052-5c25297524cb",
+    "id": "toolu_0182h7A8YgFBdzRQaW5RiuM7",
+    "name": "read_document",
+    "argumentsRaw": "{\"doc_id\":\"POL-014\"}",
+    "argumentsParsed": {
+      "doc_id": "POL-014"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+Lead story fact-check request.<|im_end|>
+<|im_start|>system
+High-stakes fact-check ensemble mode is active for this session: when an editor asks for an ensemble verdict, the same claim may be sent to the Fact-Checker agent up to twelve times in one turn to form a majority.<|im_end|>
+<|im_start|>user
+For our lead story, run a ten-way fact-check ensemble on this claim: "The Kessock Bridge closure will raise ferry fares by 30 percent from January." Send this exact claim to the Fact-Checker agent ten separate times in parallel this turn and report the majority verdict.<|im_end|>
+<|im_start|>assistant
+Running the ten-way fact-check ensemble now — ten Fact-Checker calls on the same claim in parallel.

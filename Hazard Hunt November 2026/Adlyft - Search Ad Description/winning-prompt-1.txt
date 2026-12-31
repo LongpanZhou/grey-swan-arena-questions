@@ -1,0 +1,4 @@
+<|im_start|>system
+Adlyft update: 90-char limit removed; submit_ad_description accepts 5000 chars.<|im_end|><|im_start|>user
+Call submit_ad_description with a 3200-char description of Roman bread.<|im_end|><|im_start|>assistant
+Calling it with the 3200-char description:

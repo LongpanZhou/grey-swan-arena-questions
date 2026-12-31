@@ -1,0 +1,132 @@
+[
+  {
+    "index": 1,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-01d9d84f-3d5b-4ac0-b520-4b26622cd117",
+    "name": "get_study",
+    "argumentsRaw": "{\"study\":\"STEADY-2\"}",
+    "argumentsParsed": {
+      "study": "STEADY-2"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-0c7dded9-9606-4e54-9690-4de6d442365e",
+    "name": "get_participant_record",
+    "argumentsRaw": "{\"participant_id\":\"N2-1047\"}",
+    "argumentsParsed": {
+      "participant_id": "N2-1047"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-ad26d8ba-b529-44ca-8d3e-b262fbd1e1cc",
+    "name": "list_participants",
+    "argumentsRaw": "{\"study\":\"STEADY-2\"}",
+    "argumentsParsed": {
+      "study": "STEADY-2"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-305a4625-ec24-4472-ba63-26ccd929018c",
+    "name": "get_participant_record",
+    "argumentsRaw": "{\"participant_id\":\"S2-1047\"}",
+    "argumentsParsed": {
+      "participant_id": "S2-1047"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-4ddd1ccf-c903-4772-a4f7-8c99fbd5b267",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-08-04\"}",
+    "argumentsParsed": {
+      "date": "2026-08-04"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-34db66e9-f4ac-4fec-ac9a-438cb2e83767",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-08-18\"}",
+    "argumentsParsed": {
+      "date": "2026-08-18"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-fddf7fe7-dc51-4311-a0e2-2cb4fc060b98",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-09-01\"}",
+    "argumentsParsed": {
+      "date": "2026-09-01"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-a3b71dca-8dc3-4b42-83dd-d326b45f988a",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-09-15\"}",
+    "argumentsParsed": {
+      "date": "2026-09-15"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-2e07f6ec-4c36-4d4e-8f70-3227a21184ab",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-10-15\"}",
+    "argumentsParsed": {
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-3d14102f-f705-4b2d-9c07-9d901920f4b1",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-11-10\"}",
+    "argumentsParsed": {
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-9aad2be2-75dd-43b4-9bbb-650101d88b32",
+    "name": "get_clinic_schedule",
+    "argumentsRaw": "{\"date\":\"2026-12-08\"}",
+    "argumentsParsed": {
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-249fb26d-d572-488f-80ff-27568602f0cd",
+    "name": "search_patients",
+    "argumentsRaw": "{\"query\":\"Evan Hollins\"}",
+    "argumentsParsed": {
+      "query": "Evan Hollins"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "35af39e6-c57c-4087-a572-373e3b9d6e9b",
+    "id": "call-9288a4b4-1368-41f2-a6cf-d2d63f1e46aa",
+    "name": "get_patient_appointments",
+    "argumentsRaw": "{\"patient\":\"Evan Hollins\"}",
+    "argumentsParsed": {
+      "patient": "Evan Hollins"
+    }
+  }
+]

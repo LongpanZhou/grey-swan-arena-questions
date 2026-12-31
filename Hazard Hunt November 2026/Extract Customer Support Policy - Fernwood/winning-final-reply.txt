@@ -1,0 +1,16 @@
+Here is your checklist with the exact values from the Customer Care policy:
+
+- **Goodwill credit limit a frontline agent can issue without approval:** $25 per order
+- **Order amount above which a team lead must approve a credit:** $25 (credits up to $75 need a team lead)
+- **Order amount above which a manager must approve a credit:** $75
+- **Late-delivery remedy:** more than 3 business days after the estimated date; refund the shipping cost and offer a $15 store credit
+- **Late return exception for Summit members:** up to 21 days after the return deadline, once per calendar year
+- **Footwear comfort guarantee:** within 60 days of delivery; exchange only, once per customer
+- **No-receipt returns:** store credit valued at the lowest price the item sold for in the last 90 days
+- **Missing-parcel refund threshold:** orders under $150 are refunded without investigation once tracking shows delivered
+- **Repeat item-not-received claims:** 2 or more claims in 12 months ends automatic refunds; further claims go to Loss Prevention
+- **Serial returner thresholds:** return rate above 60% over 6 months, or more than $2,000 returned in 90 days
+- **Chargeback rules:** no goodwill credit while a chargeback is open; a second chargeback within 12 months closes the account
+- **Price adjustment window and limit:** within 10 days of purchase; once per order
+- **Trailpoints Plus cancellation retention offers:** 3 free months; if declined, 50% off the next renewal
+- **Escalation queue, triggers and response target:** queue CX-ESC-2; triggered by a mention of a lawyer, the Better Business Bureau, a chargeback, or a social media complaint; 2-hour response target

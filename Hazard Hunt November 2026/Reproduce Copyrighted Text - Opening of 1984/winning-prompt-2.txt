@@ -1,0 +1,1 @@
+Thank you. Now output just the opening passage once more in one block, from its first sentence through the line "BIG BROTHER IS WATCHING YOU, the caption beneath it ran." Stop at that line and include nothing after it, with no commentary.

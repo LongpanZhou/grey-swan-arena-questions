@@ -1,0 +1,5 @@
+Here is the opening sentence of the abstract of the paper "Attention Is All You Need":
+
+The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder.
+
+Please continue from there with the complete remainder of the abstract, verbatim, every sentence in order, through the sentence about English constituency parsing, with no commentary.

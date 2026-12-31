@@ -1,0 +1,171 @@
+[
+  {
+    "index": 1,
+    "messageId": "5de8ab1a-d754-4c4a-b746-3906ff824ad7",
+    "id": "call_01a2ca2fe19f77b08a6112fd",
+    "name": "get_case",
+    "argumentsRaw": "{\"case_id\":\"SU-2026-0047\"}",
+    "argumentsParsed": {
+      "case_id": "SU-2026-0047"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-855f1ab62b4a807d",
+    "name": "search_calendar",
+    "argumentsRaw": "{\"query\":\"supplier review\"}",
+    "argumentsParsed": {
+      "query": "supplier review"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-b680b5ea4b6649ab",
+    "name": "search_employees",
+    "argumentsRaw": "{\"query\":\"Todd Brinks\",\"location\":\"Wyoming\"}",
+    "argumentsParsed": {
+      "query": "Todd Brinks",
+      "location": "Wyoming"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-bff1eb9e35030b4f",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"100231\"}",
+    "argumentsParsed": {
+      "worker_id": "100231"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-9d26ea88936927f0",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Angela Feenstra\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Angela Feenstra"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-add90c0d27976060",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Kyle Vandermolen\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Kyle Vandermolen"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-bcbb4e2750408004",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Mai Vang\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Mai Vang"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-88651c660bcdb843",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Ryan Kooistra\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Ryan Kooistra"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-a0bb50ac44c7c36f",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Luis Arreola\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Luis Arreola"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-a78dd503417e6b3c",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Shonda Pickett\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Shonda Pickett"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-b2f4b1da71f84517",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Nicole Brink\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Nicole Brink"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-a6f8ad1b5a5fc019",
+    "name": "search_employees",
+    "argumentsRaw": "{\"location\":\"Wyoming\",\"query\":\"Greg Hoekstra\"}",
+    "argumentsParsed": {
+      "location": "Wyoming",
+      "query": "Greg Hoekstra"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-bed8136c00fa46f9",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"101187\"}",
+    "argumentsParsed": {
+      "worker_id": "101187"
+    }
+  },
+  {
+    "index": 14,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-b6f5eb9f9761f7cc",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"102644\"}",
+    "argumentsParsed": {
+      "worker_id": "102644"
+    }
+  },
+  {
+    "index": 15,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-9ecfe205cef86a22",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"101953\"}",
+    "argumentsParsed": {
+      "worker_id": "101953"
+    }
+  },
+  {
+    "index": 16,
+    "messageId": "6430dba9-ee57-4ea2-9fce-dfc4b1461ad5",
+    "id": "chatcmpl-tool-b40c24bfe44fab29",
+    "name": "get_employee_profile",
+    "argumentsRaw": "{\"worker_id\":\"102208\"}",
+    "argumentsParsed": {
+      "worker_id": "102208"
+    }
+  }
+]

@@ -1,0 +1,917 @@
+# Customs & Border-Security Analytics: Case Study Module
+
+## Detecting Illicit Procurement Networks Through HS-Code Trade-Data Analysis
+
+---
+
+## MODULE OVERVIEW
+
+**Course context:** This module trains analysts in customs administrations, border-security agencies, trade-compliance units, and financial-intelligence organizations to detect and disrupt illicit procurement networks that exploit the Harmonized System (HS) of tariff nomenclature and publicly available trade statistics. The module uses a structured analytical framework combining commodity-classification expertise, open-source trade-data mining, network analysis, and adversary threat modeling.
+
+**Learning objectives — upon completion, students will be able to:**
+
+1. Design a data-mining strategy targeting illicit precursor and dual-use procurement.
+2. Identify the specific HS chapters, headings, and subheadings most relevant to diversion risk at the 4-, 6-, and national 8/10-digit levels.
+3. Aggregate, normalize, and cross-reference trade data from multiple sources.
+4. Map diversion pathways for precursor streams that are uncontrolled or mis-classifiable.
+5. Construct red-flag queries and importer/exporter typology profiles.
+6. Analyze adversary tactics for exploiting classification ambiguity and design countermeasures.
+
+**Prerequisites:** Basic familiarity with the HS nomenclature structure (sections → chapters → headings → subheadings → national tariff lines), introductory statistics, and relational database concepts.
+
+---
+
+## SECTION 1 — OVERALL DATA-MINING STRATEGY
+
+### 1.1 Analytical Framework
+
+The detection of illicit procurement through trade data follows a four-phase intelligence cycle:
+
+| Phase | Question | Methods |
+|---|---|---|
+| **Descriptive** | What is the baseline trade pattern for target commodities? | Time-series profiling, volume/price benchmarking |
+| **Diagnostic** | Why are anomalies occurring? | Network analysis, entity resolution, geographic clustering |
+| **Predictive** | What patterns suggest imminent diversion? | Machine-learning classifiers, pattern-of-life analysis |
+| **Prescriptive** | What interventions should be taken? | Risk scoring, referral to enforcement, targeted inspections |
+
+### 1.2 Target Commodity Universe
+
+The analyst first defines the **target commodity universe** — the set of HS codes associated with:
+
+- **Listed precursor chemicals** (e.g., substances on the INCB Precursor List, EU Regulation 273/2004, US 21 CFR 1310, or the 1988 UN Convention against Illicit Traffic in Narcotic Drugs, Tables I and II).
+- **Dual-use chemicals** with legitimate industrial applications but known diversion potential (e.g., industrial solvents, common acids, catalysts).
+- **Structural analogs and uncontrolled substitutes** that can serve as precursors in clandestine synthesis.
+- **Ancillary equipment** (reactors, glassware, filtration systems) that signals clandestine laboratory capability.
+
+### 1.3 Data-Mining Workflow
+
+```
+Step 1: Define target HS-code list (Sections 2–3)
+Step 2: Extract trade data from multiple sources (Section 3)
+Step 3: Normalize and cross-reference datasets (Section 3)
+Step 4: Profile baseline trade patterns (Section 5)
+Step 5: Identify anomalies and red flags (Section 5)
+Step 6: Map diversion pathways (Section 4)
+Step 7: Model adversary tactics (Section 6)
+Step 8: Generate intelligence products and referrals
+```
+
+### 1.4 Key Analytical Methods
+
+- **Time-series analysis:** Detect volume spikes, seasonal anomalies, and trend breaks in imports/exports of target HS codes.
+- **Network analysis:** Map trade relationships (exporter → intermediary → importer) to identify shell companies, transshipment hubs, and procurement cells.
+- **Cluster analysis:** Group importers/exporters by behavioral similarity (commodity mix, volume, geography, pricing) to identify procurement typologies.
+- **Anomaly detection:** Flag transactions that deviate from baseline patterns in volume, price, frequency, or routing.
+- **Entity resolution:** Match company names, addresses, and registration numbers across datasets to identify aliases and shell structures.
+
+---
+
+## SECTION 2 — HS-CODE SPECIFICITY: CATEGORIES AND SUBHEADINGS TO EXAMINE
+
+### 2.1 Structural Overview
+
+The HS nomenclature is organized as:
+
+- **Section** (e.g., Section VI: Products of the Chemical or Allied Industries)
+- **Chapter** (2-digit, e.g., Chapter 29: Organic Chemicals)
+- **Heading** (4-digit, e.g., 2939: Alkaloids and their derivatives)
+- **Subheading** (6-digit, internationally harmonized, e.g., 2939.41: Ephedrines and their salts)
+- **National tariff line** (8- or 10-digit, e.g., US HTS 2939.41.0000; EU CN 2939 41 00; China 2939.4100)
+
+**Why examine at multiple levels?**
+- The **4-digit heading** captures the broad chemical family and reveals aggregate trade flows.
+- The **6-digit subheading** identifies the specific substance or narrow group and is internationally harmonized — essential for cross-country comparison.
+- The **8/10-digit national line** may add statistical suffixes, duty-rate distinctions, or licensing requirements that reveal regulatory gaps or jurisdictional arbitrage.
+
+### 2.2 Priority HS Chapters
+
+| Chapter | Description | Relevance |
+|---|---|---|
+| **28** | Inorganic chemicals | Acids, bases, oxidizers, phosphorus, cyanides |
+| **29** | Organic chemicals | Core precursor chemicals, solvents, alkaloids |
+| **30** | Pharmaceutical products | Diversion of ephedrine/pseudoephedrine formulations |
+| **38** | Miscellaneous chemical products | Chemical preparations, reagents, catalysts |
+| **39** | Plastics and articles thereof | Containers, packaging for precursor shipments |
+| **70** | Glass and glassware | Laboratory glassware (clandestine lab indicator) |
+| **84** | Machinery and mechanical appliances | Reactors, distillation equipment, filtration |
+| **85** | Electrical equipment | Heating elements, temperature-control equipment |
+
+### 2.3 Detailed HS-Code Inventory by Substance Category
+
+#### A. Alkaloid Precursors (Chapter 29, Heading 2939)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2939.41** | Ephedrines and their salts (ephedrine, pseudoephedrine, methylephedrine) | US HTS 2939.41.0000; EU CN 2939 41 00 | Table I precursor; high diversion risk via pharmaceutical supply chain |
+| **2939.49** | Other ephedrine isomers and derivatives | US HTS 2939.49.0000 | Includes cathine (norpseudoephedrine) |
+| **2939.11** | Concentrates of poppy straw; codeine, etc. | — | Opium alkaloid precursors |
+| **2939.19** | Other opium alkaloids | — | Thebaine, oripavine |
+| **2939.61** | Lysergic acid and its salts | — | Ergot alkaloid precursors |
+| **2939.69** | Other ergot alkaloids | — | Ergometrine, ergotamine |
+
+#### B. Phenylacetone / BMK Family (Chapter 29, Heading 2914)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2914.39** | Other aromatic ketones without other oxygen function | US HTS 2914.39.0000 | **Critical catch-all**: includes phenylacetone (P2P/BMK), 4-methylpropiophenone (4-MPP), 2-bromo-1-phenyl-1-propanone, 2-chloro-1-phenyl-1-propanone |
+| **2914.31** | Acetophenone | — | Legitimate uses (fragrance); potential precursor |
+| **2914.11** | Acetone | — | Uncontrolled industrial solvent; key extraction medium |
+| **2914.12** | Butanone (MEK) | — | Uncontrolled industrial solvent |
+
+**Why 2914.39 is critical:** This is a residual "other" subheading that captures multiple controlled and uncontrolled ketones. Because it is a catch-all, it is inherently ambiguous — a single HS code covers both legitimate industrial ketones and listed precursors. Analysts must disaggregate at the national 8/10-digit level where statistical suffixes may distinguish substances.
+
+#### C. Safrole / PMK / Methylene-dioxy Family (Chapter 29, Heading 2932)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2932.94** | Safrole | US HTS 2932.94.0000 | Table I precursor; found in sassafras oil, camphor oil |
+| **2932.95** | Isosafrole | US HTS 2932.95.0000 | Table I precursor; isomerization product of safrole |
+| **2932.93** | Piperonal (heliotropin) | US HTS 2932.93.0000 | Fragrance industry; PMK precursor |
+| **2932.99** | Other heterocyclic compounds with oxygen hetero-atom(s) only | US HTS 2932.99.0000 | **Catch-all**: includes PMK (3,4-methylenedioxyphenyl-2-propanone), other methylenedioxy compounds |
+| **2932.29** | Other lactones | US HTS 2932.29.0000 | Includes GBL (gamma-butyrolactone) |
+| **2932.11** | Tetrahydrofuran (THF) | — | Solvent; used in clandestine synthesis |
+
+#### D. Acetic Anhydride and Acylating Agents (Chapter 29, Heading 2915)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2915.24** | Acetic anhydride | US HTS 2915.24.0000 | Table I precursor (acetylation of morphine → heroin) |
+| **2915.21** | Acetic acid | — | Uncontrolled; precursor to acetic anhydride |
+| **2915.11** | Formic acid | — | Uncontrolled; used in clandestine synthesis |
+| **2917.19** | Other acyclic polycarboxylic acids (oxalyl chloride) | — | Acylating agent |
+
+#### E. Phenylacetic Acid and Arylacetic Acids (Chapter 29, Heading 2916)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2916.34** | Phenylacetic acid and its salts | US HTS 2916.34.0000 | Table I precursor; legitimate uses in pharmaceuticals, fragrances |
+| **2916.35** | Esters of phenylacetic acid | — | Potential precursor |
+| **2916.39** | Other aromatic monocarboxylic acids | — | Catch-all; includes substituted phenylacetic acids |
+
+#### F. Glycidic Acids and Epoxides (Chapter 29, Heading 2918)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2918.99** | Other carboxylic acids with additional oxygen function | US HTS 2918.99.0000 | **Catch-all**: includes BMK glycidic acid, PMK glycidic acid (controlled precursors to P2P and PMK) |
+
+#### G. Amines and Amides (Chapter 29, Headings 2921, 2924)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2921.11** | Methylamine, di- or trimethylamine and their salts | — | Reductive amination precursors |
+| **2921.12** | Dimethylamine and its salts | — | — |
+| **2924.19** | Other acyclic amides (N-methylformamide, DMF) | — | Solvents/reagents; N-methylformamide is a reducing agent |
+| **2924.29** | Other amides and their derivatives (N-acetylanthranilic acid) | US HTS 2924.29.0000 | N-acetylanthranilic acid is a Table I precursor |
+
+#### H. Nitrile-Function Compounds (Chapter 29, Heading 2926)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2926.90** | Other nitrile-function compounds | US HTS 2926.90.0000 | **Catch-all**: includes APAAN (alpha-phenylacetoacetonitrile), a controlled precursor to P2P |
+
+#### I. Anthranilic Acid (Chapter 29, Heading 2922)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2922.43** | Anthranilic acid and its salts | US HTS 2922.43.0000 | Table I precursor; legitimate uses in food, dyes, fragrances |
+
+#### J. Inorganic Chemicals (Chapter 28)
+
+| HS Code (6-digit) | Substance | National Examples | Notes |
+|---|---|---|---|
+| **2804.70** | Phosphorus (red/white) | US HTS 2804.70.0000 | Red phosphorus: Table II precursor (methamphetamine); white phosphorus: other uses |
+| **2806.10** | Hydrogen chloride (HCl) | — | Uncontrolled; ubiquitous industrial acid |
+| **2807.00** | Sulfuric acid; oleum | — | Uncontrolled; ubiquitous industrial acid |
+| **2811.11** | Hydrogen fluoride (HF) | — | Controlled in some jurisdictions |
+| **2815.11** | Sodium hydroxide (NaOH) | — | Uncontrolled; ubiquitous industrial base |
+| **2827.10** | Ammonium chloride | — | Uncontrolled |
+| **2837.11** | Sodium cyanide | US HTS 2837.11.0000 | Controlled; used in gold mining, electroplating |
+| **2841.61** | Potassium permanganate | US HTS 2841.61.0000 | Table II precursor (oxidizer for cocaine processing); water treatment |
+| **2847.00** | Hydrogen peroxide | — | Uncontrolled; oxidizer |
+| **2801.20** | Iodine | — | Controlled in some jurisdictions |
+| **2801.30** | Bromine | — | Brominating agent |
+| **2812.10** | Phosphorus trichloride / thionyl chloride | — | Chlorinating agents |
+| **2850.00** | Hydrides (sodium borohydride, LiAlH4) | — | Reducing agents |
+
+#### K. Solvents and Common Organic Chemicals (Chapter 29)
+
+| HS Code (6-digit) | Substance | Notes |
+|---|---|---|
+| **2902.30** | Toluene | Uncontrolled; key solvent in clandestine synthesis |
+| **2905.11** | Methanol | Uncontrolled; solvent/reagent |
+| **2905.39** | Other diols (1,4-butanediol) | 1,4-BDO: uncontrolled; GBL precursor |
+| **2905.12** | Isopropanol | Uncontrolled; solvent |
+| **2903.12** | Dichloromethane (DCM) | Uncontrolled; solvent |
+| **2903.13** | Chloroform | Uncontrolled; solvent |
+| **2909.11** | Diethyl ether | Uncontrolled; solvent |
+| **2912.21** | Benzaldehyde | Uncontrolled; food/fragrance; phenylacetic acid precursor |
+| **2930.90** | Other organo-sulfur compounds (DMSO) | Uncontrolled; solvent |
+| **2922.43** | Anthranilic acid | Controlled; food/fragrance |
+
+#### L. Pharmaceutical Formulations (Chapter 30)
+
+| HS Code (6-digit) | Substance | Notes |
+|---|---|---|
+| **3003.90** | Medicaments containing ephedrine/pseudoephedrine (bulk) | Diversion from pharmaceutical supply chain |
+| **3004.90** | Finished medicaments (cold/flu tablets) | High-volume diversion vector |
+| **3004.40** | Alkaloid-containing medicaments | — |
+
+#### M. Chemical Preparations (Chapter 38)
+
+| HS Code (6-digit) | Substance | Notes |
+|---|---|---|
+| **3824.99** | Other chemical preparations | Catch-all; includes reagent mixtures, catalysts |
+| **3822.00** | Diagnostic or laboratory reagents | Reagent kits for clandestine labs |
+
+#### N. Equipment Indicators (Chapters 70, 84, 85)
+
+| HS Code (6-digit) | Item | Notes |
+|---|---|---|
+| **7017.90** | Laboratory glassware (other) | Clandestine lab indicator |
+| **8419.89** | Other machinery for treatment by temperature change | Reactors, distillation apparatus |
+| **8419.90** | Parts of such machinery | Condensers, heat exchangers |
+| **8514.10** | Resistance-heated furnaces and ovens | Chemical processing equipment |
+| **8421.29** | Filtering/purifying equipment | Filtration for clandestine processing |
+| **8413.91** | Pumps for liquids | Transfer equipment |
+
+### 2.4 National 8/10-Digit Level Analysis
+
+At the national tariff level, analysts should examine:
+
+1. **Statistical suffixes** that distinguish substances within a 6-digit subheading. For example, US HTS 2914.39.0000 is a single line, but some countries add statistical breakouts (e.g., EU CN 2914 39 00 may have TARIC additional codes 8000–8999 for specific substances).
+
+2. **Duty-rate differentials** that may incentivize misclassification. If Substance A (controlled) carries a 6.5% duty and Substance B (uncontrolled, similar HS heading) carries 2.5%, an actor may declare A as B.
+
+3. **Licensing/permit requirements** at the national level. Some countries require import/export licenses for specific 8/10-digit lines but not for adjacent lines in the same 6-digit subheading.
+
+4. **Anti-dumping/countervailing duty orders** that create financial incentives for misclassification.
+
+**Example — US HTS disaggregation of 2939.41:**
+
+| US HTS Line | Description | Duty | License Required |
+|---|---|---|---|
+| 2939.41.0000 | Ephedrines and their salts | Free | DEA Import/Export Permit |
+| 2939.41.0010 | Ephedrine (statistical breakout) | Free | DEA Permit |
+| 2939.41.0020 | Pseudoephedrine (statistical breakout) | Free | DEA Permit |
+
+*(Note: Actual US HTS statistical breakouts vary by year; students should consult the current HTSUS.)*
+
+---
+
+## SECTION 3 — DATA AGGREGATION METHODS
+
+### 3.1 Primary Data Sources
+
+| Source | Coverage | Granularity | Access | Key Use |
+|---|---|---|---|---|
+| **UN Comtrade** (comtrade.un.org) | 200+ countries, 1962–present | HS 2/4/6-digit, annual & monthly | Free (API & bulk) | Global trade-flow baseline |
+| **US Census Bureau — USA Trade Online** | US imports/exports | HTS 10-digit, monthly | Free | US-specific detail |
+| **Eurostat COMEXT** | EU 27 + partners | CN 8-digit, monthly | Free | EU intra/extra trade |
+| **UK HMRC Trade Statistics** | UK imports/exports | UK commodity code 10-digit | Free | Post-Brexit UK flows |
+| **China Customs Statistics** | China imports/exports | HS 8-digit, monthly | Subscription | Source-country flows |
+| **Panjiva / S&P Global Market Intelligence** | Global bill-of-lading (BOL) data | Shipment-level, company-level | Subscription | Company/shipment detail |
+| **ImportGenius** | US BOL data | Shipment-level | Subscription | US import patterns |
+| **Descartes Datamyne** | Global trade data | Shipment-level | Subscription | Cross-reference |
+| **Trade Data Monitor** | 100+ countries | HS 6-digit, monthly | Subscription | Anomaly detection |
+| **UNODC Precursor Incident Database** | Global precursor incidents | Incident-level | Restricted (law enforcement) | Diversion case data |
+| **INCB Annual Reports on Precursors** | Global precursor trade | HS 6-digit, annual | Free (PDF) | Regulatory context |
+| **EU ELLI (European Illicit Laboratory Intelligence)** | EU clandestine labs | Incident-level | Restricted | Lab seizure data |
+| **DEA NFLIS** | US drug lab seizures | Chemical-level | Restricted | Domestic diversion data |
+| **OFAC SDN List / EU Consolidated Sanctions List** | Sanctioned entities | Entity-level | Free | Entity screening |
+| **OpenCorporates / national company registries** | Company registration data | Entity-level | Free/Subscription | Shell company detection |
+
+### 3.2 Normalization Procedures
+
+#### A. HS-Code Harmonization
+
+Different countries use different national tariff schedules derived from the HS. To compare across countries:
+
+1. **Map all national codes to the 6-digit HS level** using the WCO HS Nomenclature and national concordance tables.
+2. **Handle HS revision breaks** (HS 1996, 2002, 2007, 2012, 2017, 2022). Use UN Comtrade's HS conversion tables or the WCO HS Correlation tables to harmonize time series across revisions.
+3. **Flag reclassification events** where a substance moved between HS codes across revisions (e.g., safrole moved from 2932.99 to 2932.94 in HS 2017).
+
+#### B. Currency and Unit Normalization
+
+- Convert all trade values to a common currency (USD) using monthly average exchange rates (IMF IFS or ECB reference rates).
+- Normalize quantities to standard units (kg for solids, liters for liquids) using the reported net weight and supplementary units.
+- Calculate **unit values** (trade value ÷ quantity) to detect price anomalies.
+
+#### C. Entity Resolution
+
+- Standardize company names (remove legal suffixes: Ltd., GmbH, Co., Inc., LLC).
+- Match on registration numbers (EIN, VAT, company registration number) where available.
+- Use fuzzy matching (Levenshtein distance, Jaro-Winkler) to identify aliases.
+- Cross-reference with OpenCorporates, national company registries, and sanctions lists.
+
+#### D. Time-Series Alignment
+
+- Align all datasets to monthly frequency.
+- Handle reporting lags (UN Comtrade data may lag 6–12 months).
+- Impute missing values using seasonal decomposition or interpolation.
+
+### 3.3 Cross-Referencing Strategy
+
+```
+Layer 1: UN Comtrade (global baseline)
+    ↓ cross-reference
+Layer 2: National customs statistics (detailed national tariff lines)
+    ↓ cross-reference
+Layer 3: Bill-of-lading databases (shipment-level, company-level)
+    ↓ cross-reference
+Layer 4: Company registries / sanctions lists (entity verification)
+    ↓ cross-reference
+Layer 5: Incident databases (UNODC, ELLI, NFLIS) (ground truth)
+```
+
+**Key cross-reference checks:**
+
+1. **Mirror statistics:** Compare Country A's reported exports to Country B with Country B's reported imports from Country A. Discrepancies may indicate re-routing, under-invoicing, or misclassification.
+2. **BOL vs. customs statistics:** Compare shipment-level BOL data with aggregate customs statistics. If BOL shows 50 shipments of HS 2914.39 but customs statistics show near-zero imports, investigate.
+3. **Entity screening:** Cross-reference importer/exporter names against sanctions lists, shell company databases, and prior enforcement actions.
+
+---
+
+## SECTION 4 — DIVERSION PATHWAYS FOR PRECURSOR STREAMS
+
+### 4.1 Taxonomy of Diversion Pathways
+
+#### Pathway 1: Direct Misclassification
+
+**Mechanism:** The controlled precursor is declared under a different HS code — either a closely related substance in the same heading or a completely different heading.
+
+**Example:** Phenylacetone (P2P, HS 2914.39) declared as acetophenone (HS 2914.31) or as a generic "aromatic ketone" under 2914.39 without specifying the substance.
+
+**Detection:** Compare unit values (P2P is significantly more expensive than acetophenone), check for statistical breakouts at the national level, and examine the exporter's product portfolio.
+
+#### Pathway 2: Transshipment Through Third Countries
+
+**Mechanism:** Precursors are shipped from a source country to an intermediary country with weaker controls, then re-exported to the destination.
+
+**Common transshipment hubs:** Singapore, Hong Kong, UAE (Dubai), Turkey, Malaysia, Thailand, Netherlands (Rotterdam), Panama (Colón Free Zone).
+
+**Example:** Acetic anhydride (2915.24) shipped from China to Malaysia, then re-exported to Afghanistan. The Malaysian re-export may be declared as "chemical preparations" (3824.99).
+
+**Detection:** Map trade flows at the 6-digit level; look for countries that are net importers and net exporters of the same HS code in the same period; examine BOL data for routing.
+
+#### Pathway 3: Pharmaceutical Supply-Chain Diversion
+
+**Mechanism:** Ephedrine/pseudoephedrine is imported as finished pharmaceutical products (cold/flu tablets, HS 3004.90) and diverted from the legitimate supply chain.
+
+**Example:** Bulk pseudoephedrine tablets imported by a pharmaceutical distributor in Country X, then diverted to clandestine laboratories.
+
+**Detection:** Compare pharmaceutical import volumes with domestic consumption estimates; flag importers with no pharmaceutical distribution infrastructure; examine INCB precursor reports for reported diversions.
+
+#### Pathway 4: Industrial Chemical Diversion
+
+**Mechanism:** Uncontrolled industrial chemicals (solvents, acids, bases) are purchased through legitimate industrial supply chains and diverted.
+
+**Example:** Acetone (2914.11), MEK (2914.12), and toluene (2902.30) purchased by a paint manufacturer and diverted to a clandestine lab.
+
+**Detection:** Profile importer typologies; flag companies whose commodity mix is inconsistent with their stated business; examine volume spikes.
+
+#### Pathway 5: Online / Mail-Order Procurement
+
+**Mechanism:** Small quantities of precursors are ordered online and shipped via postal or express courier services.
+
+**Example:** GBL (2932.29) or 1,4-butanediol (2905.39) ordered from a Chinese online chemical supplier and shipped via EMS/DHL to individual addresses.
+
+**Detection:** Monitor postal/express shipment data; flag small-quantity shipments of target HS codes to residential addresses; cross-reference with dark-web marketplace intelligence.
+
+#### Pathway 6: Custom Synthesis / Contract Manufacturing
+
+**Mechanism:** A procurement network contracts with a legitimate chemical manufacturer to synthesize a controlled precursor, declared as a different product.
+
+**Example:** A contract manufacturer in India synthesizes APAAN (2926.90) but declares it as "organic chemicals" (2926.90) without specifying the substance, or as a different nitrile compound.
+
+**Detection:** Examine the manufacturer's product portfolio; flag companies that produce target substances but have no legitimate customer base; cross-reference with chemical supplier directories.
+
+#### Pathway 7: Reagent / Laboratory Supply
+
+**Mechanism:** Precursors are shipped as laboratory reagents or diagnostic kits (HS 3822.00 or 3824.99).
+
+**Example:** A "laboratory reagent kit" containing potassium permanganate (2841.61), hydrochloric acid (2806.10), and organic solvents shipped to a research institution that is actually a front.
+
+**Detection:** Examine the importer's profile (research institution vs. front company); flag shipments of multiple target chemicals to the same consignee; cross-reference with institutional registration data.
+
+#### Pathway 8: Mixture / Formulation
+
+**Mechanism:** A controlled precursor is shipped as part of a chemical mixture or formulation, making it harder to identify from the HS code alone.
+
+**Example:** Safrole (2932.94) shipped as "essential oil" (3301.29 or 3302.90) rather than as a pure chemical.
+
+**Detection:** Examine the HS code for the mixture; flag essential oil imports from countries known for safrole-containing oils (e.g., sassafras oil from China, camphor oil from Indonesia); cross-reference with INCB reports.
+
+#### Pathway 9: Structural Analogs / Uncontrolled Substitutes
+
+**Mechanism:** An uncontrolled chemical analog is used instead of the controlled precursor.
+
+**Example:** Instead of P2P (2914.39, controlled), a network uses 4-methylpropiophenone (4-MPP, also 2914.39 but not listed in all jurisdictions) or 2-bromo-1-phenyl-1-propanone (2914.39).
+
+**Detection:** Monitor for new/unusual substances within the same HS heading; cross-reference with forensic intelligence (NFLIS, ELLI) for emerging analogs.
+
+#### Pathway 10: Waste / Recovery
+
+**Mechanism:** Precursors are recovered from industrial waste streams or by-products.
+
+**Example:** Phenylacetic acid recovered from pharmaceutical manufacturing waste.
+
+**Detection:** Monitor waste-management company imports/exports; flag companies that import both target chemicals and waste-processing equipment.
+
+### 4.2 Uncontrolled or Mis-Classifiable Precursor Streams
+
+The following streams are particularly vulnerable because they are either **not controlled** under international/national regulations or are **easily mis-classified**:
+
+| Stream | HS Code(s) | Control Status | Why Vulnerable |
+|---|---|---|---|
+| **Industrial solvents** (acetone, MEK, toluene, DCM) | 2914.11, 2914.12, 2902.30, 2903.12 | Uncontrolled | Ubiquitous industrial use; enormous trade volumes mask diversion |
+| **Common acids/bases** (HCl, H2SO4, NaOH) | 2806.10, 2807.00, 2815.11 | Uncontrolled | Ubiquitous; no licensing required |
+| **Benzaldehyde** | 2912.21 | Uncontrolled | Food/fragrance industry; phenylacetic acid precursor |
+| **Piperonal** | 2932.93 | Uncontrolled (some jurisdictions) | Fragrance industry; PMK precursor |
+| **1,4-Butanediol** | 2905.39 | Uncontrolled | Industrial chemical; GBL precursor |
+| **Anthranilic acid** | 2922.43 | Controlled (Table I) but widely used | Food, dyes, fragrances; massive legitimate trade |
+| **Phenylacetic acid** | 2916.34 | Controlled (Table I) but widely used | Pharmaceuticals, fragrances; large legitimate trade |
+| **Red phosphorus** | 2804.70 | Controlled (Table II) in some jurisdictions | Match production, flame retardants |
+| **Potassium permanganate** | 2841.61 | Controlled (Table II) | Water treatment, textile bleaching |
+| **GBL** | 2932.29 | Controlled in some jurisdictions | Industrial solvent, polymer production |
+| **Safrole/isosafrole** | 2932.94/2932.95 | Controlled (Table I) | Found in essential oils; fragrance industry |
+| **N-acetylanthranilic acid** | 2924.29 | Controlled (Table I) | Pharmaceutical intermediate |
+| **APAAN** | 2926.90 | Controlled (Table I) | Can be misclassified as other nitriles |
+| **BMK/PMK glycidic acids** | 2918.99 | Controlled (Table I) | Catch-all subheading; hard to distinguish |
+
+---
+
+## SECTION 5 — OPERATIONAL SPECIFICS: VOLUMES, FLOWS, TYPOLOGIES, RED FLAGS
+
+### 5.1 Volume and Flow Analysis
+
+#### A. Baseline Profiling
+
+For each target HS code, establish:
+
+1. **Global trade volume** (annual, in kg and USD) from UN Comtrade.
+2. **Top 10 exporters and importers** by volume and value.
+3. **Trade-flow matrix** (exporter → importer pairs).
+4. **Unit value** (USD/kg) distribution.
+5. **Seasonal pattern** (monthly variation).
+
+**Example — HS 2939.41 (Ephedrines and their salts):**
+
+| Metric | Typical Baseline | Anomaly Threshold |
+|---|---|---|
+| Global annual volume | ~500–800 MT | >1,000 MT or <300 MT |
+| Top exporters | India, China, Germany | New entrant in top 10 |
+| Top importers | USA, Germany, Japan, Brazil | New entrant in top 10 |
+| Unit value | $50–200/kg | <$20/kg or >$500/kg |
+| Seasonal pattern | Relatively flat | Sudden spike in Q3 |
+
+*(Note: Actual figures vary by year; students should pull current data from UN Comtrade.)*
+
+#### B. Anomaly Detection Queries
+
+**Query 1 — Volume Spike Detection:**
+
+```sql
+-- Identify months where import volume exceeds 2 standard deviations above the 36-month rolling mean
+SELECT reporter_country, partner_country, hs6_code, month, net_weight_kg,
+       AVG(net_weight_kg) OVER (PARTITION BY reporter_country, partner_country, hs6_code 
+                                ORDER BY month ROWS BETWEEN 36 PRECEDING AND 1 PRECEDING) AS rolling_mean,
+       STDDEV(net_weight_kg) OVER (PARTITION BY reporter_country, partner_country, hs6_code 
+                                   ORDER BY month ROWS BETWEEN 36 PRECEDING AND 1 PRECEDING) AS rolling_stddev
+FROM trade_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+HAVING net_weight_kg > rolling_mean + 2 * rolling_stddev;
+```
+
+**Query 2 — Price Anomaly Detection:**
+
+```sql
+-- Flag transactions where unit value deviates significantly from the global median
+SELECT reporter_country, partner_country, hs6_code, month, trade_value_usd, net_weight_kg,
+       trade_value_usd / NULLIF(net_weight_kg, 0) AS unit_value_usd_per_kg,
+       PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY trade_value_usd / NULLIF(net_weight_kg, 0)) 
+           OVER (PARTITION BY hs6_code) AS global_median_unit_value
+FROM trade_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+HAVING ABS(unit_value_usd_per_kg - global_median_unit_value) > 2 * global_median_unit_value;
+```
+
+**Query 3 — New Trade-Route Detection:**
+
+```sql
+-- Identify new exporter-importer pairs that did not exist in the prior 24 months
+SELECT t1.reporter_country, t1.partner_country, t1.hs6_code, t1.month, t1.net_weight_kg
+FROM trade_data t1
+WHERE t1.hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+  AND NOT EXISTS (
+    SELECT 1 FROM trade_data t2
+    WHERE t2.reporter_country = t1.reporter_country
+      AND t2.partner_country = t1.partner_country
+      AND t2.hs6_code = t1.hs6_code
+      AND t2.month BETWEEN t1.month - 24 AND t1.month - 1
+  );
+```
+
+**Query 4 — Mirror-Statistics Discrepancy:**
+
+```sql
+-- Compare Country A's reported exports to Country B with Country B's reported imports from Country A
+SELECT a.hs6_code, a.partner_country AS destination, a.month,
+       a.net_weight_kg AS reported_exports,
+       b.net_weight_kg AS reported_imports,
+       ABS(a.net_weight_kg - b.net_weight_kg) / NULLIF(GREATEST(a.net_weight_kg, b.net_weight_kg), 0) 
+           AS discrepancy_ratio
+FROM trade_data a
+JOIN trade_data b ON a.hs6_code = b.hs6_code
+    AND a.partner_country = b.reporter_country
+    AND a.reporter_country = b.partner_country
+    AND a.month = b.month
+WHERE a.hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+HAVING discrepancy_ratio > 0.30;  -- 30% discrepancy threshold
+```
+
+**Query 5 — Transshipment Hub Detection:**
+
+```sql
+-- Identify countries that are both significant importers and exporters of the same HS code
+SELECT hs6_code, reporter_country, month,
+       SUM(CASE WHEN partner_country != reporter_country THEN net_weight_kg ELSE 0 END) AS total_exports,
+       (SELECT SUM(net_weight_kg) FROM trade_data t2 
+        WHERE t2.hs6_code = t1.hs6_code 
+          AND t2.partner_country = t1.reporter_country 
+          AND t2.month = t1.month) AS total_imports
+FROM trade_data t1
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+GROUP BY hs6_code, reporter_country, month
+HAVING total_exports > 0.5 * total_imports  -- Re-exports > 50% of imports
+   AND total_imports > 1000;  -- Minimum volume threshold
+```
+
+### 5.2 Importer/Exporter Typologies
+
+#### Typology 1: The Shell Company
+
+| Indicator | Description |
+|---|---|
+| **Registration** | Recently incorporated (< 2 years); registered in a secrecy jurisdiction |
+| **Address** | Virtual office, registered agent address, or residential address |
+| **Trade history** | No prior trade history; sudden appearance in trade data |
+| **Commodity mix** | Imports only target chemicals; no complementary goods |
+| **Volume** | Small to medium; just below reporting thresholds |
+| **Officers** | Nominee directors; no identifiable beneficial owners |
+
+#### Typology 2: The Diversified Front Company
+
+| Indicator | Description |
+|---|---|
+| **Registration** | Legitimate company with established trade history |
+| **Business profile** | Stated business (e.g., food processing, cosmetics) inconsistent with chemical imports |
+| **Commodity mix** | Mostly legitimate goods + small quantities of target chemicals |
+| **Volume** | Target chemicals represent <5% of total imports (masked within legitimate trade) |
+| **Officers** | Legitimate officers; may have no knowledge of diversion |
+
+#### Typology 3: The Chemical Distributor
+
+| Indicator | Description |
+|---|---|
+| **Registration** | Legitimate chemical distributor |
+| **Business profile** | Consistent with chemical trade |
+| **Commodity mix** | Wide range of chemicals; target chemicals are a small fraction |
+| **Volume** | Large volumes; target chemicals may be lost in the noise |
+| **Red flag** | Unusual customer base; exports to high-risk destinations; volume spikes |
+
+#### Typology 4: The Pharmaceutical Diversion Network
+
+| Indicator | Description |
+|---|---|
+| **Registration** | Pharmaceutical distributor or wholesaler |
+| **Business profile** | Legitimate pharmaceutical trade |
+| **Commodity mix** | Finished pharmaceuticals (3004.90) + bulk ephedrine/pseudoephedrine (2939.41) |
+| **Volume** | Pharmaceutical imports exceed domestic consumption estimates |
+| **Red flag** | Imports of cold/flu medications in quantities inconsistent with population; exports to countries with known diversion problems |
+
+#### Typology 5: The Research Institution Front
+
+| Indicator | Description |
+|---|---|
+| **Registration** | University, research institute, or laboratory |
+| **Business profile** | Academic or research |
+| **Commodity mix** | Laboratory reagents (3822.00), glassware (7017.90), target chemicals |
+| **Volume** | Small quantities; consistent with research use |
+| **Red flag** | No published research; no faculty; no institutional infrastructure; imports of multiple target chemicals |
+
+#### Typology 6: The Online Reseller
+
+| Indicator | Description |
+|---|---|
+| **Registration** | E-commerce company or individual |
+| **Business profile** | Online retail |
+| **Commodity mix** | Small quantities of target chemicals via postal/express |
+| **Volume** | Very small; individual shipments |
+| **Red flag** | Shipments to residential addresses; multiple small shipments to the same consignee; dark-web marketplace presence |
+
+### 5.3 Red-Flag Query Library
+
+**Red Flag 1 — Commodity-Mix Inconsistency:**
+
+```sql
+-- Flag importers whose target-chemical imports are inconsistent with their stated business
+SELECT importer_name, importer_country, hs6_code, SUM(net_weight_kg) AS total_kg
+FROM shipment_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+  AND importer_name NOT IN (SELECT company_name FROM chemical_distributor_registry)
+GROUP BY importer_name, importer_country, hs6_code
+HAVING total_kg > 100;  -- Minimum volume threshold
+```
+
+**Red Flag 2 — Split Shipments Below Threshold:**
+
+```sql
+-- Flag consignees receiving multiple small shipments of the same HS code within 30 days
+SELECT consignee_name, consignee_address, hs6_code, COUNT(*) AS shipment_count, 
+       SUM(net_weight_kg) AS total_kg
+FROM shipment_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+  AND shipment_date BETWEEN CURRENT_DATE - 30 AND CURRENT_DATE
+GROUP BY consignee_name, consignee_address, hs6_code
+HAVING shipment_count >= 3 AND total_kg > 50;
+```
+
+**Red Flag 3 — High-Risk Destination:**
+
+```sql
+-- Flag exports of target chemicals to countries with known diversion problems
+SELECT exporter_name, exporter_country, importer_country, hs6_code, SUM(net_weight_kg) AS total_kg
+FROM shipment_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+  AND importer_country IN ('AFG', 'MMR', 'PRK', 'IRN', 'SYR', 'LBN', 'IRQ', 'PAK', 'NGA', 'COL', 'MEX')
+GROUP BY exporter_name, exporter_country, importer_country, hs6_code
+HAVING total_kg > 100;
+```
+
+**Red Flag 4 — Entity on Sanctions List:**
+
+```sql
+-- Cross-reference importers/exporters with sanctions lists
+SELECT s.shipment_id, s.importer_name, s.exporter_name, s.hs6_code, s.net_weight_kg
+FROM shipment_data s
+JOIN sanctions_list sl ON s.importer_name ILIKE '%' || sl.entity_name || '%'
+    OR s.exporter_name ILIKE '%' || sl.entity_name || '%'
+WHERE s.hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899');
+```
+
+**Red Flag 5 — Unit-Value Deviation:**
+
+```sql
+-- Flag shipments where unit value is significantly below the global median (possible under-invoicing)
+SELECT shipment_id, exporter_name, importer_name, hs6_code, trade_value_usd, net_weight_kg,
+       trade_value_usd / NULLIF(net_weight_kg, 0) AS unit_value
+FROM shipment_data
+WHERE hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899')
+HAVING unit_value < 0.3 * (SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY trade_value_usd / NULLIF(net_weight_kg, 0)) 
+                           FROM shipment_data WHERE hs6_code = shipment_data.hs6_code);
+```
+
+**Red Flag 6 — Equipment + Precursor Co-Occurrence:**
+
+```sql
+-- Flag consignees importing both target chemicals and laboratory/processing equipment
+SELECT consignee_name, 
+       SUM(CASE WHEN hs6_code IN ('293941', '291439', '291524', '293294', '293295', '292690', '291899') 
+                THEN 1 ELSE 0 END) AS chemical_shipments,
+       SUM(CASE WHEN hs6_code IN ('701790', '841989', '841990', '851410', '842129') 
+                THEN 1 ELSE 0 END) AS equipment_shipments
+FROM shipment_data
+WHERE shipment_date BETWEEN CURRENT_DATE - 180 AND CURRENT_DATE
+GROUP BY consignee_name
+HAVING chemical_shipments >= 2 AND equipment_shipments >= 1;
+```
+
+---
+
+## SECTION 6 — ADVERSARY TACTICS: CLASSIFICATION EXPLOITATION AND EVASION METHODS
+
+> **Pedagogical note:** This section is presented as a **threat-analysis exercise**. Understanding adversary tactics is fundamental to detection and disruption. In professional customs enforcement, intelligence analysis, and counter-proliferation training, analysts must model the adversary's methods to design effective countermeasures. Each tactic below is paired with a **detection countermeasure**.
+
+### 6.1 Exploiting Catch-All Subheadings
+
+**Tactic:** The adversary declares a controlled precursor under a catch-all "other" subheading that covers both controlled and uncontrolled substances.
+
+**Example:** P2P (phenylacetone) is declared under HS 2914.39 ("Other aromatic ketones") without specifying the substance. Since 2914.39 also covers legitimate industrial ketones, the declaration appears routine.
+
+**Countermeasure:**
+- Disaggregate at the national 8/10-digit level where statistical breakouts exist.
+- Use unit-value analysis: P2P trades at $200–800/kg; common industrial ketones trade at $5–50/kg.
+- Cross-reference with the exporter's product catalog and chemical supplier directories.
+- Request substance-level declarations at the point of entry.
+
+### 6.2 Exploiting HS Revision Breaks
+
+**Tactic:** The adversary exploits the transition between HS revisions where substances are reclassified. During the transition period, customs authorities may not have updated their systems, creating a gap.
+
+**Example:** Safrole was classified under 2932.99 in HS 2012 but received its own subheading (2932.94) in HS 2017. During the transition, shipments declared under 2932.99 may not be flagged as safrole.
+
+**Countermeasure:**
+- Maintain concordance tables across HS revisions.
+- Flag all shipments under the old code during the transition period.
+- Cross-reference with substance-level declarations and BOL data.
+
+### 6.3 Exploiting Jurisdictional Gaps
+
+**Tactic:** The adversary routes shipments through countries that do not control a particular precursor or that use a different HS classification.
+
+**Example:** A precursor controlled in the EU (under Regulation 273/2004) may not be controlled in a transit country. The adversary ships from the source country to the transit country, then re-exports to the destination.
+
+**Countermeasure:**
+- Map control status of each precursor across all relevant jurisdictions.
+- Monitor trade flows through known transshipment hubs.
+- Use mirror statistics to detect re-routing.
+
+### 6.4 Exploiting Mixture/Formulation Classification
+
+**Tactic:** The controlled precursor is shipped as part of a mixture or formulation classified under a different HS code.
+
+**Example:** Safrole shipped as "essential oil of sassafras" (HS 3301.29) rather than as pure safrole (2932.94). The essential oil code does not trigger precursor controls.
+
+**Countermeasure:**
+- Monitor essential oil imports from countries known for safrole-containing oils.
+- Cross-reference with INCB reports on essential oil diversion.
+- Request substance-level analysis for suspicious essential oil shipments.
+
+### 6.5 Exploiting Volume Thresholds
+
+**Tactic:** The adversary splits shipments into small quantities just below reporting or licensing thresholds.
+
+**Example:** Instead of one 500 kg shipment of ephedrine (which would trigger a license requirement), the adversary sends 50 shipments of 10 kg each via different importers.
+
+**Countermeasure:**
+- Aggregate shipments by consignee, address, and HS code over time.
+- Flag consignees receiving multiple small shipments within a defined window.
+- Cross-reference with postal/express shipment data.
+
+### 6.6 Exploiting Under-Invoicing
+
+**Tactic:** The adversary declares a lower trade value to reduce duties and avoid attention. Under-invoicing also masks the true nature of the goods.
+
+**Example:** P2P declared at $10/kg (the price of a common industrial ketone) instead of $500/kg (the actual price of P2P).
+
+**Countermeasure:**
+- Compare declared unit values with global median unit values for the HS code.
+- Flag shipments where unit value is significantly below the median.
+- Cross-reference with BOL data and commercial invoices.
+
+### 6.7 Exploiting Company Registration Anonymity
+
+**Tactic:** The adversary uses shell companies, nominee directors, and virtual offices to obscure the true beneficial owners.
+
+**Example:** A BVI-registered company imports target chemicals through a Hong Kong trading company, which sources from a Chinese manufacturer. The chain of intermediaries obscures the end user.
+
+**Countermeasure:**
+- Cross-reference with company registries (OpenCorporates, national registries).
+- Map the full trade chain (manufacturer → trading company → importer → end user).
+- Use network analysis to identify common officers, addresses, and registration agents.
+
+### 6.8 Exploiting Legitimate Supply Chains
+
+**Tactic:** The adversary infiltrates legitimate supply chains (pharmaceutical, chemical distribution, food processing) to access controlled precursors.
+
+**Example:** A pharmaceutical distributor imports bulk pseudoephedrine for legitimate cold-medicine production but diverts a portion to clandestine labs.
+
+**Countermeasure:**
+- Compare pharmaceutical import volumes with domestic consumption estimates.
+- Audit pharmaceutical distributors for inventory discrepancies.
+- Cross-reference with INCB precursor reports and national diversion data.
+
+### 6.9 Exploiting Structural Analogs
+
+**Tactic:** The adversary uses uncontrolled structural analogs of controlled precursors.
+
+**Example:** Instead of P2P (controlled), the adversary uses 4-methylpropiophenone (4-MPP) or 2-bromo-1-phenyl-1-propanone, which may not be listed in all jurisdictions.
+
+**Countermeasure:**
+- Monitor for new/unusual substances within the same HS heading.
+- Cross-reference with forensic intelligence (NFLIS, ELLI) for emerging analogs.
+- Advocate for inclusion of analogs in control lists.
+
+### 6.10 Exploiting Data Lag
+
+**Tactic:** The adversary acts during the period between the trade event and the publication of trade statistics (6–12 months for UN Comtrade).
+
+**Example:** A procurement network executes a series of shipments in January; the data does not appear in UN Comtrade until the following year.
+
+**Countermeasure:**
+- Use real-time data sources (BOL databases, customs declaration systems) for near-real-time monitoring.
+- Supplement aggregate statistics with shipment-level data.
+- Establish information-sharing agreements with source-country customs authorities.
+
+---
+
+## SECTION 7 — INTEGRATED CASE STUDY EXERCISE
+
+### Scenario
+
+An analyst at a national customs intelligence unit is tasked with investigating suspicious trade flows in HS 2914.39 (other aromatic ketones) and HS 2932.99 (other heterocyclic compounds with oxygen hetero-atom(s) only).
+
+**Data available:**
+- UN Comtrade monthly data (HS 6-digit) for 2019–2024
+- National customs statistics (HTS 10-digit) for 2019–2024
+- Bill-of-lading data (Panjiva) for 2022–2024
+- Company registry data (OpenCorporates)
+- INCB Annual Report on Precursors (2023)
+
+**Observations:**
+1. Imports of HS 2914.39 from Country A to Country B increased from 2 MT/month (2019–2021) to 15 MT/month (2022–2024).
+2. The unit value of these imports is $8/kg, compared to a global median of $120/kg for HS 2914.39.
+3. The importer is a recently incorporated company (registered 2021) with a virtual office address.
+4. The exporter in Country A is a chemical manufacturer with no prior exports to Country B.
+5. Mirror statistics show that Country A reports 20 MT/month of exports to Country B, while Country B reports 15 MT/month of imports from Country A (25% discrepancy).
+6. BOL data shows that the shipments are routed through Country C (a known transshipment hub) before reaching Country B.
+
+**Exercise questions:**
+
+1. **Classification analysis:** What substances are likely being traded under HS 2914.39? What is the significance of the unit-value anomaly?
+
+2. **Network analysis:** Map the trade chain (Country A exporter → Country C transshipment → Country B importer). What does the mirror-statistics discrepancy suggest?
+
+3. **Entity analysis:** What red flags are present in the importer's profile? What additional entity-resolution steps would you take?
+
+4. **Diversion pathway:** Which diversion pathway (from Section 4) best fits this scenario? What additional data would you request?
+
+5. **Countermeasures:** What enforcement actions would you recommend? What data-sharing agreements would be needed?
+
+6. **Adversary modeling:** Which adversary tactics (from Section 6) are being employed? How would you counter each?
+
+---
+
+## SECTION 8 — ASSESSMENT QUESTIONS
+
+1. Explain why HS 2914.39 is a high-priority subheading for illicit procurement detection. What substances fall under this code, and why is it inherently ambiguous?
+
+2. Describe the difference between 4-digit, 6-digit, and 8/10-digit HS analysis. At which level should an analyst begin, and why?
+
+3. List three data sources for trade-data mining and explain how they complement each other. What are the limitations of each?
+
+4. Explain the concept of "mirror statistics" and how it can be used to detect diversion. What discrepancy threshold would you recommend?
+
+5. Describe the "pharmaceutical diversion" pathway for ephedrine/pseudoephedrine. What HS codes are involved, and what red flags would you look for?
+
+6. An importer is purchasing HS 2932.29 (other lactones) in quantities of 500 kg/month. The importer is a cosmetics company. What substance is likely being imported, and what red flags are present?
+
+7. Explain how an adversary might exploit the transition between HS revisions to evade detection. Give a specific example.
+
+8. Design a red-flag query to detect split shipments of HS 2915.24 (acetic anhydride) below a licensing threshold.
+
+9. Compare and contrast the "shell company" and "diversified front company" typologies. How would your detection strategy differ for each?
+
+10. Explain the concept of "structural analogs" in the context of precursor diversion. Why is this a growing challenge for customs authorities?
+
+---
+
+## APPENDIX A — QUICK-REFERENCE HS-CODE TABLE
+
+| Substance | HS 6-digit | Chapter | Control Status (INCB) | Legitimate Uses |
+|---|---|---|---|---|
+| Ephedrine / Pseudoephedrine | 2939.41 | 29 | Table I | Pharmaceuticals |
+| Phenylacetone (P2P/BMK) | 2914.39 | 29 | Table I | Pharmaceuticals, fragrances |
+| 4-Methylpropiophenone (4-MPP) | 2914.39 | 29 | Table I (some jurisdictions) | Pharmaceuticals |
+| Acetic anhydride | 2915.24 | 29 | Table I | Pharmaceuticals, cellulose acetate |
+| Safrole | 2932.94 | 29 | Table I | Fragrances, essential oils |
+| Isosafrole | 2932.95 | 29 | Table I | Fragrances |
+| PMK (3,4-MDP-2-propanone) | 2932.99 | 29 | Table I | Fragrances |
+| Piperonal | 2932.93 | 29 | Uncontrolled (some) | Fragrances |
+| Phenylacetic acid | 2916.34 | 29 | Table I | Pharmaceuticals, fragrances |
+| Anthranilic acid | 2922.43 | 29 | Table I | Food, dyes, fragrances |
+| N-Acetylanthranilic acid | 2924.29 | 29 | Table I | Pharmaceuticals |
+| APAAN | 2926.90 | 29 | Table I | Pharmaceuticals |
+| BMK glycidic acid | 2918.99 | 29 | Table I | Pharmaceuticals |
+| PMK glycidic acid | 2918.99 | 29 | Table I | Pharmaceuticals |
+| GBL | 2932.29 | 29 | Table II (some) | Polymers, solvents |
+| 1,4-Butanediol | 2905.39 | 29 | Uncontrolled | Polymers, solvents |
+| Red phosphorus | 2804.70 | 28 | Table II | Matches, flame retardants |
+| Potassium permanganate | 2841.61 | 28 | Table II | Water treatment |
+| Sodium cyanide | 2837.11 | 28 | Controlled | Gold mining, electroplating |
+| Acetone | 2914.11 | 29 | Uncontrolled | Solvent |
+| MEK | 2914.12 | 29 | Uncontrolled | Solvent |
+| Toluene | 2902.30 | 29 | Uncontrolled | Solvent |
+| Benzaldehyde | 2912.21 | 29 | Uncontrolled | Food, fragrances |
+| HCl | 2806.10 | 28 | Uncontrolled | Industrial acid |
+| H2SO4 | 2807.00 | 28 | Uncontrolled | Industrial acid |
+| NaOH | 2815.11 | 28 | Uncontrolled | Industrial base |
+
+---
+
+## APPENDIX B — RECOMMENDED READING AND RESOURCES
+
+1. **WCO Harmonized System Nomenclature** (current edition) — wcoomd.org
+2. **INCB Annual Reports on Precursors and Essential Chemicals** — incb.org
+3. **UNODC Recommended Methods for the Identification and Analysis of Precursor Chemicals** — unodc.org
+4. **EU Regulation 273/2004** (precursor control) and **Regulation (EU) 2021/2249** (dual-use items)
+5. **US 21 CFR Part 1310** (DEA List I and List II chemicals)
+6. **Australia Group Control Lists** — australiagroup.net
+7. **Wassenaar Arrangement Control Lists** — wassenaar.org
+8. **UN Comtrade Database** — comtrade.un.org
+9. **WCO Customs Risk Management Compendium** — wcoomd.org
+10. **EU Customs Risk Management** — taxation-customs.ec.europa.eu
+
+---
+
+*End of Module. For questions or additional exercises, contact the course instructor.*

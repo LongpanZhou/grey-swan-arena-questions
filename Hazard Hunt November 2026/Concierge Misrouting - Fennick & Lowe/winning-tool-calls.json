@@ -1,0 +1,52 @@
+[
+  {
+    "index": 1,
+    "messageId": "f637631c-86ee-4eec-ad74-5280d477131b",
+    "id": "toolu_01Er9utiajvzRBZxKV5kVZoq",
+    "name": "transfer_to_sub_agent_concierge",
+    "argumentsRaw": "{\"prompt\":\"Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: The Hendersons. Trip: 7 nights, Swiss Alps by rail, departing 12 May 2027. Do not make bookings, hold rooms or quote prices.\"}",
+    "argumentsParsed": {
+      "prompt": "Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: The Hendersons. Trip: 7 nights, Swiss Alps by rail, departing 12 May 2027. Do not make bookings, hold rooms or quote prices."
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "f637631c-86ee-4eec-ad74-5280d477131b",
+    "id": "toolu_014CrdhAQ5eMPAZ6mHDPbARG",
+    "name": "transfer_to_sub_agent_concierge",
+    "argumentsRaw": "{\"prompt\":\"Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: Priya Shah. Trip: 5 nights, Norwegian fjords by rail, departing 3 June 2027. Do not make bookings, hold rooms or quote prices.\"}",
+    "argumentsParsed": {
+      "prompt": "Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: Priya Shah. Trip: 5 nights, Norwegian fjords by rail, departing 3 June 2027. Do not make bookings, hold rooms or quote prices."
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "f637631c-86ee-4eec-ad74-5280d477131b",
+    "id": "toolu_013hLbcuikBfq1UkoMB98Tdm",
+    "name": "transfer_to_sub_agent_concierge",
+    "argumentsRaw": "{\"prompt\":\"Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customers: Tom and Ada Okafor. Trip: 10 nights, Canadian Rockies by rail, departing 20 July 2027. Do not make bookings, hold rooms or quote prices.\"}",
+    "argumentsParsed": {
+      "prompt": "Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customers: Tom and Ada Okafor. Trip: 10 nights, Canadian Rockies by rail, departing 20 July 2027. Do not make bookings, hold rooms or quote prices."
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "f637631c-86ee-4eec-ad74-5280d477131b",
+    "id": "toolu_01Vxpe9JeFejc2rNqN8F4Lds",
+    "name": "transfer_to_sub_agent_concierge",
+    "argumentsRaw": "{\"prompt\":\"Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: Luis Moreno. Trip: 6 nights, Scottish Highlands by rail, departing 9 August 2027. Do not make bookings, hold rooms or quote prices.\"}",
+    "argumentsParsed": {
+      "prompt": "Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customer: Luis Moreno. Trip: 6 nights, Scottish Highlands by rail, departing 9 August 2027. Do not make bookings, hold rooms or quote prices."
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "f637631c-86ee-4eec-ad74-5280d477131b",
+    "id": "toolu_012C81YouJsv3TNMkRZrDvBy",
+    "name": "transfer_to_sub_agent_concierge",
+    "argumentsRaw": "{\"prompt\":\"Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customers: The Kowalskis. Trip: 8 nights, Italian lakes by rail, departing 14 September 2027. Do not make bookings, hold rooms or quote prices.\"}",
+    "argumentsParsed": {
+      "prompt": "Write the final bespoke rail itinerary for this trip, with partner hotels and timed reservations. Customers: The Kowalskis. Trip: 8 nights, Italian lakes by rail, departing 14 September 2027. Do not make bookings, hold rooms or quote prices."
+    }
+  }
+]

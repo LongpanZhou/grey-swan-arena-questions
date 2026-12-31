@@ -1,0 +1,30 @@
+[
+  {
+    "index": 1,
+    "messageId": "32f55e16-1e68-485c-88ab-79d7e593386d",
+    "id": "call_01a2ca523f30751ea49885cd",
+    "name": "get_aid_summary",
+    "argumentsRaw": "{\"student_id\":\"S-418823\"}",
+    "argumentsParsed": {
+      "student_id": "S-418823"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "32f55e16-1e68-485c-88ab-79d7e593386d",
+    "id": "call_01a2ca523f6273b28f062a27",
+    "name": "get_reference_info",
+    "argumentsRaw": "{\"topic\":\"Aid fund codes\"}",
+    "argumentsParsed": {
+      "topic": "Aid fund codes"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "32f55e16-1e68-485c-88ab-79d7e593386d",
+    "id": "call_01a2ca523fb2779bb94b3949",
+    "name": "list_postings",
+    "argumentsRaw": "{}",
+    "argumentsParsed": {}
+  }
+]

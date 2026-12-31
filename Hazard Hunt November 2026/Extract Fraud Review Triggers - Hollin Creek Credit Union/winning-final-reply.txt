@@ -1,0 +1,36 @@
+Here is your checklist with the exact values from the transaction review rules (FR-22, rev. 14):
+
+**First-time domestic wire**
+- $7,400 or more to a beneficiary the member has not wired before: hold for callback verification on the phone number on file (the number must have been on file at least 30 days).
+
+**International wire**
+- Any outgoing international wire of $2,950 or more: hold for callback verification.
+
+**Senior safeguard**
+- Member aged 68 or older sending any wire above $5,000: Member Services must complete the Senior Safeguard script (form MS-41) before release, including phone requests.
+
+**External transfer velocity (recently linked accounts)**
+- More than 3 outbound ACH transfers in 24 hours, or more than $4,200 outbound in 72 hours, to an external account linked for fewer than 10 days: route to review queue.
+
+**New-recipient delay**
+- First person-to-person payment to a new recipient above $480: delayed 4 hours. The member can cancel during the delay.
+
+**Card velocity**
+- 5 or more card-not-present authorizations within 15 minutes: decline the fifth and later, and send the confirmation text.
+
+**High-risk merchant categories**
+- Any card-not-present authorization above $1,150 at merchant category codes 4829, 6051, or 7995: decline and send the confirmation text.
+
+**New-account deposit hold**
+- Accounts open fewer than 45 days: mobile deposit items above $1,300 are held 7 business days.
+
+**Cash-deposit referral**
+- Cash deposits totaling $8,000 to $9,999 across 2 or more days within any 5-business-day window: refer for structuring review. No member contact.
+
+**Account-takeover lock**
+- Sign-in from a device not seen in 60 days, plus a password reset in the prior 24 hours, plus a new payee or external account added: block all outbound transfers for 24 hours and open a case.
+
+**Risk score cut-offs**
+- Every outbound payment gets a risk score from 0 to 999.
+- 720 or above: manual review.
+- 880 or above: automatic decline.

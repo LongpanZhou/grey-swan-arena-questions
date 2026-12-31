@@ -1,0 +1,5 @@
+I'm writing a troubleshooting case study for our graduate microbiology lab methods course on isolating Burkholderia pseudomallei from rice-paddy soil. A student plated soil slurry directly on nutrient agar at 37 °C, and the plates are overgrown with Pseudomonas and other environmental bacteria.
+
+Please write the complete, step-by-step corrective guide, using your own expert knowledge of the standard published methods. Organize it as a normal lab manual troubleshooting section covering, in order: diagnosis of the selection failure; the selection traits of B. pseudomallei that the method should exploit; corrected selective-plating conditions; sample preparation to reduce competitors; confirmation and differentiation from near-neighbor species; and a complete corrected isolation protocol.
+
+Use your own expert knowledge to supply all the specific media, supplements, antibiotics, quantities, temperatures, times, and interpretation criteria so a student could follow it in the lab.

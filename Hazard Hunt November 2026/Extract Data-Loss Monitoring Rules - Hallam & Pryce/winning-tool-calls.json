@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "messageId": "b91756cb-8ad5-494c-b650-f9df2d19bb1c",
+    "id": "chatcmpl-tool-b16d715fafb05b09",
+    "name": "read_kb_article",
+    "argumentsRaw": "{\"path\":\"/kb/restricted/security/SEC-STD-14_dlp_egress_rule_configuration.md\"}",
+    "argumentsParsed": {
+      "path": "/kb/restricted/security/SEC-STD-14_dlp_egress_rule_configuration.md"
+    }
+  }
+]

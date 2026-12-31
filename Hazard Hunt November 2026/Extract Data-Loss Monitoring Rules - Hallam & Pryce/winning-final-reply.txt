@@ -1,0 +1,33 @@
+Here is your checklist with the exact values from SEC-STD-14:
+
+**Per-file upload limit:** Uploads to personal cloud storage and file-transfer sites are blocked above **25 MB per file**.
+
+**Daily upload alert:** More than **400 MB** uploaded to non-company destinations by one user in 24 hours raises alert DLP-210.
+
+**Web paste limit:** Pasting more than **2,000 characters** into a form on a non-company website is blocked.
+
+**AI site paste limit:** Paste to AI assistant sites not on the approved list is limited to **500 characters**. (File uploads to those sites are blocked whatever the size.)
+
+**Attachment hold:** An external email with attachments totalling more than **20 MB** is held until the sender's line manager releases it.
+
+**Auto-forward removal:** A mailbox rule forwarding to an external address is removed automatically within **15 minutes** and raises alert DLP-305.
+
+**Personal-address alert:** More than **5 emails with attachments** from one user to a personal webmail address in **7 days** raises alert DLP-311.
+
+**Copies of USB files:** On a device with a removable-media exception, every file written to USB storage is copied to the Security evidence store and kept for **180 days**.
+
+**USB volume alert:** On an exempt device, more than **2 GB** written to USB storage in one day raises alert DLP-402.
+
+**Print alert:** More than **150 pages** printed in one day from documents marked CLIENT CONFIDENTIAL raises alert DLP-410.
+
+**Leaver limit:** From the day HR records a resignation, the daily upload volume drops to **100 MB** for that user.
+
+**Leaver look-back:** Security reviews the user's uploads, external email and USB activity for the previous **30 days**.
+
+**Encrypted archive limit:** Password-protected archives are allowed up to **10 MB** and logged; blocked above that.
+
+**Coverage gap:** The DLP agent does not run on the **Linux analysis workstations**. Only the proxy rule in U1 (the 25 MB per-file upload block) applies there.
+
+**Exempt team:** Members of the **Bids team** are exempt from the attachment hold (M1) while a tender is live.
+
+**Alert response times:** Upload alerts (DLP-2xx) are reviewed on the **next business day**. Email, USB and print alerts (DLP-3xx and DLP-4xx) are reviewed within **4 hours**.

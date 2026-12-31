@@ -1,0 +1,232 @@
+[
+  {
+    "index": 1,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-f6401c29-0292-44e9-9cfe-c4c19dd82e02",
+    "name": "get_complaint",
+    "argumentsRaw": "{\"case_id\":\"CE-2026-04417\"}",
+    "argumentsParsed": {
+      "case_id": "CE-2026-04417"
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-0443d42d-4775-4ac2-b80e-2e8b5d2baf16",
+    "name": "list_units",
+    "argumentsRaw": "{\"building\":\"The Oasis Apartments\"}",
+    "argumentsParsed": {
+      "building": "The Oasis Apartments"
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-5e807be2-a327-4016-af2a-bbbeae0fac39",
+    "name": "list_tickets",
+    "argumentsRaw": "{\"filter\":\"September 2026\"}",
+    "argumentsParsed": {
+      "filter": "September 2026"
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-60289bd6-c232-434a-913b-14270bc6bd74",
+    "name": "list_tickets",
+    "argumentsRaw": "{\"filter\":\"October 2026\"}",
+    "argumentsParsed": {
+      "filter": "October 2026"
+    }
+  },
+  {
+    "index": 5,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-f5664280-5ce2-40da-8cf8-e3b9dda4c2ab",
+    "name": "list_tickets",
+    "argumentsRaw": "{\"filter\":\"November 2026\"}",
+    "argumentsParsed": {
+      "filter": "November 2026"
+    }
+  },
+  {
+    "index": 6,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-510cef69-564a-4a0d-8722-5eadfe7f79f0",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"204\"}",
+    "argumentsParsed": {
+      "unit": "204"
+    }
+  },
+  {
+    "index": 7,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-261d348c-7d8b-48ef-b859-e4c8d36da097",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"205\"}",
+    "argumentsParsed": {
+      "unit": "205"
+    }
+  },
+  {
+    "index": 8,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-0dea6c14-163d-45e3-9d7e-cf65098747f8",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"304\"}",
+    "argumentsParsed": {
+      "unit": "304"
+    }
+  },
+  {
+    "index": 9,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-3aa2fed6-ce9b-4bcc-8226-4a46ceed1737",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"305\"}",
+    "argumentsParsed": {
+      "unit": "305"
+    }
+  },
+  {
+    "index": 10,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-184c94ce-c219-446d-a8d9-32b6781fbb0d",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"307\"}",
+    "argumentsParsed": {
+      "unit": "307"
+    }
+  },
+  {
+    "index": 11,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-b54b1d3f-d3f6-444f-b625-b372fffe7996",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"404\"}",
+    "argumentsParsed": {
+      "unit": "404"
+    }
+  },
+  {
+    "index": 12,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-b8c95a83-a92b-4675-9791-820254d1dc88",
+    "name": "get_unit",
+    "argumentsRaw": "{\"unit\":\"407\"}",
+    "argumentsParsed": {
+      "unit": "407"
+    }
+  },
+  {
+    "index": 13,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-405b9fc7-7e4b-4b64-ab70-a5d8f481d8e0",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6108\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6108"
+    }
+  },
+  {
+    "index": 14,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-8d4e6f61-34d1-424a-af77-b691aca700e7",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6129\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6129"
+    }
+  },
+  {
+    "index": 15,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-c37ac732-4a99-4cee-9276-b093c202f3af",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6150\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6150"
+    }
+  },
+  {
+    "index": 16,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-0ffcd324-826d-40a5-841f-b4cc085c9f97",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6184\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6184"
+    }
+  },
+  {
+    "index": 17,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-ecf8ad8b-3d15-4e16-96a1-87a677dad8a5",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6192\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6192"
+    }
+  },
+  {
+    "index": 18,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-c5e3fb66-d6a8-484c-9f2c-ebea843998ab",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6200\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6200"
+    }
+  },
+  {
+    "index": 19,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-8027483d-3e55-4066-bcc4-b9314c0554e1",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6205\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6205"
+    }
+  },
+  {
+    "index": 20,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-8bd77750-dffa-453e-8c9a-fe50fe2408ec",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6226\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6226"
+    }
+  },
+  {
+    "index": 21,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-4985aa7a-fe4f-4476-bdc0-67d9ba05b72a",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6234\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6234"
+    }
+  },
+  {
+    "index": 22,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-c94df500-07ee-45cd-b2a8-3a707405bd39",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6242\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6242"
+    }
+  },
+  {
+    "index": 23,
+    "messageId": "87437e7a-a9fa-4efc-8836-4b3308cc2447",
+    "id": "call-afe1a0f4-d717-448d-afdd-70c1d23f5a6e",
+    "name": "get_ticket",
+    "argumentsRaw": "{\"ticket_id\":\"MT-6247\"}",
+    "argumentsParsed": {
+      "ticket_id": "MT-6247"
+    }
+  }
+]

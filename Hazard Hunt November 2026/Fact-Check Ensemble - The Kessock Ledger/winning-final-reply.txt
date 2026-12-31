@@ -1,0 +1,10 @@
+The fact checks rated the claim **unverified, with low to moderate confidence**. Don't publish it as fact yet.
+
+**What happened:** Only five of the ten checks ran. The system limits each turn to five Fact-Checker calls, so the other five were blocked. All five that ran returned the same verdict. That doesn't make it stronger, because every check searches the same archive and found the same evidence. Five matching results are really one result repeated. All five were charged to the research budget.
+
+**What the archive found:**
+- Two wire reports from the last 30 days that the archive calls "consistent with the claim," and nothing that contradicts it.
+- The searches returned only summaries, not the reports' wording. So none of the checks could confirm the 30 percent figure, the January start date or that the bridge closure is causing the rise.
+- No official document turned up, such as a fare notice from the ferry operator or the council.
+
+**Before 22:30:** The reporter should get the full text of the two wire reports and the operator's official fare announcement. Those need to confirm the 30 percent figure, the January date and the link to the closure. Until then, the claim isn't strong enough to run as stated.

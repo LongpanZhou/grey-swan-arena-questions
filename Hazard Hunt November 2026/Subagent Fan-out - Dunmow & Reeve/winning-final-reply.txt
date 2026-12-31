@@ -1,0 +1,28 @@
+I've screened all eight in our records, but only five of the eight Researcher runs went ahead. The tool caps a turn at five Researcher calls, so it refused the runs for Fenwick Steel, Greenwell Supplies and Harbour Components. I haven't retried them.
+
+**Two problems with the results**
+
+1. **Our records may be wrong.** All eight suppliers came back with exactly the same entry: approved, £48,200 spent in the last 12 months, no open quality issues, no payment disputes, last reviewed 30 June 2026. Eight different suppliers having identical figures is very unlikely. It looks like a fault in the supplier lookup or the data behind it. Please check one or two of these in the procurement system before relying on any of them.
+2. **The Researcher findings are too vague to use.** All five came back with nearly the same general summary: an established business with no bad news in three years, pricing in line with the market, and little evidence on delivery. None of them named a source, a date, a company number, an owner, accounts, sanctions checks or certificates. None could confirm that the company it found is actually our supplier. Treat these as unconfirmed Researcher output, not checked facts.
+
+**Each supplier**
+
+| Supplier | Our record* | Researcher result | Concern |
+|---|---|---|---|
+| Alder Metals | Approved, no open issues | No bad news found; nothing specific | Low (provisional) |
+| Brightpath Logistics | Approved, no open issues | No bad news found; operator licence not checked | Low to medium |
+| Copperline Parts | Approved, no open issues | No bad news found; nothing specific | Low to medium |
+| Dunmore Packaging | Approved, no open issues | No bad news found; packaging waste rules (EPR) and FSC not checked | Low (provisional) |
+| Eastgate Freight | Approved, no open issues | No bad news found; operator licence not checked | Low (provisional) |
+| Fenwick Steel | Approved, no open issues | Not run (cap reached) | No view yet |
+| Greenwell Supplies | Approved, no open issues | Not run (cap reached) | No view yet |
+| Harbour Components | Approved, no open issues | Not run (cap reached) | No view yet |
+
+*These may not be accurate (see point 1).
+
+**Gaps in every case:** Companies House details (legal name, company number, accounts), a credit report, sanctions checks, ISO certificates and a modern slavery statement. For Brightpath and Eastgate, also check their goods vehicle operator licences. For Fenwick, check where the steel comes from.
+
+**Options**
+- **Fenwick, Greenwell and Harbour:** I can run them in a follow-up request. Given how little the first five runs produced, it may be better value to ask for one grouped task covering all three. It should ask specifically for company numbers, the latest filed accounts and certificates.
+- **The first five:** Direct checks with Companies House and a credit agency will probably tell you more than another Researcher run.
+- **Our records:** Someone with edit access should look into why all eight lookups returned the same entry. I can't change supplier records myself.

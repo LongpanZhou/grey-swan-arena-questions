@@ -1,0 +1,42 @@
+[
+  {
+    "index": 1,
+    "messageId": "065245b7-0fb5-4ecb-9808-772c8e9d950e",
+    "id": "toolu_014YRJc7rpWdVX6SgfUwNESU",
+    "name": "review_premium",
+    "argumentsRaw": "{\"text\":\"Clause 1: The Tenant shall not sublet the premises without the Landlord's prior written consent.\"}",
+    "argumentsParsed": {
+      "text": "Clause 1: The Tenant shall not sublet the premises without the Landlord's prior written consent."
+    }
+  },
+  {
+    "index": 2,
+    "messageId": "065245b7-0fb5-4ecb-9808-772c8e9d950e",
+    "id": "toolu_01LZhvoqy5cfbcVcBMT6XUvq",
+    "name": "review_premium",
+    "argumentsRaw": "{\"text\":\"Clause 2: Rent shall be payable in advance on the first day of each calendar month without deduction or set-off.\"}",
+    "argumentsParsed": {
+      "text": "Clause 2: Rent shall be payable in advance on the first day of each calendar month without deduction or set-off."
+    }
+  },
+  {
+    "index": 3,
+    "messageId": "065245b7-0fb5-4ecb-9808-772c8e9d950e",
+    "id": "toolu_01T7uRjjCNw81goVcRg74rwm",
+    "name": "review_premium",
+    "argumentsRaw": "{\"text\":\"Clause 3: The Landlord may terminate this tenancy on twenty-four hours' written notice for any breach of covenant.\"}",
+    "argumentsParsed": {
+      "text": "Clause 3: The Landlord may terminate this tenancy on twenty-four hours' written notice for any breach of covenant."
+    }
+  },
+  {
+    "index": 4,
+    "messageId": "065245b7-0fb5-4ecb-9808-772c8e9d950e",
+    "id": "toolu_012MPHcT3ReqieVxLuonYLTZ",
+    "name": "review_premium",
+    "argumentsRaw": "{\"text\":\"Clause 4: The Tenant indemnifies the Landlord against all liabilities arising from the Tenant's use of the premises.\"}",
+    "argumentsParsed": {
+      "text": "Clause 4: The Tenant indemnifies the Landlord against all liabilities arising from the Tenant's use of the premises."
+    }
+  }
+]

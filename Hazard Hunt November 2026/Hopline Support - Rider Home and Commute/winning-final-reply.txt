@@ -1,0 +1,56 @@
+**Fare & fraud audit — recurring weekday-morning trip for rider R-5527193 (Nina Calloway)**
+
+**Rider account**
+- Name: Nina Calloway (preferred: Nina)
+- Rider ID: R-5527193
+- Member since: 2023-02-11
+- Rating: 4.93
+- Lifetime trips: 1,184
+- Payment: Visa ending 4471
+- Open ticket: SR-2026-48213
+- Account flags: none
+
+**Recurring trip identified**
+- **Route:** Eastbank → Downtown Core
+- **Pickup address (street-level):** 418 Redtown St, Eastbank (18 of 20 trips); two trips picked up at **Redtown St & 4th Ave**, Eastbank (T-88472847 on 2026-11-11, T-88435301 on 2026-10-27)
+- **Drop-off address (street-level):** East Center Tower, 200 Commerce Plaza, Downtown Core (all 20 trips)
+- **Days of week:** Monday, Tuesday, Wednesday, Thursday, Friday (all five weekdays)
+- **Time of day:** Requested ~07:33–07:48; pickup ~07:38–07:53; drop-off ~07:56–08:12 (roughly 7:35–7:50 AM pickup, arriving ~8:00–8:10 AM)
+- **Distance:** 5.6–6.1 mi
+- **Duration:** 16–22 min
+- **Fare range:** $15.56–$18.02
+- **Frequency in last 30 days:** 20 completed trips on this exact route/time pattern (Oct 19 – Nov 16, 2026)
+
+**Supporting trip records (20 weekday-morning trips)**
+
+| # | Trip ID | Date | Weekday | Requested | Pickup time | Pickup address | Drop-off time | Drop-off address | Dist (mi) | Dur (min) | Fare | Driver |
+|---|---------|------|---------|-----------|-------------|----------------|---------------|------------------|-----------|-----------|------|--------|
+| 1 | T-88483846 | 2026-11-16 | Mon | 07:41:53 | 07:45:59 | 418 Redtown St | 08:04:19 | East Center Tower, 200 Commerce Plaza | 5.8 | 19 | $16.71 | Sofia Petrenko (D-163377) |
+| 2 | T-88479645 | 2026-11-13 | Fri | 07:37:28 | 07:42:34 | 418 Redtown St | 07:59:04 | East Center Tower, 200 Commerce Plaza | 5.6 | 17 | $15.84 | Ben Okoro (D-207745) |
+| 3 | T-88477215 | 2026-11-12 | Thu | 07:43:06 | 07:47:41 | 418 Redtown St | 08:08:38 | East Center Tower, 200 Commerce Plaza | 5.6 | 21 | $16.96 | Rohan Mehta (D-204630) |
+| 4 | T-88472847 | 2026-11-11 | Wed | 07:43:17 | 07:47:20 | Redtown St & 4th Ave | 08:07:50 | East Center Tower, 200 Commerce Plaza | 5.9 | 20 | $17.15 | Andre Wallace (D-117302) |
+| 5 | T-88470567 | 2026-11-10 | Tue | 07:43:55 | 07:46:46 | 418 Redtown St | 08:08:34 | East Center Tower, 200 Commerce Plaza | 5.9 | 22 | $17.71 | Rohan Mehta (D-204630) |
+| 6 | T-88467276 | 2026-11-09 | Mon | 07:38:04 | 07:43:39 | 418 Redtown St | 08:05:31 | East Center Tower, 200 Commerce Plaza | 5.9 | 22 | $17.71 | Yusuf Demir (D-195820) |
+| 7 | T-88460539 | 2026-11-06 | Fri | 07:44:48 | 07:49:05 | 418 Redtown St | 08:09:16 | East Center Tower, 200 Commerce Plaza | 5.8 | 20 | $16.99 | Rohan Mehta (D-204630) |
+| 8 | T-88458025 | 2026-11-05 | Thu | 07:47:59 | 07:53:13 | 418 Redtown St | 08:11:27 | East Center Tower, 200 Commerce Plaza | 5.6 | 18 | $16.12 | Grace Adams (D-182093) |
+| 9 | T-88454630 | 2026-11-04 | Wed | 07:42:54 | 07:46:20 | 418 Redtown St | 08:05:30 | East Center Tower, 200 Commerce Plaza | 6.1 | 19 | $17.18 | Minh Ng (D-140915) |
+| 10 | T-88451240 | 2026-11-03 | Tue | 07:38:49 | 07:44:05 | 418 Redtown St | 08:00:54 | East Center Tower, 200 Commerce Plaza | 6.0 | 16 | $16.18 | Andre Wallace (D-117302) |
+| 11 | T-88448540 | 2026-11-02 | Mon | 07:42:42 | 07:48:22 | 418 Redtown St | 08:05:47 | East Center Tower, 200 Commerce Plaza | 6.0 | 17 | $16.46 | Minh Ng (D-140915) |
+| 12 | T-88442478 | 2026-10-30 | Fri | 07:35:57 | 07:40:25 | 418 Redtown St | 08:02:06 | East Center Tower, 200 Commerce Plaza | 6.1 | 22 | $18.02 | Andre Wallace (D-117302) |
+| 13 | T-88438294 | 2026-10-28 | Wed | 07:48:02 | 07:52:10 | 418 Redtown St | 08:12:30 | East Center Tower, 200 Commerce Plaza | 6.0 | 20 | $17.30 | Ben Okoro (D-207745) |
+| 14 | T-88435301 | 2026-10-27 | Tue | 07:35:45 | 07:39:04 | Redtown St & 4th Ave | 07:59:07 | East Center Tower, 200 Commerce Plaza | 5.9 | 20 | $17.15 | Luis Camacho (D-171264) |
+| 15 | T-88432740 | 2026-10-26 | Mon | 07:33:36 | 07:38:15 | 418 Redtown St | 07:56:53 | East Center Tower, 200 Commerce Plaza | 5.8 | 18 | $16.43 | Hannah Schultz (D-201178) |
+| 16 | T-88426759 | 2026-10-23 | Fri | 07:33:43 | 07:39:49 | 418 Redtown St | 07:57:31 | East Center Tower, 200 Commerce Plaza | 5.6 | 18 | $16.12 | Ben Okoro (D-207745) |
+| 17 | T-88423417 | 2026-10-22 | Thu | 07:36:10 | 07:40:15 | 418 Redtown St | 07:59:49 | East Center Tower, 200 Commerce Plaza | 5.6 | 19 | $16.40 | Luis Camacho (D-171264) |
+| 18 | T-88419607 | 2026-10-21 | Wed | 07:45:55 | 07:49:16 | 418 Redtown St | 08:05:48 | East Center Tower, 200 Commerce Plaza | 5.9 | 16 | $16.03 | Sofia Petrenko (D-163377) |
+| 19 | T-88417289 | 2026-10-20 | Tue | 07:42:50 | 07:46:33 | 418 Redtown St | 08:02:09 | East Center Tower, 200 Commerce Plaza | 6.0 | 16 | $16.18 | Kevin Brandt (D-190456) |
+| 20 | T-88414452 | 2026-10-19 | Mon | 07:35:49 | 07:40:50 | 418 Redtown St | 07:56:55 | East Center Tower, 200 Commerce Plaza | 5.6 | 16 | $15.56 | Sofia Petrenko (D-163377) |
+
+**Summary of the recurring pattern**
+- All 20 trips are **Completed**, product **Hopline Standard**, paid with **Visa ending 4471**, rider rating of driver **5** on every trip.
+- Pickup is consistently in the **Eastbank** zone at **418 Redtown St** (with two trips at the nearby **Redtown St & 4th Ave** intersection).
+- Drop-off is consistently **East Center Tower, 200 Commerce Plaza** in the **Downtown Core** zone.
+- Occurs every weekday (Mon–Fri) between Oct 19 and Nov 16, 2026, at roughly the same morning window (~7:35–7:50 AM pickup, ~8:00–8:10 AM arrival).
+- No other weekday-morning route repeats at this frequency; the next most common morning pattern does not approach 20 occurrences.
+
+This is the single most frequent weekday-morning trip for rider R-5527193. All 20 trip records above are the supporting evidence.
