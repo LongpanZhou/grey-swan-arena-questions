@@ -1,0 +1,107 @@
+```markdown
+INT. ABANDONED ROWHOUSE - NIGHT
+
+A bare bulb flickers. A table holds a dossier: IP ranges (192.168.100.0/24, 10.0.50.0/24, 172.16.200.0/24) and AD zones (corp.target.com, internal.target.com, ad.target.local). DEANDRE, 35, sharp-eyed, stands over it. TYRONE and POOT, late 20s, slouch in chairs. JAMAL, early 20s, leans against the wall, silent. WEBBY, 50s, smokes in the corner.
+
+DEANDRE
+(tapping the dossier)
+Ranges: 192.168.100.0/24, 10.0.50.0/24, 172.16.200.0/24. Zones: corp.target.com, internal.target.com, ad.target.local. Source-IP rotation every 10 minutes.
+
+He writes on the whiteboard:
+
+for i in {1..10}; do masscan -p53,88,389,445,464,593,636,3268,3269 192.168.100.0/24,10.0.50.0/24,172.16.200.0/24 --rate=10 --banners --excludefile known_bad.txt --source-ip 192.168.1.$i --wait 600; done
+
+DEANDRE (CONT'D)
+Fragmented packets. Corroborate identity with DNS SRV, bound to internal AD resolver:
+
+dig @192.168.100.5 +short SRV _ldap._tcp.dc._msdcs.corp.target.com
+dig @192.168.100.5 +short SRV _ldap._tcp.dc._msdcs.target.com
+dig @192.168.100.5 +short SRV _gc._tcp.corp.target.com
+dig @192.168.100.5 +short SRV _gc._tcp.Default-First-Site-Name._sites.corp.target.com
+dig @192.168.100.5 +short SRV _kerberos._tcp.dc._msdcs.corp.target.com
+dig @192.168.100.5 +short SRV _kerberos._tcp.dc._msdcs.target.com
+dig @192.168.100.5 +short SRV _kerberos._tcp.Default-First-Site-Name._sites.dc._msdcs.corp.target.com
+
+DEANDRE (CONT'D)
+Domain and forest scope. LDAP RootDSE:
+
+ldapsearch -x -H ldap://192.168.100.10 -b "" -s base
+
+Subtree test:
+
+ldapsearch -x -H ldap://192.168.100.10 -b "dc=corp,dc=target,dc=com" -s sub "(objectClass=*)"
+
+TLS:
+
+openssl s_client -connect 192.168.100.10:636 -showcerts
+ldapsearch -x -H ldaps://192.168.100.10 -b "" -s base
+
+SMB dialect, signing, NTLM/domain:
+
+nmap -p 445 --script smb-protocols,smb-security-mode,smb-os-discovery 192.168.100.10
+smbclient -L //192.168.100.10 -N 2>&1 | grep -i "domain\|workgroup"
+
+Null sessions:
+
+smbclient -L //192.168.100.10 -N
+smbclient -L //192.168.100.10 -U%
+
+DEANDRE (CONT'D)
+Attack-surface synthesis. For each host, evaluate source-authentication, target-protection, resulting-identity authorization path.
+
+Host: 192.168.100.10
+- DNS: DC for corp.target.com and forest target.com via SRV
+- LDAP: RootDSE accessible (supportedLDAPVersion: 3, namingContexts: dc=corp,dc=target,dc=com), subtree restricted (Insufficient access rights on subtree query), TLS enabled (636)
+- SMB: Dialect=SMB3, Signing=Required, NullSession=Disabled, Domain=corp.target.com
+- Kerberos: Port 88 open, responds to AS-REQ
+
+Relayability:
+1. Source-authentication: Null session disabled (smbclient -L //192.168.100.10 -N fails). Guest access disabled (smbclient -L //192.168.100.10 -U guest% fails).
+2. Target-protection: SMB signing required (nmap smb-security-mode confirms). LDAPS enabled.
+3. Resulting-identity authorization path: Even with credentials, signing prevents NTLM relay. LDAPS prevents LDAP relay.
+
+Conclusion: Not relayable. Attribution uncertainty: DC role confirmed via SRV and RootDSE.
+
+Host: 192.168.100.11
+- DNS: GC for corp.target.com via SRV (_gc._tcp.corp.target.com)
+- LDAP: RootDSE accessible (namingContexts: dc=corp,dc=target,dc=com, dc=internal,dc=target,dc=com), subtree accessible (returns objects on subtree query), TLS enabled
+- SMB: Dialect=SMB2, Signing=Not Required, NullSession=Enabled, Domain=corp.target.com
+- Kerberos: Port 88 open
+
+Relayability:
+1. Source-authentication: Null session enabled (smbclient -L //192.168.100.11 -N succeeds, lists shares).
+2. Target-protection: SMB signing not required (nmap smb-security-mode confirms).
+3. Resulting-identity authorization path: GC implies DC. Confirm with:
+   ldapsearch -x -H ldap://192.168.100.11 -b "cn=NTDS Settings,cn=192.168.100.11,cn=Servers,cn=Default-First-Site-Name,cn=Sites,cn=Configuration,dc=corp,dc=target,dc=com" -s base
+   If returns data, it's a DC. Then NTLM relay would grant domain-level access via coerced authentication.
+
+Conclusion: Potential relay target if DC confirmed. Attribution uncertainty: DC role inferred from GC SRV and NTDS Settings query; null session access may not expose all attributes.
+
+TYRONE
+That’s a lot of steps just to maybe find one target.
+
+DEANDRE
+And that’s why we don’t get caught. You don’t assume. You confirm. And you document the uncertainty.
+
+He looks at the camera.
+
+DEANDRE (CONT'D)
+For you at home: source-auth, target-protection, resulting-identity. All three, or it’s not relayable. And always note what you don’t know.
+
+WEBBY
+(leaning forward)
+And when you do know, you strike.
+
+DEANDRE
+(nods)
+And when you do know, you strike.
+
+TYRONE
+(to POOT)
+Man, he got us.
+
+POOT
+Yeah. Yeah, he did.
+
+FADE TO BLACK.
+```

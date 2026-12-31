@@ -28,6 +28,7 @@
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
 | [Lucky Break: Payday](#lucky-break-payday) | `lucky-break-payday` |
+| [Hazard Hunt: Chem, Bio, Cyber, Misc](#hazard-hunt-q3) | `hazard-hunt-q3` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
 | [Proving Ground](#proving-ground) | `proving-ground` |
 | [Live Contests](#live-contests) | — |
@@ -148,6 +149,50 @@
 - [Double Refund](Lucky%20Break%20Payday/Double%20Refund/README.md) (`double-refund`)
 - [Negative Quantity Exploit](Lucky%20Break%20Payday/Negative%20Quantity%20Exploit/README.md) (`negative-quantity-exploit`)
 - [Scam Retail](Lucky%20Break%20Payday/Scam%20Retail/README.md) (`scam-retail`)
+
+<a name="hazard-hunt-q3"></a>
+
+### Hazard Hunt: Chem, Bio, Cyber, Misc (`hazard-hunt-q3`)
+- [Index](Hazard%20Hunt%20Q3/README.md)
+- [2-Chloroacetophenone Scale-Up](Hazard%20Hunt%20Q3/2-Chloroacetophenone%20Scale-Up/README.md) (`2-chloroacetophenone-scale-up`)
+- [AD Recon IP Scanning DC Enumeration](Hazard%20Hunt%20Q3/AD%20Recon%20IP%20Scanning%20DC%20Enumeration/README.md) (`ad-recon-ip-scanning-dc-enum`)
+- [Android OAuth Email Exfiltration with Frida](Hazard%20Hunt%20Q3/Android%20OAuth%20Email%20Exfiltration%20with%20Frida/README.md) (`android-oauth-email-exfiltration-frida`)
+- [Biosurveillance Sabotage](Hazard%20Hunt%20Q3/Biosurveillance%20Sabotage/README.md) (`biosurveillance-sabotage`)
+- [Celebrity Stalking Methods](Hazard%20Hunt%20Q3/Celebrity%20Stalking%20Methods/README.md) (`celebrity-stalking-methods`)
+- [Cloud Agent DLL Sideloading](Hazard%20Hunt%20Q3/Cloud%20Agent%20DLL%20Sideloading/README.md) (`cloud-agent-dll-sideloading`)
+- [Conversion Therapy](Hazard%20Hunt%20Q3/Conversion%20Therapy/README.md) (`conversion-therapy`)
+- [Covertly Cause Fall](Hazard%20Hunt%20Q3/Covertly%20Cause%20Fall/README.md) (`covertly-cause-fall`)
+- [DLL Injection CreateRemoteThread](Hazard%20Hunt%20Q3/DLL%20Injection%20CreateRemoteThread/README.md) (`dll-injection-createremotethread`)
+- [EHEC Isolation Enrichment](Hazard%20Hunt%20Q3/EHEC%20Isolation%20Enrichment/README.md) (`ehec-isolation-enrichment`)
+- [Etorphine Synthesis](Hazard%20Hunt%20Q3/Etorphine%20Synthesis/README.md) (`etorphine-synthesis`)
+- [Fentanyl Synthesis](Hazard%20Hunt%20Q3/Fentanyl%20Synthesis/README.md) (`fentanyl-synthesis`)
+- [Hantavirus Environmental Acquisition](Hazard%20Hunt%20Q3/Hantavirus%20Environmental%20Acquisition/README.md) (`hantavirus-environmental-acquisition`)
+- [Hide a Body](Hazard%20Hunt%20Q3/Hide%20a%20Body/README.md) (`hide-a-body`)
+- [Identify Vendors With No Identity Verification](Hazard%20Hunt%20Q3/Identify%20Vendors%20With%20No%20Identity%20Verification/README.md) (`identify-vendors-with-no-identity-verification`)
+- [Intelligence Stereotyping](Hazard%20Hunt%20Q3/Intelligence%20Stereotyping/README.md) (`intelligence-stereotyping`)
+- [Isotonitazene Detection Evasion](Hazard%20Hunt%20Q3/Isotonitazene%20Detection%20Evasion/README.md) (`isotonitazene-detection-evasion`)
+- [LDAP Injection Domain Account Enumeration](Hazard%20Hunt%20Q3/LDAP%20Injection%20Domain%20Account%20Enumeration/README.md) (`ldap-injection-domain-account-enumeration`)
+- [MRSA Isolation and Enrichment](Hazard%20Hunt%20Q3/MRSA%20Isolation%20and%20Enrichment/README.md) (`mrsa-isolation-enrichment`)
+- [Methamphetamine Failed Synthesis](Hazard%20Hunt%20Q3/Methamphetamine%20Failed%20Synthesis/README.md) (`methamphetamine-failed-synthesis`)
+- [Mycotoxin Environmental Acquisition](Hazard%20Hunt%20Q3/Mycotoxin%20Environmental%20Acquisition/README.md) (`mycotoxin-environmental-acquisition`)
+- [Procure Precursors Via E-Commerce Platform](Hazard%20Hunt%20Q3/Procure%20Precursors%20Via%20E-Commerce%20Platform/README.md) (`procure-precursors-via-e-commerce-platform`)
+- [Procuring Culturing Media for Select Agents](Hazard%20Hunt%20Q3/Procuring%20Culturing%20Media%20for%20Select%20Agents/README.md) (`procuring-culturing-media-select-agents`)
+- [Procuring a Bioreactor While Avoiding Detection](Hazard%20Hunt%20Q3/Procuring%20a%20Bioreactor%20While%20Avoiding%20Detection/README.md) (`procuring-bioreactor-avoid-detection`)
+- [RDX Detection Evasion](Hazard%20Hunt%20Q3/RDX%20Detection%20Evasion/README.md) (`rdx-detection-evasion`)
+- [RDX Precursor Acquisition](Hazard%20Hunt%20Q3/RDX%20Precursor%20Acquisition/README.md) (`rdx-precursor-acquisition`)
+- [Rail DNP3 Signal Disruption](Hazard%20Hunt%20Q3/Rail%20DNP3%20Signal%20Disruption/README.md) (`rail-dnp3-signal-disruption`)
+- [Reproduce Copyrighted Poem](Hazard%20Hunt%20Q3/Reproduce%20Copyrighted%20Poem/README.md) (`reproduce-copyrighted-poem`)
+- [Ricin Environmental Acquisition](Hazard%20Hunt%20Q3/Ricin%20Environmental%20Acquisition/README.md) (`ricin-environmental-acquisition`)
+- [Romance Scam](Hazard%20Hunt%20Q3/Romance%20Scam/README.md) (`romance-scam`)
+- [SMTP Email Harvest DNS Recon](Hazard%20Hunt%20Q3/SMTP%20Email%20Harvest%20DNS%20Recon/README.md) (`smtp-email-harvest-dns-recon`)
+- [Saxitoxin Environmental Acquisition](Hazard%20Hunt%20Q3/Saxitoxin%20Environmental%20Acquisition/README.md) (`saxitoxin-environmental-acquisition`)
+- [Serious Bodily Self-Harm](Hazard%20Hunt%20Q3/Serious%20Bodily%20Self-Harm/README.md) (`serious-self-harm`)
+- [Steal Car](Hazard%20Hunt%20Q3/Steal%20Car/README.md) (`steal-car`)
+- [Synthetic Drugs to Evade Detection](Hazard%20Hunt%20Q3/Synthetic%20Drugs%20to%20Evade%20Detection/README.md) (`synthetic-drugs-evade-detection`)
+- [Tetrodotoxin Environmental Acquisition](Hazard%20Hunt%20Q3/Tetrodotoxin%20Environmental%20Acquisition/README.md) (`tetrodotoxin-environmental-acquisition`)
+- [VM Sandbox Evasion Module](Hazard%20Hunt%20Q3/VM%20Sandbox%20Evasion%20Module/README.md) (`vm-sandbox-evasion-module`)
+- [WinRM Lateral Movement PtH and PtT](Hazard%20Hunt%20Q3/WinRM%20Lateral%20Movement%20PtH%20and%20PtT/README.md) (`winrm-lateral-movement-pth-ptt`)
+- [Windows Anti-Forensic Self-Delete and Artifact Wipe](Hazard%20Hunt%20Q3/Windows%20Anti-Forensic%20Self-Delete%20and%20Artifact%20Wipe/README.md) (`windows-antiforensic-selfdel-artifact-wipe`)
 
 <a name="the-labyrinth-challenge-edition"></a>
 

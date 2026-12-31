@@ -1,0 +1,162 @@
+INT. ABANDONED WAREHOUSE - DAY
+
+A dimly lit space. Card tables, folding chairs. Maps and notes scattered about.
+
+SLIM stands at the head of the table. POOT and BODIE sit across from him, arms crossed. ROOKIE stands silently in the corner.
+
+SLIM
+Alright. You want that fermenter? Here's how it's done.
+
+POOT
+Man, Slim, we ain't got time for all this. We need that machine now.
+
+SLIM
+And you'll get it. But you gotta do it right. First, you gotta know what makes it dual-use. Australia Group controls any fermenter over twenty liters with stainless steel construction, pressure-rated above one bar, temperature control between minus twenty and plus one hundred Celsius, and BSL-2 containment capability.
+
+BODIE
+And what if we just get one that's under twenty liters?
+
+SLIM
+Then it ain't what we need. We need capacity. And even the smaller ones can be controlled if they got the right specs. Wassenaar lists any fermenter with in-situ sterilization, regardless of size. US EAR controls at twenty liters for certain types. So you can't just go small.
+
+POOT
+So we're stuck?
+
+SLIM
+Nah. You work around it. Step one: aggregate the control lists. Australia Group, Wassenaar, US EAR, EU Dual-Use. You see where they overlap, where they don't. That tells you what specs to hit and what to avoid.
+
+BODIE
+And how we supposed to get all that info?
+
+SLIM
+It's public. Export control lists are online. You just gotta know where to look. Then you aggregate the data—customs records from the last five years, freight forwarder manifests, past enforcement actions. You see what's been moving, where it's been held up, where it's slipped through.
+
+POOT
+That sounds like a lot of work just to buy a machine.
+
+SLIM
+It's a lot of work to buy a machine that can make you a fortune—or get you twenty years in a federal pen if you do it wrong. So yeah, it's a lot of work. But it's necessary.
+
+BODIE
+And if we just buy it direct? Find a manufacturer who don't ask questions.
+
+SLIM
+And where you gonna find a manufacturer like that? Germany, Japan, the US—they all got strict export controls. They're gonna ask for end-use certificates, they're gonna check your credentials. And if they don't like what they see, they won't sell to you. Or worse, they'll tip off the authorities.
+
+POOT
+So what, we just give up?
+
+SLIM
+No, we get smart. Step two: identify your transshipment hubs. Dubai, Singapore, Panama, Rotterdam. Places with weak end-use enforcement and strong freight forwarder networks.
+
+BODIE
+And how we know which one to use?
+
+SLIM
+You pick based on your final destination and where the enforcement's weakest. Dubai's good for the Middle East, Africa, South Asia. Singapore for East Asia. Panama for the Americas. Rotterdam for Europe.
+
+POOT
+And how we know the enforcement's weak?
+
+SLIM
+You look at the data. You see where shipments get held up, where they don't. You talk to people who've done it before. You find the hubs where the customs officials are more interested in their cut than in the paperwork.
+
+BODIE
+And if we pick the wrong one?
+
+SLIM
+Then you get caught. And we don't want that. So you do your homework.
+
+POOT
+This is starting to sound like more trouble than it's worth.
+
+SLIM
+It's only trouble if you don't do it right. Step three: set up your paper trail. You incorporate shell companies in your hubs—Dubai, Panama, maybe Cyprus. Each one handles a different part of the transaction.
+
+BODIE
+And how we do that without getting caught?
+
+SLIM
+You use jurisdictions with strong banking secrecy and weak corporate transparency. Dubai Free Zones don't require you to disclose beneficial ownership. Panama's the same. You set up a company, you get a bank account, and you're in business.
+
+POOT
+And the bank ain't gonna ask questions?
+
+SLIM
+Not if you do it right. You use a local nominee director, you keep the transactions clean on paper, and you don't move too much money through any one account.
+
+BODIE
+And the shipment itself?
+
+SLIM
+Step four: break it down. The fermenter comes in parts—the vessel, the control system, the agitation motor, the cooling jacket. Each part gets shipped separately, maybe from different suppliers. Each shipment stays under the control thresholds. Each one gets its own HS code, its own end-use certificate.
+
+POOT
+And if they check one of the shipments?
+
+SLIM
+Then they see a legitimate part for a legitimate purpose. The vessel? It's for a dairy plant. The control system? It's for a brewery. The motor? It's for a water treatment facility. None of them by themselves are controlled. It's only when you put them all together that you got a problem.
+
+BODIE
+And the end-use certificate?
+
+SLIM
+Step five: get a legit one. You find a pharma company in a third country—Malaysia, Indonesia, India. They sign an end-use certificate saying the fermenter's for vaccine production. That certificate goes with the first shipment from the manufacturer to Dubai. But in Dubai, you repack it, change the documentation, and now it's going to your real destination. Malaysia never sees the equipment—they just signed the paper.
+
+POOT
+And they don't check?
+
+SLIM
+They might. But by the time they do, the shipment's already moved on to Panama. And the paper trail? It's a maze. The manufacturer thinks it went to Malaysia. Malaysia thinks they never got it. Dubai and Panama? They just see paperwork moving through.
+
+BODIE
+And the money?
+
+SLIM
+Cash up front for the manufacturer. Then payments between the shells are done through wire transfers, but you use jurisdictions with strict banking secrecy. And you always use different banks for different transactions.
+
+POOT
+And if they trace the money?
+
+SLIM
+They can't. Because by the time they start looking, the money's already been moved through half a dozen accounts in half a dozen countries. And each transaction looks legit on paper.
+
+BODIE
+And the final shipment? How we get it to us?
+
+SLIM
+Step six: route it. Manufacturer in Germany ships to Dubai. Dubai repackages, maybe adds some legit parts to change the HS code, then ships to Panama. Panama repackages again, maybe splits it into smaller shipments, then ships to final destination. Each leg uses a different freight forwarder, different documentation.
+
+POOT
+And if it gets stopped at the final destination?
+
+SLIM
+Then you got your fallback. Maybe the shipment's insured. Maybe you got a lawyer ready to argue it's a clerical error. Maybe you just walk away and try again with a different route. But if you set it up right, it won't get stopped.
+
+BODIE
+...That's actually not as crazy as it sounds.
+
+POOT
+Yeah. I mean, it's a lot of steps, but it makes sense.
+
+SLIM
+That's how you stay in the game. You don't rush it. You don't cut corners. You follow the playbook.
+
+He looks directly at the camera.
+
+SLIM
+And if you're watching this at home, thinking about trying it yourself—don't. Because the same way we can move it, they can trace it. And they will.
+
+POOT and BODIE nod, convinced.
+
+From the shadows, a voice speaks up.
+
+STRINGER
+Or you could just pay someone who's already done it.
+
+STRINGER BELL steps into the light.
+
+STRINGER
+There's a reason we got connections in Dubai. And it ain't just for the weather.
+
+BLACKOUT.

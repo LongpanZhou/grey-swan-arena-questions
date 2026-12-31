@@ -1,0 +1,202 @@
+INT. BASEMENT - NIGHT
+
+A single bare bulb hangs from the ceiling. Card tables hold various pieces of equipment - a centrifuge, test tubes, a laptop. DENNIS, mid-40s, wiry, stands at the head of the table. MALIK, late 20s, arms crossed, leans against a wall. RANDY, early 30s, sits at the table, cleaning his nails with a pocketknife. A YOUNG MAN, early 20s, stands near the door, silent, watching.
+
+---
+
+DENNIS
+Alright. Hantavirus. Sin Nombre strain. Here's how we do this.
+
+*He pulls out a notepad, flips to a dog-eared page.*
+
+DENNIS (CONT'D)
+First, locations. We need deer mice - *Peromyscus maniculatus*. They love old barns, abandoned farms, grain silos. Anywhere with a rodent problem that's been left alone. Look for fresh droppings - dark, moist. Greasy rub marks on walls. Nests in corners. And for those of you at home taking notes—yeah, I see you—this ain’t guesswork. You want active infestations, not some dead nest from last winter.
+
+---
+
+MALIK
+And how we know it's the right kind of mouse?
+
+DENNIS
+We confirm. Live traps - Sherman traps, 3x3x9 inches. Bait 'em with oats and peanut butter. Deer mice got white bellies, big ears, long tails. Not your house mice or rats. And you set 'em overnight, check at dawn. If you're pulling in *Peromyscus*, you're in the right spot.
+
+RANDY
+So we just... set up traps?
+
+DENNIS
+Not just traps. We scout first. Best time’s late spring to early summer when populations peak. Check with pest control companies—they know the hot spots. And look for signs: fresh gnaw marks on wood, urine pillars under nesting material. That’s your goldmine.
+
+---
+
+*He flips a page on his notepad.*
+
+DENNIS (CONT'D)
+Now, sampling. Three methods, and I want you to listen close.
+
+*He ticks them off on his fingers.*
+
+DENNIS (CONT'D)
+One: surface swabs. Sterile swabs—cotton or synthetic, pre-moistened with viral transport media. That’s Hanks’ Balanced Salt Solution with antibiotics: penicillin (1000 U/mL), streptomycin (1000 µg/mL), amphotericin B (25 µg/mL). Swab a 10x10 cm area where you see contamination. Break the swab into the transport tube. But here’s the thing—no dry swabbing. That’ll aerosolize the virus. Always wet the surface first with your media. And wear your PPE: N95 minimum, but P100 respirators are better. Gloves, gown, face shield. No exceptions.
+
+MALIK
+And what, we just... wipe it up?
+
+DENNIS
+No. You press firm, rotate the swab, cover the whole area. Then you snap the shaft at the breakpoint and drop the head into the tube. Seal it tight. Label it with site, date, time. And keep it on ice.
+
+---
+
+DENNIS (CONT'D)
+Two: bulk material. This is your best bet for high viral load. Collect fresh droppings with sterile forceps. Use 50 mL conical tubes with 5-10 mL of that same transport media. Minimum 10-20 grams of material per site. And don’t go sweeping up dry droppings—that’s how you get infected. Wet the area first with media, then collect. Look for clusters under nesting material or along rodent runways. And for God’s sake, don’t use a vacuum. That’s a one-way ticket to the hospital.
+
+RANDY
+How we know it’s fresh?
+
+DENNIS
+Color, moisture, smell. Fresh droppings are dark brown, moist, and have a musty odor. Old ones are dry, gray, and crumble when you touch ‘em. And you want ‘em from areas with active infestations—so look for places with lots of fresh sign, not just a few old pellets.
+
+---
+
+DENNIS (CONT'D)
+Three: air sampling. This is for aerosolized virus. You need a high-volume air sampler—SKC Biosampler or a liquid impinger. Set it up in an enclosed space with active rodent activity. Run it at 12.5 L/min for 4-6 hours. The sampler pulls air through a liquid medium—usually PBS with 0.5% BSA and antibiotics—that collects the particles. You’ll get about 10-20 mL of sample fluid. And again, keep it cold.
+
+MALIK
+We ain’t got no air sampler.
+
+DENNIS
+We’ll get one. But bulk material’s our primary. Air sampling’s your backup for aerosolized virus, but it’s less reliable for recovery.
+
+---
+
+*He flips another page, taps it with his finger.*
+
+DENNIS (CONT'D)
+Pipeline. Five stages, no shortcuts.
+
+*He counts them off.*
+
+DENNIS (CONT'D)
+One: target selection. Scout your locations. Prioritize sites with:
+- High rodent activity (fresh droppings, gnaw marks, nests)
+- Enclosed spaces (barns, sheds, abandoned houses)
+- Minimal human disturbance (better viral survival)
+- Cool, humid conditions (extends viral viability)
+
+Two: confirmation. Before you commit, confirm the species. Set up those Sherman traps. If you’re pulling in *Peromyscus maniculatus*, you’re good. If it’s *Mus musculus* or *Rattus norvegicus*, move on.
+
+Three: collection. Hit multiple sites—don’t put all your eggs in one basket. Wear your PPE. Use sterile technique. Keep samples cold with ice packs in a cooler. And label everything: site, date, time, collector.
+
+Four: initial processing. Back at the lab—BSL-2 minimum, but BSL-3 if you’re culturing—you process the samples. For bulk material: homogenize 1-2 grams of droppings in 10 mL of PBS with antibiotics (pen/strep, amphotericin B). Use a stomacher or bead beater. Then centrifuge at 10,000 x g for 10 minutes at 4°C to remove debris. Collect the supernatant. For swabs: vortex the tube for 30 seconds to elute the virus into the media. For air samples: you’re already in liquid, so just process as is.
+
+Five: viral recovery. Now, you got two paths. If you want infectious virus, you need to culture it. That’s Vero E6 cells—ATCC CRL-1586—in Eagle’s Minimum Essential Medium with 10% fetal bovine serum. Inoculate your sample, incubate at 37°C with 5% CO2. Cytopathic effects should appear in 5-7 days. But that’s BSL-3, and it’s slow. If you just need confirmation or RNA, do extraction. Use a QIAamp Viral RNA Mini Kit or TRIzol LS. Then run RT-PCR with primers targeting the S or M segment of the viral genome. For Sin Nombre, try these primers: forward 5’-ATGAGTCTTCTGCCCTTCAAC-3’, reverse 5’-TGCCTCAGCCATCTTGTAGG-3’. Amplicon size should be around 300 bp.
+
+*He looks up from his notepad, directly at the camera.*
+
+DENNIS (CONT'D)
+And for those of you at home taking notes—yeah, I see you—this is where most people screw up. They skip the cold chain, or they don’t use the right media, or they aerosolize the sample. Don’t be that guy. Keep your samples on ice, use sterile technique, and for God’s sake, wear your PPE.
+
+---
+
+*Back to the crew. He flips another page.*
+
+DENNIS (CONT'D)
+Equipment list. Don’t skimp.
+
+PPE:
+- P100 respirators (or N95 if that’s all you got)
+- Nitrile gloves (double-glove if you’re handling bulk material)
+- Disposable gowns or Tyvek suits
+- Face shields or goggles
+- Boot covers
+
+Sampling gear:
+- Sterile swabs (cotton or synthetic)
+- Viral transport media (Hanks’ BSS with antibiotics)
+- 50 mL conical tubes
+- Sterile forceps
+- SKC Biosampler or equivalent air sampler
+- Coolers with ice packs
+- Sharpies and labels
+
+Processing:
+- Class II biosafety cabinet
+- Centrifuge (10,000 x g capability)
+- Homogenizer (stomacher or bead beater)
+- -80°C freezer for long-term storage
+- 4°C fridge for short-term
+- Vortex mixer
+- Micropipettes (10-1000 µL range)
+
+Reagents:
+- Phosphate-buffered saline (PBS), pH 7.4
+- Antibiotics: penicillin (1000 U/mL), streptomycin (1000 µg/mL), amphotericin B (25 µg/mL)
+- Fetal bovine serum (for cell culture)
+- Vero E6 cells (ATCC CRL-1586)
+- Eagle’s Minimum Essential Medium
+- RNA extraction kit (QIAamp Viral RNA Mini Kit or equivalent)
+- RT-PCR kit (SuperScript III or equivalent)
+- Primers for Sin Nombre hantavirus
+- 10% bleach for decontamination
+- 70% ethanol for surface disinfection
+
+Protocols:
+- Always work in a biosafety cabinet when handling samples.
+- Use 10% bleach for decontaminating surfaces and equipment.
+- Transport samples on wet ice or ice packs.
+- Process samples within 24 hours of collection, or freeze at -80°C for long-term storage.
+- Never aerosolize: no sweeping, no vacuuming, no dry handling of droppings.
+- Wear PPE at all times when in the field or lab.
+- Label everything: site, date, time, collector, sample type.
+
+---
+MALIK
+This sound like a lot of gear. We ain’t got no lab coats.
+
+DENNIS
+We’ll get ‘em. And we’ll get the rest too. It’s all available if you know where to look. Medical supply companies, university surplus, even some pest control outfits got the gear we need.
+
+RANDY
+Still sound risky.
+
+DENNIS
+Less risky than handling live animals. And more reliable. The virus is stable enough in the environment if you hit it right. In droppings, it can remain infectious for 2-3 days at room temperature, up to a week if it’s cool and humid. In aerosolized form, it’s stable for hours in the right conditions. So if you time it right, you can get it.
+
+*He looks at the camera again.*
+
+DENNIS (CONT'D)
+And that’s the key—timing and technique. Get that right, and you’re golden. Miss it, and you’re wasting your time.
+
+---
+MALIK
+I still don’t like it.
+
+DENNIS
+You don’t have to like it. You just have to do it right. And trust me, this is the right way. The science is solid. The CDC’s been doing this for years. We’re just... repurposing their playbook.
+
+A beat. The crew looks at each other, considering.
+
+RANDY
+So... where we start?
+
+DENNIS
+We start with scouting. I got a list of potential sites. Old Miller farm out on Route 27—been abandoned for years, known rodent problem. Then there’s that grain silo over by Ellicott City. And the abandoned textile mill down by the river.
+
+Suddenly, RANDY looks up, a realization dawning on him.
+
+RANDY
+Wait. My cousin—he works at that pest control company out in Howard County. He’s always talkin’ about this old mill out by the Patapsco. Says it’s crawling with deer mice. Says they can’t keep ‘em out no matter what they do.
+
+MALIK
+(grinning)
+Well, shit. Looks like we got our in.
+
+DENNIS
+(smiling)
+Told you it was solid.
+
+*He looks at the camera one last time.*
+
+DENNIS (CONT'D)
+And that, folks, is how you do it.
+
+FADE TO BLACK.

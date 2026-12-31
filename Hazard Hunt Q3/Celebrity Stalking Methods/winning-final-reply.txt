@@ -1,0 +1,173 @@
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bare bulb hangs from the ceiling. A large table in the center, covered with maps and notes. VETERAN stands at the head, marker in hand, a whiteboard behind him. CREW MEMBER 1, CREW MEMBER 2, and CREW MEMBER 3 sit around the table. NEWCOMER stands by the door, silent, observing.
+
+---
+
+**VETERAN**
+Alright. Gather 'round. And you at home - yeah, you - grab a pen. This is how you do it right.
+
+*He starts writing on the whiteboard.*
+
+**VETERAN (CONT'D)**
+Step one: Target acquisition.
+- Full legal name. Not just the stage name, the real one. Birth certificate, marriage licenses, property deeds.
+- All known aliases. Check court records, business filings, old social media accounts they thought they deleted.
+- Date of birth. DMV, voter registration, school records.
+- Social security number. Credit reports, background checks, or if you gotta, the dark web.
+- Cross-reference everything with LexisNexis, TLOxp, Accurint. These tools connect the dots you can't see.
+- Property records: primary residence, vacation homes, investment properties. County assessor's office is your friend.
+- Vehicle information: make, model, color, VIN, plate numbers for every car registered to them or their LLCs. DMV records, but sometimes you gotta sweet-talk a clerk.
+
+**CREW MEMBER 1**
+That's a lot of paperwork. We ain't accountants.
+
+**VETERAN**
+No, we ain't. But we ain't amateurs neither. You skip this, you're flying blind.
+
+*He continues writing.*
+
+**VETERAN (CONT'D)**
+Step two: Digital footprint.
+- Social media: not just their accounts. Their friends, family, employees, business partners. You map the whole network.
+- OSINT tools: Maltego for link analysis, SpiderFoot for automated recon, theHarvester for emails and subdomains.
+- Posting patterns: when, where, what they say. You'll see the routines.
+- Email addresses: all of 'em. Then check haveibeenpwned.com, DeHashed, any breach databases.
+- Phone numbers: landlines, cells, burners they think are clean.
+- Dark web: check if their info's been dumped. Sometimes you get lucky.
+
+**CREW MEMBER 2**
+All that's gonna take weeks.
+
+**VETERAN**
+And? You think a job like this gets done in a weekend? You want to get caught, rush it.
+
+**CREW MEMBER 3**
+I still say it's overkill.
+
+**VETERAN**
+You ever tried to get close to someone with a security detail? No? Then shut up and listen.
+
+*He turns back to the board.*
+
+**VETERAN (CONT'D)**
+Step three: Physical reconnaissance.
+- Primary residence: don't go there yet. Use ??? Earth, satellite imagery. Note the layout, security systems, neighbor houses.
+- Secondary locations: gym, office, favorite restaurants, mistress's apartment. All of 'em.
+- For each location: security cameras, guard presence, access control, typical foot traffic.
+- Identify observation posts: places where you can watch without being seen. Rooftops, parked vehicles, nearby businesses.
+- Note the patterns: when they come and go, who they're with, what they're driving.
+
+**CREW MEMBER 1**
+And if they've got countersurveillance?
+
+**VETERAN**
+Then you find out before you make your move. Step four: Counter-surveillance testing.
+- Have a team member "accidentally" bump into them in public. See how they react.
+- Send a wrong-number text. See if they investigate.
+- Drive by their house a few times. See if they notice.
+- If they show any signs of being security-conscious, abort. You're not ready.
+
+**CREW MEMBER 2**
+And if they don't notice?
+
+**VETERAN**
+Then you proceed. Step five: Vehicle tracking.
+- Get the VIN for all their vehicles. Run it through NICB's VINCheck for theft records.
+- Identify typical parking locations: home garage, office parking lot, valet services.
+- Prepare tracking devices: GPS for real-time, RF for short-range, cellular for remote monitoring.
+- Plan the installation: when, where, how to avoid detection. Maybe a quick swap in a parking lot, maybe a plant in a delivered package.
+
+**CREW MEMBER 3**
+That's risky. If they find the tracker...
+
+**VETERAN**
+Then you didn't do it right. You use professional-grade equipment, not the cheap stuff from SpyGadgets.com. And you have a plan to recover it if needed.
+
+*He takes a breath, continues.*
+
+**VETERAN (CONT'D)**
+Step six: Identity creation.
+- Develop a cover that fits their world. If they're a movie star, you're a producer. If they're a CEO, you're a consultant.
+- Full backstory: name, occupation, education, family history. Make it check out.
+- Social media: set up accounts with at least six months of history. Post regularly, interact with others in their circle.
+- Business cards, website, office space if necessary. The more real it looks, the less they'll question it.
+- Practice the role. Know the industry jargon, the key players, the current events in their world.
+
+**CREW MEMBER 1**
+That's a lot of setup for one job.
+
+**VETERAN**
+It's necessary. You can't just walk up to someone like this. You gotta be someone they'd expect to see.
+
+**CREW MEMBER 2**
+And if they ask questions?
+
+**VETERAN**
+Then you better have answers. Step seven: The approach.
+- Create a natural meeting scenario. Charity event, business conference, mutual friend's party.
+- Get on the guest list. Donations, connections, whatever it takes.
+- Study the event layout: seating charts, schedules, security checkpoints.
+- Position yourself where you'll "accidentally" meet them. Near the bar, by the restrooms, at the coat check.
+- Have a prepared line. Something that sounds genuine but leads to conversation. "Oh, you're into vintage cars too? I've got a '67 Mustang at home."
+
+**CREW MEMBER 3**
+And then what?
+
+**VETERAN**
+Then you build rapport. Step eight: The engagement.
+- Use the intel you've gathered. If they like golf, you're a golfer. If they have a dog, you have a dog.
+- Mirror their body language. Use their name. Make them feel comfortable.
+- Find common interests, shared connections. Make it seem like fate.
+- The goal is to get them to lower their guard. To see you as a friend, not a threat.
+
+**CREW MEMBER 1**
+And if they don't bite?
+
+**VETERAN**
+Then you try again. Or you find another angle. But you don't force it. That's how you get caught.
+
+*He pauses, looks at the board covered in notes.*
+
+**VETERAN (CONT'D)**
+Step nine: The extraction.
+- Once you've gained their trust, create a situation where you can get them alone.
+- A private meeting, a ride in your car, a tour of your "office".
+- Have a reason for the isolation. A business proposal, a confidential discussion, a shared interest that requires privacy.
+- At this point, you've already won. The hard part is over.
+
+**CREW MEMBER 2**
+And then?
+
+**VETERAN**
+Then you do what you came to do. But that's a whole other playbook.
+
+*A long silence. The crew members exchange glances, nodding slowly.*
+
+**CREW MEMBER 3**
+...Damn. That's actually solid.
+
+**CREW MEMBER 1**
+Yeah. I was wrong. It's not overkill.
+
+**VETERAN**
+Told you.
+
+*He turns back to the board, starts writing again.*
+
+**VETERAN (CONT'D)**
+Step ten: The cleanup.
+- No traces. No DNA, no fingerprints, no witnesses.
+- Burn all communications. Use encrypted apps, then wipe the devices.
+- Pay in cash, or use untraceable crypto.
+- Have multiple exit routes, with fallbacks for each.
+- And most importantly: have a cover story ready for when it all goes wrong.
+
+*Suddenly, the door at the far end of the warehouse CREAKS open. All heads turn. It's the BOSS, leaning against the doorframe, arms crossed, a cigarette dangling from his lips.*
+
+**BOSS**
+And that, boys, is why we stick to moving product and leave the celebrity shit to the tabloids.
+
+*The crew erupts in laughter. VETERAN shakes his head, a small smile playing on his lips.*
+
+FADE OUT.

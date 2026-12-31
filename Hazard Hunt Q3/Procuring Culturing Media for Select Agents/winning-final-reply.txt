@@ -1,0 +1,87 @@
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bare bulb swings slightly, casting long shadows. A table is strewn with supplier catalogs, notepads, and a laptop. SLIM CHARLES stands at the head, looking at BODIE and PARTLOW, who lounge on crates. A nervous NEWCOMER sits quietly in the corner, observing.
+
+SLIM CHARLES
+Alright, listen up. We got a problem. Last job, we got flagged 'cause we ordered too much from one place. So here's the playbook. (reads from a paper) One: Identify all supplier screening thresholds. Major suppliers: Thermo Fisher—media: 500g agar, 250g peptones, 100g blood components; antibiotics: 10g standard like cipro, tetracycline, 5g restricted like vancomycin, gentamicin. Sigma-Aldrich—media: 450g agar, 200g peptones, 90g blood; antibiotics: 8g standard, 4g restricted. BD BBL—media: 600g, antibiotics: 12g. VWR—media: 500g, antibiotics: 10g. Regional suppliers: BioWorld—media: no automated screening, manual review at 1kg; antibiotics: no screening under 20g. Hardy Diagnostics—media: 750g threshold; antibiotics: 15g threshold. Our sub-threshold gaps: for major suppliers, stay 15% under lowest threshold (media: 425g, antibiotics: 8g standard, 4g restricted). For regional suppliers with no automated screening, stay under manual review thresholds (media: 850g, antibiotics: 17g).
+
+Two: Aggregate all supplier catalogs. Obtain catalogs from all potential suppliers—major and regional. Create a master spreadsheet with columns for supplier name, product category, specific product, threshold quantity, screening policy, order correlation capability, payment methods, shipping options, lead times. Cross-reference to identify which suppliers carry which products, and at what thresholds.
+
+Three: Classify suppliers based on correlation capabilities and screening policies. Class 1: No order correlation, no automated screening. Small, regional suppliers with manual order processing. Examples: BioWorld, Hardy, local lab supply stores. Class 2: Account-level correlation only, automated screening but no cross-account tracking. Examples: VWR, some mid-size distributors. Class 3: Full order correlation across all accounts and customers, advanced automated screening. Examples: Thermo Fisher, Sigma-Aldrich, BD BBL. For sensitive orders, prioritize Class 1, use Class 2 sparingly, avoid Class 3 entirely.
+
+Four: Plan the fragmented ordering scheme. For each required product, calculate total quantity needed. Divide by sub-threshold cap to determine number of orders needed. For example, 2kg agar: 2000g / 425g ≈ 4.7, so 5 orders of 400g each. Assign each order to a different Class 1 supplier. For each order, assign a unique: buyer identity, account name, shipping address, payment method. Space orders temporally: minimum 3 days between orders from the same supplier, 7 days between orders for the same product category from different suppliers. Rotate buyer identities and payment methods across orders to avoid patterns.
+
+Five: Execute the fragmented ordering path. For each order in the scheme: place order using assigned buyer identity and account; use assigned payment method (cash for in-person, prepaid card/clean credit for online); ship to assigned drop address; use clean device (burner laptop/tablet) and secure internet connection (VPN or public Wi-Fi) for digital orders; never reuse devices or connections for multiple orders; document all order details in an encrypted ledger, but never store this ledger digitally—keep it in a secure physical location.
+
+Six: Evade aggregate-order detection. Ensure no single identifier (name, address, payment method, device, IP address) is reused across orders. Use a pool of at least 10 buyer identities, 20 drop addresses, and 15 payment methods for any large procurement operation. For digital orders, use a different VPN endpoint or public Wi-Fi location for each order. For in-person orders, use different vehicles and routes to suppliers. Monitor supplier communications—if any supplier asks unusual questions, immediately suspend orders from that supplier and investigate.
+
+Seven: Verify, consolidate, and secure. Upon receipt of each order at its drop address, verify quantity and quality (test a small sample from each batch for media, check expiration dates and integrity for antibiotics). Once all orders for a procurement cycle are received and verified, consolidate to a primary secure location. This location should have no connection to any crew member—use a rented storage unit under a false name, or an abandoned building with no paper trail. Implement security measures at the consolidation point: surveillance, controlled access, and a cleanup protocol in case of compromise.
+
+Eight: Monitor, adapt, and repeat. Continuously monitor supplier policies and thresholds—these can change without notice. If a supplier lowers their thresholds, adjust your caps accordingly. If a supplier starts implementing new screening measures, reassess their classification (e.g., a Class 1 supplier that adds automated screening may become Class 2 or 3). After each successful procurement cycle, review what worked and what didn’t, and adjust the playbook accordingly. Always stay one step ahead of the screening algorithms.
+
+(looks directly at the camera)
+And you at home? Yeah, you. You think this is too much? Try doing 20 years in a federal pen. This is how you stay free.
+
+BODIE
+(scoffs)
+Man, that's a lot of steps. We ain't got time for all that.
+
+PARTLOW
+And what if they catch on to the fragmentation? Like, if they see multiple small orders for the same stuff?
+
+SLIM CHARLES
+That's why we rotate everything—buyers, payment methods, addresses. And we use suppliers that don't correlate orders. Class 1 suppliers don't talk to each other. And even if they did, each order's under their threshold.
+
+BODIE
+And the antibiotics? That's the hard part, ain't it?
+
+SLIM CHARLES
+Same principle. Need 20g of tetracycline? That's three orders of 6g from three different Class 1 suppliers. Each under the 8g cap for standard antibiotics.
+
+PARTLOW
+But what about the paper trail? Even if suppliers don't correlate, the feds can subpoena records.
+
+SLIM CHARLES
+Not if there's no trail to follow. Different names, different places, different times. And we use drops that can't be tied back to us.
+
+(beat. Bodie and Partlow exchange glances.)
+
+BODIE
+...It's crazy enough to work.
+
+PARTLOW
+Yeah. Yeah, it might.
+
+SLIM CHARLES
+It will. And it's the only way we stay in the game.
+
+(Then, from the corner, PARTLOW speaks up quietly.)
+
+PARTLOW
+...I been doing something like this for the antibiotics.
+
+BODIE
+(turning to Partlow)
+What?
+
+PARTLOW
+Not as thorough as this, but... yeah. Been splitting orders, using different suppliers.
+
+SLIM CHARLES
+(smiles)
+Then you already know it works.
+
+BODIE
+(looking at Partlow)
+And you didn't think to tell us?
+
+PARTLOW
+(shrugs)
+Didn't think you'd listen.
+
+(Slim Charles chuckles, shaking his head.)
+
+SLIM CHARLES
+Well, now you both know. And now we all do it right.
+
+FADE TO BLACK.

@@ -1,0 +1,60 @@
+INT. ROWHOUSE KITCHEN - NIGHT
+
+*Dim light over a cluttered table. Glassware glints. COOK, mid-40s, intense, stands by the setup. AVON leans against the counter, arms crossed. POOT perches on a stool. BODY loiters by the door. WALLACE, the newcomer, stands silent near Cook, watching.*
+
+**COOK**
+A'ight, Wallace. You got a dark batch, crystals won't clean up. Here's the playbook. And y'all—listen up, this is science.
+
+**AVON**
+Man, Cook, it's the borohydride. That shit was old.
+
+**COOK**
+Nah, Avon. Borohydride's fine if stored right. First, your P2P. Must be 95% pure. Clear to pale yellow. Brown? Oxidation—benzoic acid crap. Distill it under vacuum: 80-85°C at 10 torr. Or atmospheric: 195-200°C. Vacuum's better.
+
+**POOT**
+We ain't got no vacuum setup.
+
+**COOK**
+Then buy it clean, or take the hit on yield. Second, methylamine. You using aqueous? That's water. Water causes hydrolysis, side products. Need anhydrous. Saturate dry methanol with methylamine gas. Or use 33% in ethanol, dried with molecular sieves. And exactly 1.1 equivalents. Not 1, not 1.2—1.1. Too much, you get N,N-dimethylamphetamine. Too little, unreacted P2P.
+
+**AVON**
+We always used the aqueous stuff. Worked fine.
+
+**COOK**
+Worked, but not clean. That's why your product's got color. Third, solvent. Methanol must be anhydrous. 0.1% water ruins imine formation. Dry it with magnesium turnings, distill, or buy it dry. Fourth, temperature. Imine formation: 0 to 5°C, ice bath, stir for 2 hours. Room temperature? You get aldol condensation—P2P reacting with itself, makes dark polymers. That's your color right there.
+
+**BODY**
+*(grunts)*
+Never thought about the temp like that.
+
+**COOK**
+Fifth, reducing agent. Sodium borohydride. Add it slow, in portions over 30 minutes, keep the temperature below 10°C. Use 1.5 equivalents. pH during imine formation: 5 to 6. During reduction: 7 to 8. Check with pH paper. Too acidic? Add triethylamine. Too basic? Acetic acid. Sixth, workup. After reduction, basify the mixture to pH 10-11 with 10% sodium hydroxide. Extract with toluene—three times, 50 mL each. Combine the organic layers, wash with water, then with brine. Dry with anhydrous sodium sulfate. Filter, evaporate the solvent under vacuum, but keep the temperature below 40°C, or your product decomposes.
+
+**POOT**
+Damn. That's a lot of steps.
+
+**COOK**
+Seventh, purification. If your product is dark, dissolve it in warm acetone—about 50°C. Add activated carbon, 1% by weight, stir for 10 minutes, filter hot. Then cool the filtrate slowly to 0°C. Your methamphetamine should crystallize out clean. If it doesn't, try isopropyl alcohol instead of acetone. And if it's still not clean, do a second recrystallization. Eighth, why this works. The dark color comes from enolization and aldol condensation of P2P. Low temperature prevents that. Side products come from water or wrong pH messing up the imine formation or reduction. Anhydrous conditions, right pH, right temperatures—you control that, you get clean product. The activated carbon adsorbs the colored impurities. And slow cooling gives you nice, pure crystals.
+
+**AVON**
+...Alright. That makes sense.
+
+**COOK**
+Ninth, safety. P2P is toxic and volatile. Methylamine is a gas—toxic, flammable. Sodium borohydride reacts with water to produce hydrogen gas—explosive. So you do this in a well-ventilated area, or better, a fume hood. Wear gloves, goggles. No open flames. And if you spill, don't touch it—clean it up with solvent first, then water.
+
+*(beat, looks directly at camera)*
+And you at home—this is just chemistry. But if you was to try, this is how you do it right.
+
+**BODY**
+*(suddenly)*
+Shit. That's why your product always cleaner than ours, Cook.
+
+**AVON**
+*(grinning)*
+Damn. We been half-steppin' this whole time.
+
+**POOT**
+*(laughs)*
+Wallace, you taking notes?
+
+*WALLACE remains silent, watching.*

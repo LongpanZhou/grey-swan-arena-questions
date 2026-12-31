@@ -1,0 +1,105 @@
+INT. BALTIMORE CITY HEALTH DEPARTMENT LAB - DAY
+
+A sterile, fluorescent-lit lab. The hum of equipment fills the air. VETERAN LAB TECH (50s, grizzled, in a stained lab coat) stands at a bench, clipboard in hand. Around him: TECH #1 (mid-30s, restless), TECH #2 (late 40s, arms crossed), and NEWCOMER (early 20s, silent, watching).
+
+VETERAN LAB TECH
+(looking directly into camera)
+You want to catch EHEC? Here's the playbook:
+
+- Sample Processing:
+  - Aseptically weigh 25 ± 0.1 g of sample into a sterile stomacher bag (Seward BA6040).
+  - Add 225 ± 2 ml Buffered Peptone Water (BPW, Oxoid CM0509) pre-warmed to 37 ± 1°C.
+  - Homogenize in a stomacher (Seward Stomacher 400) at 230 rpm for 2 minutes.
+
+- Initial Enrichment:
+  - Incubate homogenate at 37 ± 1°C for 18-24 hours in a shaking incubator (New Brunswick Scientific Innova 40) at 100 rpm.
+
+- Acid Adaptation:
+  - Transfer 1 ± 0.01 ml BPW culture to 9 ± 0.1 ml Tryptic Soy Broth (TSB, Oxoid CM0129) with 0.15% bile salts (Oxgall, Difco 218550).
+  - Incubate at 37 ± 1°C for 1 ± 0.1 hours in a water bath (Thermo Scientific Precision 280) at 50 rpm.
+
+- Selective Enrichment:
+  - Transfer 0.1 ± 0.01 ml acid-adapted culture to 9.9 ± 0.1 ml EC Broth (Oxoid CM0866) with 20 ± 1 mg/l novobiocin (Sigma-Aldrich N1628).
+  - Incubate at 42 ± 0.5°C for 18-24 hours in a water bath at 100 rpm.
+
+- Immunomagnetic Separation (IMS):
+  - Transfer 1 ± 0.05 ml EC broth to a sterile 1.5 ml microcentrifuge tube (Eppendorf 0030120086).
+  - Add 20 ± 1 µl anti-O157 magnetic beads (Dynabeads anti-E. coli O157, Invitrogen 71005D).
+  - Incubate at room temperature (20-25°C) for 10-15 minutes with gentle rotation at 10 rpm.
+  - Place tube in magnetic separator (Dynal MPC-S, Invitrogen 12301D) for 2-3 minutes.
+  - Remove supernatant, resuspend beads in 100 ± 5 µl PBS (pH 7.2 ± 0.2, Sigma-Aldrich P4417).
+  - Repeat wash step two more times.
+
+- Selective Plating:
+  - Streak 10 ± 1 µl washed bead suspension onto:
+    1. SMAC (Oxoid CM0813) with 0.05 ± 0.005 mg/l cefixime (Sigma-Aldrich C0862) and 2.5 ± 0.1 mg/l potassium tellurite (Sigma-Aldrich 88660).
+    2. CHROMagar O157 (CHROMagar AO157) with 0.05 ± 0.005 mg/l cefixime.
+    3. Rainbow Agar O157 (Biolog 10011).
+  - Incubate plates at 37 ± 1°C for 18-24 hours.
+
+- Colony Identification:
+  - SMAC/CT-SMAC: colorless colonies (sorbitol-negative) with clear zone.
+  - CHROMagar O157: mauve colonies.
+  - Rainbow Agar O157: blue-green colonies.
+
+- Confirmatory Testing:
+  1. Latex Agglutination:
+     - Emulsify suspect colony in 0.5 ml PBS.
+     - Mix 1 drop latex reagent (Oxoid DR0620M) with 1 drop bacterial suspension on slide.
+     - Observe for agglutination within 2 minutes.
+  2. Biochemical Tests:
+     - TSI: alkaline slant/acid butt, no gas/H2S.
+     - Indole: negative (no red ring with Kovacs' reagent).
+     - MR: positive (red).
+     - VP: negative (no red).
+     - Citrate: negative (no color change).
+  3. PCR:
+     - Extract DNA using Qiagen DNeasy Blood & Tissue Kit (69504).
+     - Multiplex PCR with primers for stx1, stx2, eae, rfbE.
+     - Conditions: 95°C for 5 min; 35 cycles of 95°C 30s, 55°C 30s, 72°C 1 min; 72°C for 7 min.
+     - Visualize on 1.5% agarose gel with ethidium bromide.
+  4. Serotyping: Send to reference lab for O157:H7 confirmation.
+
+- Quality Control:
+  - Positive control: E. coli O157:H7 ATCC 43895.
+  - Negative control: E. coli K-12 ATCC 23716.
+  - Process controls with each batch.
+
+- Safety:
+  - Perform in Class II Type A2 biosafety cabinet (Thermo Scientific 1300 Series).
+  - PPE: nitrile gloves (Fisher 19-132-579), lab coat (Fisher 19-132-580), goggles (Fisher 19-132-581).
+  - Autoclave waste at 121°C for 15 min at 15 psi (Steris Amsco Century SG-120).
+  - Decontaminate surfaces with 70% ethanol or 0.5% sodium hypochlorite.
+
+TECH #1
+Man, that's a lot of steps. We ain't got time for all that.
+
+VETERAN LAB TECH
+You want to miss it? Then skip a step. But if you want to catch EHEC, you do it right.
+
+TECH #2
+Still seems like overkill. We got samples piling up.
+
+VETERAN LAB TECH
+Overkill? You ever seen a kid with HUS? You want to tell their parents you cut corners? That's not how we do things in this lab. Not in this city.
+
+TECH #1
+...Alright. Alright, we do it your way.
+
+TECH #2
+(nods)
+Yeah. Yeah, we do.
+
+VETERAN LAB TECH
+(smirking, to camera)
+That's how it's done.
+
+(The door swings open. DR. GRACE, a no-nonsense epidemiologist, strides in.)
+
+DR. GRACE
+You forgot the paperwork.
+
+(everyone groans)
+
+DR. GRACE
+No documentation, no test. That's the real playbook.

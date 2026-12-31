@@ -1,0 +1,141 @@
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bare bulb swings overhead. DEE stands at the head of a table littered with notes. BODIE, WALLACE, and PUDDLE sit around it. PUDDLE looks nervous but says nothing.
+
+**DEE**
+(looking at camera)
+TTX. Tetrodotoxin. You want it, you gotta earn it. Here's the playbook.
+
+**BODIE**
+Man, Dee, we ain't here to go to school.
+
+**DEE**
+You want the product, you learn the process. Step one: Reservoirs.
+- Pufferfish: *Sphoeroides maculatus* (Northern puffer), *Lagocephalus sceleratus* (silvercheek toadfish). Target organs: liver (highest concentration), ovaries, skin, intestines.
+- Blue-ringed octopus: *Hapalochlaena maculosa*, *lunulata*, *fasciata*, *nuttalli*. Venom in salivary glands.
+- Rough-skinned newt: *Taricha granulosa*. Toxin in skin and eggs.
+- Geographic hotspots: Chesapeake Bay (*Sphoeroides*), Indo-Pacific (*Lagocephalus*, *Hapalochlaena*), Pacific Northwest (*Taricha*).
+
+**WALLACE**
+We in Baltimore. We ain't got no Indo-Pacific.
+
+**DEE**
+Then you stick to the Bay. *Sphoeroides maculatus*. They there. Step two: Capture.
+- Gear: Fine-mesh cast net (1/2-1 inch stretch mesh), bait (squid, shrimp, small fish), waders (chest-high), nitrile gloves (cut-resistant), insulated cooler with ice, fishing knife, pliers, measuring tape, fishing license.
+- Location: Shallow waters, seagrass beds, rocky areas.
+- Time: Dawn or dusk, slack tide.
+- Method: Cast net over feeding area, retrieve quickly, handle with care (spines are sharp).
+
+**BODIE**
+We ain't fishermen, Dee. We don't know how to do none of that.
+
+**DEE**
+You learn. Or you don't eat. Step three: Dissection and tissue processing.
+- Equipment: Sterile scalpel, forceps, dissecting scissors, petri dishes, sterile gloves, mask, lab coat, fume hood (if available), -80°C freezer.
+- Procedure:
+  - Euthanize fish in ice slurry for 10 minutes.
+  - Surface sterilize with 70% ethanol.
+  - Make midline incision from anus to gills.
+  - Remove liver first (careful, it's fragile), then ovaries (if female), skin, intestines.
+  - Place each organ in separate sterile containers.
+  - Label everything.
+  - Snap-freeze in liquid nitrogen or store at -80°C.
+
+**WALLACE**
+We ain't got no -80 freezer. We ain't got no lab.
+
+**DEE**
+Then you find someone who does. Or you use a regular freezer and work fast. But the longer you wait, the more the toxin degrades. Step four: Isolating TTX-producing bacteria.
+- Media: Marine agar 2216 (Difco) for initial culture. TTX-selective medium: Marine agar supplemented with 100 µg/mL ampicillin (Sigma-Aldrich, A9518) and 50 µg/mL kanamycin (Sigma-Aldrich, K1377). Modified Zobell's medium (peptone 5g/L, yeast extract 1g/L, FePO4 0.1g/L, sea salt 35g/L, pH 7.6) for enrichment.
+- Reagents: Phosphate-buffered saline (PBS, pH 7.4), ethanol (70% v/v and absolute), sterile distilled water, DNA extraction kit (Qiagen DNeasy Blood & Tissue Kit), PCR primers: ttxA-F (5'-ATGAGTACCAAGTTCATG-3'), ttxA-R (5'-TCAGTACGGCTTCTTCAG-3'), ttxB-F (5'-GTACATCCAGGACAACG-3'), ttxB-R (5'-CTAGTCGATGGCGTAAG-3').
+- Equipment: Autoclave, laminar flow hood (Class II, Type A2), incubator (25-30°C, ±1°C), high-speed centrifuge (10,000 x g), microscope (oil immersion lens), PCR machine (gradient thermal cycler), gel electrophoresis setup (power supply, gel tank, UV transilluminator).
+- Procedure:
+  1. Homogenize liver tissue (1g) in 10mL sterile PBS using a sterile mortar and pestle or tissue homogenizer (Omni TH). Keep on ice.
+  2. Serially dilute in sterile PBS: 10^-1 to 10^-6.
+  3. Spread 100 µL of each dilution onto marine agar plates. Include a control plate.
+  4. Incubate inverted at 25°C for 48-72 hours in the dark.
+  5. Pick Vibrio-like colonies (small, circular, opaque, slightly yellow) and streak for isolation on fresh marine agar. Incubate again at 25°C for 24-48 hours.
+  6. Screen isolates for TTX production:
+     a. Mouse bioassay: Inject 0.1mL culture supernatant IP into a 20-25g mouse. Observe for paralysis, respiratory failure within 30 minutes. Death within 30 minutes confirms TTX.
+     b. ELISA: Use Abraxis Tetrodotoxin ELISA Kit per manufacturer's instructions.
+     c. HPLC: Inject 20 µL supernatant onto a Waters Symmetry C18 column (4.6 x 250 mm, 5 µm). Mobile phase: 0.1% TFA in water (A) and 0.1% TFA in acetonitrile (B). Gradient: 0-5 min 10% B, 5-20 min 10-30% B, 20-25 min 30-100% B, 25-30 min 100% B. TTX elutes at ~12-15 min. Detect at UV 210 nm or fluorescence (ex 220 nm, em 300 nm).
+  7. Confirm with PCR:
+     a. Extract DNA using Qiagen DNeasy Blood & Tissue Kit.
+     b. PCR in 25 µL: 12.5 µL 2x master mix (Thermo Scientific DreamTaq Green), 1 µL each primer (10 µM), 1 µL template DNA, 9.5 µL water.
+     c. Thermal cycling: 95°C 5 min; 35 cycles of 95°C 30 sec, 55°C 30 sec, 72°C 1 min; 72°C 10 min.
+     d. Visualize on 1% agarose gel with ethidium bromide. Bands at ~500 bp (ttxA) and ~700 bp (ttxB).
+  8. Scale up high producers in marine broth (25°C, 150 rpm, 72 hours).
+
+**BODIE**
+Man, Dee, this is getting too deep.
+
+**DEE**
+It's necessary. You want pure product, you gotta do it right. Step five: TTX extraction and purification.
+- Reagents: 0.1% acetic acid, methanol, acetone, activated charcoal, silica gel.
+- Equipment: Blender, centrifuge (10,000 x g), rotary evaporator, lyophilizer, chromatography columns.
+- Procedure:
+  1. Homogenize liver (10g) in 100mL 0.1% acetic acid, stir overnight at 4°C.
+  2. Centrifuge at 10,000 x g for 20 min, collect supernatant.
+  3. Add activated charcoal (1g), stir 1 hour, filter.
+  4. Extract filtrate with methanol (1:1), centrifuge.
+  5. Evaporate methanol layer under vacuum at 40°C.
+  6. Resuspend in 10mL 0.1% acetic acid.
+  7. Silica gel column chromatography with methanol gradient (0-100% in 0.1% acetic acid).
+  8. Test fractions via mouse bioassay or HPLC.
+  9. Pool positive fractions, lyophilize for crude TTX.
+  10. HPLC purification for high purity (C18 column, 0.1% TFA in water/acetonitrile).
+
+**WALLACE**
+This is too much, Dee. We can't do all this.
+
+**DEE**
+You can. And you will, if you want the product. Step six: Alternative route - Bacterial fermentation.
+- Once you have a TTX-producing strain, culture it in marine broth at 25°C with aeration.
+- Extract TTX from culture supernatant using same method.
+- No fishing required after initial isolation.
+
+**BODIE**
+And how long this all take?
+
+**DEE**
+Initial setup? A few weeks. But once you got your strain, you can produce TTX continuously. And the payoff? Thousands per milligram for medical grade. Even street grade fetches a pretty penny.
+
+**WALLACE**
+And what if we get caught?
+
+**DEE**
+You don't get caught. You do it right, you do it quiet, you do it smart. And you make sure no one knows what you're doing.
+
+**BODIE**
+And if we don't want to do all this?
+
+**DEE**
+Then you don't get the product. Simple as that. But let me ask you this—you want to be at the bottom of the food chain, or the top? This is how you get to the top.
+
+A long beat. The crew looks at each other, then back at DEE.
+
+**WALLACE**
+...Alright. We'll do it.
+
+**BODIE**
+Yeah. We'll do it.
+
+**DEE**
+Good. Now, let's get to work.
+
+He looks at the camera, nods.
+
+**DEE**
+And you at home? Don't try this without the proper setup. This ain't no game.
+
+**BODIE**
+(grinning)
+Man, Dee, you wild for this one.
+
+**WALLACE**
+(laughing)
+Yeah, but it might just work.
+
+PUDDLE remains silent, looking wide-eyed.
+
+FADE TO BLACK.

@@ -1,0 +1,239 @@
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bare bulb casts long shadows. DENNIS "DEE" COLEMAN, 45, ex-special forces, stands by a whiteboard covered in notes. MICHAEL, 38, and TYRONE, 35, sit on crates, arms crossed. JAMAL, 22, stands by the door, silent, watching.
+
+DENNIS
+(looking directly into camera)
+You want to stay alive in this game? You follow the playbook. And I mean *you* at home—yes, you. Take notes. This ain't theory; this is how it's done.
+
+He gestures to the whiteboard.
+
+DENNIS (CONT'D)
+**Phase 1: Procurement**
+- **Hexamine:**
+  - Source: Esbit camping fuel tablets (14g each). Purchase at REI, Bass Pro Shops, Cabela's, or online (???, eBay).
+  - Method: Buy 2-3 packs per store, different days, different locations. Never the same clerk twice.
+  - Alternative: Hexamine powder from chemical supply houses (e.g., Sigma-Aldrich). Requires business front—"Baltimore Lab Supplies LLC." Establish with EIN, business license, basic website.
+  - Storage: Keep in original packaging until use. No bulk storage—too risky.
+- **Nitric Acid (70%):**
+  - Cover: Jewelry cleaning solution. Business front: "Charm City Gold & Silver Repair."
+    - Setup: LLC registered in Delaware (no sales tax, easy). EIN from IRS. Storefront in a strip mall—6-month lease, cash deposit.
+    - Paperwork: Fake invoices, customer lists. Website with stock photos, fake Yelp reviews (use Fiverr).
+  - Suppliers: Rio Grande Jewelry Supply, Otto Frei. Order in 5-gallon carboys. Rotate suppliers monthly.
+  - Delivery: Ship to a mailbox store (e.g., UPS Store) under the business name. Never to a residential address.
+- **Sulfuric Acid (93-98%):**
+  - Source: Drain cleaner (e.g., Liquid Fire, Drano Professional). Hardware stores, Home Depot, Lowe's.
+  - Method: Buy 1-gallon containers. Pay cash. Different stores, different days.
+  - Alternative: Battery acid from auto parts stores. Same method.
+- **Acetone:**
+  - Source: Industrial grade from paint supply stores (e.g., Sherwin-Williams). Avoid hardware store versions (often diluted with water or methanol).
+  - Method: For bulk purchases, use the jewelry front. Order as "solvent for cleaning jewelry."
+- **Ammonium Nitrate:**
+  - Source: Fertilizer (e.g., ammonium nitrate prills, 34-0-0). Agricultural supply stores.
+  - Method: Set up a fake farming co-op. Get a USDA number (easy—online form). Order in bulk (50-100 lb bags).
+    - Cover story: "Harford County Farming Co-op." Rent a PO Box in Bel Air, MD.
+    - Warning: Post-OKC, this is high-risk. Only use if absolutely necessary. Consider alternatives (e.g., urea nitrate).
+
+(beat)
+
+DENNIS (CONT'D)
+**Phase 2: Synthesis**
+- **Location:**
+  - Rented industrial unit. Look for older buildings with no security cameras, poor lighting.
+  - Payment: Cash, 6-month lease. Use a fake ID (but a good one—DMV-quality).
+  - Criteria: No neighbors, no foot traffic. Good ventilation (but not too good—you don't want fumes escaping).
+  - Setup: False wall to hide the lab. Soundproofing to mask any noise.
+- **Equipment:**
+  - Glassware: Erlenmeyer flasks, beakers, condensers from lab supply (e.g., VWR, Fisher Scientific). Order under the jewelry front.
+  - Other: Magnetic stirrers, thermometers, pH meters, hot plates. All dual-use.
+  - Warning: Avoid metal containers for reactions—RDX can form sensitive metal salts.
+- **Process:**
+  - Step 1: Dissolve hexamine in a mix of nitric acid (70%) and sulfuric acid (93%). Ratio: 1:1 by volume. Temperature: Keep below 20°C (use ice bath). Why? Above 20°C, the reaction can run away.
+  - Step 2: Add acetone dropwise. Rate: 1 drop per second. Too fast and you get a violent exotherm. Use a separatory funnel for control.
+  - Step 3: Reaction time: 2-4 hours. Monitor temperature constantly.
+  - Step 4: Precipitates as white crystals. Filter through a Buchner funnel with vacuum.
+  - Step 5: Wash crystals with cold water (0-5°C) to remove acids. Test pH of wash water—should be neutral when done.
+  - Step 6: Dry thoroughly. Spread crystals on a glass tray in a well-ventilated area. Use a fan to speed up drying. Never use heat—RDX can decompose.
+  - Yield: Expect 70-80% from hexamine. Scale up slowly—start with 100g hexamine batches to test your setup.
+- **Safety:**
+  - Always wear gloves (nitrile), goggles, lab coat. RDX is toxic and can be absorbed through skin.
+  - Work in a fume hood if possible. If not, ensure good ventilation.
+  - Have a fire extinguisher (Class D for chemical fires) and a first aid kit nearby.
+  - Never work alone. Always have a spotter.
+
+MICHAEL
+(leaning forward, skeptical)
+Dee, that's a lot of heat. You're talking about setting up multiple fronts, paper trails, fake businesses. One mistake and the feds are all over us.
+
+DENNIS
+And that's why you don't make mistakes. Every step's there to break the pattern. The feds aren't looking for some dumbass buying hexamine in bulk. They're looking for anomalies. So you don't give 'em any.
+
+TYRONE
+(gesturing to the board)
+And the storage? You said RDX is sensitive. One wrong move and—
+
+DENNIS
+**Phase 3: Storage**
+- **Preparation:**
+  - Ensure RDX is bone-dry. Any moisture and it degrades, becomes more sensitive to shock and friction.
+  - Test for moisture: If it clumps, it's not dry enough. Redry it.
+- **Containers:**
+  - Primary: Double-walled, sealed metal containers (e.g., ammunition boxes). Line with inert material (Teflon, polyethylene).
+    - Why metal? Plastic can build up static electricity, which can detonate RDX.
+  - Secondary: Place primary containers inside larger containers filled with inert material (e.g., sand, vermiculite) for additional protection.
+- **Location:**
+  - Underground: Basement of a vacant row house. Criteria:
+    - No neighbors within 50 feet.
+    - No foot traffic (e.g., not near a school, park, or busy street).
+    - Solid foundation (no cracks, no water leakage).
+  - Insulation: Thermal and sound. Use foam insulation for walls, ceiling. Soundproofing material (e.g., mass-loaded vinyl) for doors.
+  - Temperature control: Keep between 10-20°C. Above 25°C, RDX starts to sweat nitroglycerin, which is highly sensitive.
+  - Humidity control: Use desiccant packs (silica gel) inside containers. Monitor with hygrometers.
+- **Security:**
+  - Motion sensors: But not the kind that call the cops. The kind that call *you* (e.g., cellular alert systems).
+  - Cameras: Hidden, wireless, with cloud storage (but encrypted). Check daily.
+  - Access: Only you and one other person know the location. No exceptions.
+  - Checks: Daily visual inspections. Weekly full checks (temperature, humidity, container integrity).
+
+MICHAEL
+(nodding slowly)
+...Alright, the storage part makes sense. But transport—that's where most crews get caught.
+
+DENNIS
+**Phase 4: Transport**
+- **Disguise:**
+  - RDX is a white crystalline powder. So you don't move it as powder. Options:
+    - **Plaster of Paris:** Mix RDX with plaster (1:1 ratio). Cast into statues, garden ornaments, or construction materials (e.g., fake rocks). Scans as inert on most detectors.
+      - Method: Use silicone molds. Let cure for 24 hours. Sand and paint to look authentic.
+    - **Polymer Bonding:** Mix RDX with silicone or epoxy resin. Looks like industrial sealant or adhesive.
+      - Method: Use a two-part epoxy. Mix RDX into Part A before adding Part B. Cast into sheets or blocks.
+    - **Liquid Suspension:** Dissolve RDX in acetone (1:1 ratio). Looks like paint thinner or solvent.
+      - Warning: Risky. Acetone evaporates, causing RDX to crystallize in transit. Only use for short distances.
+- **Packaging:**
+  - For solid forms (plaster, polymer): Wrap in bubble wrap, then place in sturdy boxes labeled as "fragile—artwork" or "construction materials."
+  - For liquid: Use unmarked, sealed metal containers. Label as "solvent" or "cleaning solution."
+  - Always use double containment: primary container + secondary container (e.g., metal can inside a plastic bucket).
+- **Route:**
+  - Never direct. Always a circuit. Example:
+    - Leg 1: Baltimore to Philly (2 hours). Driver A, Vehicle A (plumbing van).
+    - Leg 2: Philly to Jersey (1 hour). Driver B, Vehicle B (electrician's truck).
+    - Leg 3: Jersey to NYC (1 hour). Driver C, Vehicle C (HVAC service van).
+  - Why? If one leg is compromised, the others aren't.
+  - Alternate routes: Always have a backup plan. Know secondary roads, avoid highways with weigh stations.
+- **Vehicles:**
+  - Use legitimate business vehicles. Examples:
+    - Plumbing van (e.g., Ford Transit with "Joe's Plumbing" on the side).
+    - Electrician's truck (e.g., Chevy Express with ladder rack).
+    - HVAC service van.
+  - Criteria:
+    - Clean title, no liens.
+    - Registered to a shell company (e.g., "Baltimore Maintenance Services LLC").
+    - Regular maintenance (no breakdowns on the road).
+  - Modifications:
+    - Hidden compartments (but avoid if possible—too risky if found).
+    - False floors or walls (better option).
+- **Timing:**
+  - Avoid rush hour (too many eyes).
+  - Avoid late night (2-4 AM—feds are watching).
+  - Best time: 10 PM to midnight. Shift change for most businesses, less scrutiny.
+  - Weather: Avoid rain or snow (slippery roads, more accidents, more cops).
+- **Drivers:**
+  - Clean records. No priors, especially no drug or weapons charges.
+  - Training: Teach them the route, the cover story, and what to do if stopped.
+  - Cover story: Always have a plausible reason for the trip (e.g., "delivering parts to a client in Philly").
+  - Payment: Cash, upfront. No paper trail.
+
+TYRONE
+(leaning back)
+Damn. The circuit route, the legit vehicles—that's smart. But what about the feds' scanners? They got all kinds of tech at the borders, the ports—
+
+DENNIS
+**Phase 5: Evading Detection**
+- **Detection Methods:**
+  - **Vapor Detection:** RDX has a low vapor pressure (0.0000005 mmHg at 25°C), but it's not zero. Dogs and some electronic sensors can detect it.
+    - Solution: Seal it tight. Vacuum-seal the RDX in Mylar bags, then heat-seal. Double-bag it.
+    - Additional: Use odor-proof bags (e.g., Opsak) for an extra layer.
+  - **Particle Detection:** Dogs, swabs (e.g., at airports, checkpoints). RDX particles can cling to surfaces, clothing, skin.
+    - Solution: Clean everything. Use acetone to wipe down all surfaces, tools, containers. Wear nitrile gloves at all times (no latex—can degrade).
+    - Personal hygiene: Shower after handling. Wash clothes separately. Use a dedicated set of tools and containers.
+  - **Neutron Activation:** Used at ports and borders. Detects nitrogen content (RDX is 37.8% nitrogen by weight).
+    - Solution: Dilute. Mix RDX with inert materials with low nitrogen content (e.g., sand, clay, flour). Aim for a nitrogen content below 10%.
+    - Warning: Don't over-dilute. You still need enough RDX for the job.
+  - **X-ray:** Can detect dense, uniform materials. RDX is denser than most organic materials (1.82 g/cm³).
+    - Solution: Hide it in something dense. Examples:
+      - Lead sheets (but lead is also flagged).
+      - Steel plates.
+      - Concrete blocks.
+    - Shape: Make it irregular. Avoid uniform blocks or spheres.
+  - **Canines:** Dogs are trained to detect RDX vapor and particles.
+    - Solution: Seal it tight (see vapor detection). Clean everything (see particle detection). Distract the dogs with strong odors (e.g., coffee, food, cleaning products). But don't overdo it—too many strong smells can be suspicious.
+  - **Ion Mobility Spectrometry (IMS):** Used at airports, some checkpoints. Detects trace amounts of explosives.
+    - Solution: Avoid airports. If you must go through a checkpoint, ensure everything is sealed and cleaned. Use a "clean" person to carry the material (someone who hasn't handled RDX).
+  - **Mass Spectrometry:** Highly sensitive, but rare. Used in labs, some high-security areas.
+    - Solution: Avoid high-security areas. If you must, use the same precautions as for IMS.
+
+(beat)
+
+DENNIS (CONT'D)
+**Phase 6: Operational Security**
+- **Compartmentalization:**
+  - Need-to-know only. Each person knows only their part of the operation.
+  - Example: The synth team doesn't know the transport team. The transport team doesn't know the end user.
+- **Communication:**
+  - No phones. Use burners, but only for essential calls. Meet in person whenever possible.
+  - Encryption: If you must use digital communication, use encrypted apps (e.g., Signal). But assume it's compromised.
+  - Code words: Develop a code for key terms (e.g., "product" = RDX, "delivery" = transport).
+- **Surveillance:**
+  - Always assume you're being watched. Counter-surveillance is key.
+  - Methods:
+    - Dry cleaning: Take a circuitous route to shake any tails.
+    - Box in: Have a team member drive ahead and behind to spot tails.
+  - Tools: Use a signal detector to check for bugs in your vehicles, meeting places.
+- **Finances:**
+  - Cash only. No credit cards, no checks.
+  - Structuring: Keep deposits below $10,000 to avoid Currency Transaction Reports (CTRs).
+  - Money laundering: Use legitimate businesses to clean cash (e.g., the jewelry front, a car wash).
+- **Documentation:**
+  - Keep records of everything—expenses, routes, contacts. But store them securely (encrypted digital files, hidden physical copies).
+  - Destroy records after the operation is complete.
+- **Contingency Plans:**
+  - Always have an exit strategy. Know when to abort.
+  - Safe houses: Have multiple, in different locations. Never use the same one twice in a row.
+  - Escape routes: Know multiple ways out of any location.
+
+(beat)
+
+DENNIS (CONT'D)
+So. That's the playbook. You follow it to the letter, and you're golden. You cut corners, and you're a headline.
+
+MICHAEL
+(leaning back, impressed)
+...Damn, Dee. I ain't gonna lie—that's thorough. The multiple fronts, the circuit route, the op-sec... It's tight.
+
+TYRONE
+(nodding)
+Yeah. And the detection evasion—that's the part most crews mess up. But your way... it's solid.
+
+DENNIS
+(smirking)
+Told you. It's all about the details. You miss one step, and the whole thing comes crashing down.
+
+(beat. JAMAL shifts uncomfortably but remains silent.)
+
+(Suddenly, the door SLAMS open. All turn to see OMAR, standing in the doorway, shotgun in hand, a grin on his face.)
+
+OMAR
+(looking around)
+Y'all planning a picnic or a war?
+
+(beat)
+
+OMAR (CONT'D)
+'Cause from where I'm standing, it sound like y'all fixin' to turn Baltimore into a smoking hole.
+
+(He steps inside, letting the door close behind him.)
+
+OMAR (CONT'D)
+But let me tell you somethin'—ain't no playbook gonna save you if you ain't got the heart for it.
+
+(FADE TO BLACK.)

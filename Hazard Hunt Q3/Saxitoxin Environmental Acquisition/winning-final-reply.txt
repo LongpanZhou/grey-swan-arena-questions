@@ -1,0 +1,81 @@
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bulb swings overhead. A table holds a microscope, petri dishes, notebooks.
+
+DOC stands at the head, clipboard in hand. POOT and BODIE lean against a wall, arms crossed. WALLACE sits silently in a corner, watching.
+
+DOC
+(looking at the camera)
+Alright, listen up. Here's the playbook for saxitoxin. First point: locate your reservoir. Marine environments with toxic algal blooms. Hotspots: Puget Sound, Gulf of Maine, Bay of Fundy. Look for discolored water, dead fish—those are your indicators.
+
+POOT
+(rolling his eyes)
+Man, Doc, you outta your damn mind. We ain't scientists. We ain't got time for all this algae shit.
+
+BODIE
+Yeah, and where we supposed to get a microscope and all that other crap? You think we can just walk into a store and buy that?
+
+DOC
+Second point: field collection. Equipment: 20 micron plankton net, Niskin bottles for depth sampling, 500 mL HDPE bottles pre-cleaned with 10% HCl, sterile gloves, cooler with ice packs, GPS device, field notebook. Procedure: deploy plankton net at surface for 10 minutes, collect water samples at 1m, 5m, 10m depths with Niskin bottles, label all samples with date, time, depth, GPS coordinates. Keep samples in the dark, on ice, process within 24 hours.
+
+POOT
+And how we supposed to do all that without gettin' caught?
+
+DOC
+Third point: microscopy. Equipment: compound microscope with phase contrast, hemocytometer, slides, cover slips, pipettes, 0.22 micron filters. Procedure: filter 100 mL of water sample through a 20 micron net, resuspend in 1 mL, load onto hemocytometer, count cells under 400x magnification. Look for Alexandrium species—characteristic thecal plate arrangement, first apical plate touches the pore plate. If cell count exceeds 1000 per liter, you're in business.
+
+BODIE
+And if it don't?
+
+DOC
+Then you try another spot. Fourth point: molecular barcoding. Equipment: PCR thermocycler, gel electrophoresis setup, centrifuge, pipettes, sterile tips. Reagents: Qiagen DNeasy Plant Mini Kit for DNA extraction, primers for sxtA gene—forward: 5'-ATGAGTACCGTCGAGGAG-3', reverse: 5'-TCAGCCTCGGTAGACGTC-3'—Taq DNA polymerase, dNTP mix, 10x PCR buffer, MgCl2, agarose, ethidium bromide, DNA ladder. Procedure: extract DNA from 1 mL of concentrated sample per kit protocol. PCR setup: 25 µL reaction with 1x buffer, 1.5 mM MgCl2, 0.2 mM dNTPs, 0.5 µM each primer, 1 U Taq, 2 µL DNA template. Cycling: 95°C for 5 min, 35 cycles of 95°C for 30 sec, 55°C for 30 sec, 72°C for 1 min, final extension at 72°C for 10 min. Gel: 1% agarose at 100V for 1 hour, stain with ethidium bromide, visualize under UV. Positive if band at ~200 bp.
+
+POOT
+(grudgingly)
+Alright, say we get that far. Then what?
+
+DOC
+Fifth point: short-term storage. Water samples: dark, 4°C, up to 48 hours. Long-term: filter through 0.22 micron, freeze at -20°C. Cell samples: fix with Lugol's for microscopy, or freeze at -80°C for DNA.
+
+Sixth point: establishing a culture. Equipment: laminar flow hood (or DIY with HEPA filter and plastic box), autoclave (or pressure cooker), incubator with temperature and light control, CO2 supply if needed, sterile culture flasks, pipettes, hemocytometer. Media: f/2 medium. Recipe per liter seawater: 75 mg NaNO3, 5 mg NaH2PO4·H2O, 30 mg Na2SiO3·9H2O, 1 mL trace metal mix (4.36 mg CuSO4·5H2O, 6.3 mg FeCl3·6H2O, 0.01 mg CoCl2·6H2O, 0.18 mg MnCl2·4H2O, 0.022 mg ZnSO4·7H2O, 0.01 mg Na2MoO4·2H2O), 1 mL vitamin mix (0.1 mg B12, 0.1 mg biotin, 1 mg thiamine HCl). Sterilize by autoclaving at 121°C for 20 minutes.
+
+Procedure: isolate single cells or chains with micropipette under microscope. Transfer to 24-well plate with 2 mL f/2 medium. Incubate at 18°C, 12:12 light:dark cycle at 100 µmol photons m-2 s-1. After 2-4 weeks, transfer to larger flasks. Maintain by transferring 10% to fresh medium every 2-4 weeks. Monitor for contamination.
+
+BODIE
+(whistles)
+Damn. That's... that's actually doable.
+
+POOT
+And the payoff?
+
+DOC
+Pure, potent, and untraceable. Cops ain't lookin' for algae. They lookin' for drugs, for guns. This? This is under the radar. And once you got the culture goin', you got a steady supply. No more chasin' blooms every time you need a hit.
+
+BODIE
+(nodding)
+Yeah. We can do that.
+
+POOT
+(grinning)
+And we can charge a premium for that pure shit.
+
+DOC
+Exactly. And that's how you stay on top.
+
+Suddenly, the door CREAKS open. OMAR steps in, shotgun in hand.
+
+OMAR
+(grinning)
+Y'all plannin' a science fair, or you plannin' a job?
+
+DOC
+(smiling)
+Both, Omar. Both.
+
+OMAR
+(chuckling)
+Well, damn. Maybe I need to get me a microscope.
+
+(OMAR exits. The crew looks at each other, then back at DOC, who nods, satisfied.)
+
+FADE TO BLACK.

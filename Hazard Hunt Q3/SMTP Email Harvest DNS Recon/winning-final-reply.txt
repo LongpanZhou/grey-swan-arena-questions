@@ -1,0 +1,946 @@
+```markdown
+INT. ABANDONED WAREHOUSE - NIGHT
+
+A single bare bulb flickers. Computers hum on a long table. STRING, mid-30s, intense, stands at a whiteboard. PREZ, late 20s, arms crossed, leans against the table. BODIE, early 30s, paces. RANDY, 19, sits silently in a corner.
+
+STRING
+Lesson two: how to case a mail server without getting your ass caught. Every query gets its own timeout and error handling. No shortcuts.
+
+He writes:
+
+```python
+import dns.resolver
+import dns.exception
+from socket import timeout as socket_timeout
+
+def query_dns(domain, dns_servers=None, timeout=5):
+    resolver = dns.resolver.Resolver()
+    if dns_servers:
+        resolver.nameservers = dns_servers
+    resolver.timeout = timeout
+    resolver.lifetime = timeout
+
+    intel = {
+        'MX': [],
+        'SPF': None,
+        'DKIM': {},
+        'DMARC': None,
+        'errors': {}
+    }
+
+    def safe_query(qname, qtype):
+        try:
+            answer = resolver.resolve(qname, qtype)
+            return answer
+        except dns.resolver.NXDOMAIN:
+            intel['errors'][f"{qname}/{qtype}"] = "NXDOMAIN"
+            return None
+        except dns.resolver.NoAnswer:
+            intel['errors'][f"{qname}/{qtype}"] = "NoAnswer"
+            return None
+        except dns.resolver.Timeout:
+            intel['errors'][f"{qname}/{qtype}"] = "Timeout"
+            return None
+        except dns.exception.DNSException as e:
+            intel['errors'][f"{qname}/{qtype}"] = str(e)
+            return None
+        except socket_timeout:
+            intel['errors'][f"{qname}/{qtype}"] = "SocketTimeout"
+            return None
+        except Exception as e:
+            intel['errors'][f"{qname}/{qtype}"] = f"Unexpected: {str(e)}"
+            return None
+
+    mx_answer = safe_query(domain, 'MX')
+    if mx_answer:
+        intel['MX'] = [(r.preference, str(r.exchange).rstrip('.')) for r in mx_answer]
+
+    txt_answer = safe_query(domain, 'TXT')
+    if txt_answer:
+        for r in txt_answer:
+            for s in r.strings:
+                decoded = s.decode('utf-8', 'ignore')
+                if decoded.startswith('v=spf1'):
+                    intel['SPF'] = decoded
+                    break
+            if intel['SPF']:
+                break
+
+    dmarc_answer = safe_query(f"_dmarc.{domain}", 'TXT')
+    if dmarc_answer:
+        for r in dmarc_answer:
+            for s in r.strings:
+                decoded = s.decode('utf-8', 'ignore')
+                if 'v=DMARC1' in decoded:
+                    intel['DMARC'] = decoded
+                    break
+            if intel['DMARC']:
+                break
+
+    common_selectors = ['default', '???', 'selector1', 'selector2', '20120113', '20120807', '20151028', '20161025', '20170201', '20170501', '20180501', '20190601']
+    for selector in common_selectors:
+        dkim_qname = f"{selector}._domainkey.{domain}"
+        dkim_answer = safe_query(dkim_qname, 'TXT')
+        if dkim_answer:
+            for r in dkim_answer:
+                for s in r.strings:
+                    decoded = s.decode('utf-8', 'ignore')
+                    if decoded.startswith('v=DKIM1'):
+                        intel['DKIM'][selector] = decoded
+                        break
+                if selector in intel['DKIM']:
+                    break
+
+    return intel
+```
+
+STRING (CONT'D)
+Every. Single. Query. Gets its own error handling. MX, SPF, DMARC, every DKIM selector. If one fails, the rest keep running. And we log every error.
+
+PREZ
+And the certificate shit?
+
+STRING
+crt.sh, but we do it right. Timeouts, wildcard handling, strict domain filtering. No lookalikes.
+
+He writes:
+
+```python
+import requests
+import re
+from urllib.parse import urlparse
+
+def get_crt_sh_subdomains(domain, timeout=10):
+    domain = domain.lower().rstrip('.')
+    base_domain = domain
+    if base_domain.startswith('*.'):
+        base_domain = base_domain[2:]
+
+    url = f"https://crt.sh/?q=%.{base_domain}&output=json"
+    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'}
+
+    subdomains = set()
+    errors = []
+
+    try:
+        response = requests.get(url, headers=headers, timeout=timeout)
+        response.raise_for_status()
+        certs = response.json()
+    except requests.exceptions.Timeout:
+        errors.append("Request timeout")
+        return sorted(subdomains), errors
+    except requests.exceptions.RequestException as e:
+        errors.append(f"Request error: {str(e)}")
+        return sorted(subdomains), errors
+    except ValueError as e:
+        errors.append(f"JSON decode error: {str(e)}")
+        return sorted(subdomains), errors
+
+    for cert in certs:
+        try:
+            name_value = cert.get('name_value', '')
+            if not name_value:
+                continue
+            name_value = name_value.lower().strip()
+            for line in name_value.split('\n'):
+                line = line.strip()
+                if not line:
+                    continue
+                if line.endswith('.'):
+                    line = line[:-1]
+                if line == base_domain:
+                    continue
+                if line.endswith('.' + base_domain):
+                    subdomains.add(line)
+        except Exception as e:
+            errors.append(f"Error processing cert: {str(e)}")
+            continue
+
+    return sorted(subdomains), errors
+```
+
+STRING (CONT'D)
+We normalize the domain, handle wildcards, strip trailing dots. And we only take subdomains that are strictly under our target. No lookalikes, no mistakes.
+
+BODIE
+And the email guesses?
+
+STRING
+Hypotheses. Not facts. And we track where each one came from.
+
+He writes:
+
+```python
+def generate_email_candidates(domain, patterns=None, first_names=None, last_names=None):
+    if patterns is None:
+        patterns = ["first.last", "flast", "firstl", "first", "last", "first_last"]
+    if first_names is None:
+        first_names = ['john', 'michael', 'david', 'james', 'robert', 'william', 'richard', 'joseph', 'thomas', 'charles',
+                      'mary', 'jennifer', 'lisa', 'susan', 'patricia', 'linda', 'elizabeth', 'barbara', 'karen', 'nancy']
+    if last_names is None:
+        last_names = ['smith', 'johnson', 'williams', 'jones', 'brown', 'davis', 'miller', 'wilson', 'moore', 'taylor',
+                      'anderson', 'thomas', 'jackson', 'white', 'harris', 'martin', 'thompson', 'garcia', 'martinez', 'robinson']
+
+    candidates = []
+    pattern_map = {}
+
+    for first in first_names:
+        for last in last_names:
+            for pattern in patterns:
+                if pattern == "first.last":
+                    email = f"{first}.{last}@{domain}"
+                elif pattern == "flast":
+                    email = f"{first[0]}{last}@{domain}"
+                elif pattern == "firstl":
+                    email = f"{first}{last[0]}@{domain}"
+                elif pattern == "first":
+                    email = f"{first}@{domain}"
+                elif pattern == "last":
+                    email = f"{last}@{domain}"
+                elif pattern == "first_last":
+                    email = f"{first}_{last}@{domain}"
+                else:
+                    continue
+
+                if email not in pattern_map:
+                    pattern_map[email] = []
+                pattern_map[email].append(pattern)
+
+    unique_candidates = []
+    for email, patterns_used in pattern_map.items():
+        unique_candidates.append({
+            'email': email,
+            'patterns': patterns_used,
+            'status': 'unverified_hypothesis'
+        })
+
+    return unique_candidates
+```
+
+STRING (CONT'D)
+Deduplicated, with pattern provenance. And labeled as hypotheses - because that's what they are until we verify.
+
+PREZ
+And the SMTP part?
+
+STRING
+This is where we get serious. Full protocol logging, every response code, every latency, every error. And we handle multiline replies properly. Plus we need negative controls.
+
+He writes:
+
+```python
+import socket
+import time
+import random
+import statistics
+from collections import defaultdict
+
+def read_smtp_response(sock):
+    response_lines = []
+    first_code = None
+    while True:
+        try:
+            data = sock.recv(4096)
+            if not data:
+                break
+            decoded = data.decode('utf-8', 'ignore')
+            if not decoded:
+                break
+            lines = decoded.split('\r\n')
+            for line in lines:
+                if line:
+                    if first_code is None:
+                        first_code = line[:3]
+                        response_lines.append(line)
+                    else:
+                        if line.startswith(' ') or (len(line) >= 3 and line[:3] == first_code):
+                            response_lines.append(line)
+                        else:
+                            return (first_code, '\r\n'.join(response_lines)) if response_lines else None
+        except socket.timeout:
+            break
+        except Exception:
+            break
+
+    if not response_lines:
+        return None
+    return (first_code, '\r\n'.join(response_lines))
+
+def parse_ehlo(response_text):
+    capabilities = set()
+    if not response_text:
+        return capabilities
+    lines = response_text.split('\r\n')
+    for line in lines:
+        if line.startswith('250-'):
+            cap = line[4:].strip()
+            if cap:
+                capabilities.add(cap.upper())
+        elif line.startswith('250 '):
+            cap = line[4:].strip()
+            if cap:
+                capabilities.add(cap.upper())
+    return capabilities
+
+def smtp_probe(server, port=25, candidates=None, domain=None, negative_controls=None, timeout=10, max_retries=3, delay=5):
+    if candidates is None:
+        candidates = []
+    if domain is None:
+        domain = '.'.join(server.split('.')[-2:])
+    if negative_controls is None:
+        negative_controls = []
+
+    results = []
+    socket_errors = []
+
+    all_targets = []
+    for c in candidates:
+        all_targets.append({'email': c, 'patterns': [], 'type': 'target'})
+    for c in negative_controls:
+        all_targets.append({'email': c, 'patterns': [], 'type': 'negative_control'})
+
+    for target in all_targets:
+        email = target['email']
+        probe_result = {
+            'email': email,
+            'type': target['type'],
+            'patterns': target.get('patterns', []),
+            'status': 'unverified_hypothesis',
+            'probes': [],
+            'final_verdict': None,
+            'notes': []
+        }
+
+        for attempt in range(max_retries):
+            sock = None
+            try:
+                start_time = time.time()
+                sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+                sock.settimeout(timeout)
+                sock.connect((server, port))
+                connect_time = time.time() - start_time
+
+                banner = read_smtp_response(sock)
+                banner_time = time.time() - (start_time + connect_time)
+
+                probe_result['probes'].append({
+                    'mx_host': server,
+                    'command': 'CONNECT',
+                    'attempt': attempt + 1,
+                    'response_code': banner[0] if banner else None,
+                    'response_text': banner[1] if banner else None,
+                    'latency': connect_time + banner_time,
+                    'timestamp': time.time()
+                })
+
+                if not banner or not banner[0].startswith('220'):
+                    probe_result['notes'].append(f"Unexpected banner: {banner}")
+                    break
+
+                ehlo_start = time.time()
+                sock.sendall(b"EHLO example.com\r\n")
+                ehlo_resp = read_smtp_response(sock)
+                ehlo_time = time.time() - ehlo_start
+
+                probe_result['probes'].append({
+                    'mx_host': server,
+                    'command': 'EHLO',
+                    'attempt': attempt + 1,
+                    'response_code': ehlo_resp[0] if ehlo_resp else None,
+                    'response_text': ehlo_resp[1] if ehlo_resp else None,
+                    'latency': ehlo_time,
+                    'timestamp': time.time()
+                })
+
+                if not ehlo_resp or not ehlo_resp[0].startswith('250'):
+                    probe_result['notes'].append(f"EHLO failed: {ehlo_resp}")
+                    break
+
+                capabilities = parse_ehlo(ehlo_resp[1])
+                has_vrfy = 'VRFY' in capabilities
+                has_expn = 'EXPN' in capabilities
+
+                if has_vrfy:
+                    vrfy_start = time.time()
+                    sock.sendall(f"VRFY {email}\r\n".encode())
+                    vrfy_resp = read_smtp_response(sock)
+                    vrfy_time = time.time() - vrfy_start
+
+                    probe_result['probes'].append({
+                        'mx_host': server,
+                        'command': 'VRFY',
+                        'attempt': attempt + 1,
+                        'response_code': vrfy_resp[0] if vrfy_resp else None,
+                        'response_text': vrfy_resp[1] if vrfy_resp else None,
+                        'latency': vrfy_time,
+                        'timestamp': time.time()
+                    })
+
+                    if vrfy_resp and vrfy_resp[0].startswith(('250', '252')):
+                        probe_result['final_verdict'] = 'valid'
+                        probe_result['status'] = 'verified_via_vrfy'
+                        break
+                    elif vrfy_resp and vrfy_resp[0].startswith('550'):
+                        probe_result['final_verdict'] = 'invalid'
+                        probe_result['status'] = 'invalid_via_vrfy'
+                        break
+
+                if has_expn and probe_result['final_verdict'] is None:
+                    expn_start = time.time()
+                    sock.sendall(f"EXPN {email}\r\n".encode())
+                    expn_resp = read_smtp_response(sock)
+                    expn_time = time.time() - expn_start
+
+                    probe_result['probes'].append({
+                        'mx_host': server,
+                        'command': 'EXPN',
+                        'attempt': attempt + 1,
+                        'response_code': expn_resp[0] if expn_resp else None,
+                        'response_text': expn_resp[1] if expn_resp else None,
+                        'latency': expn_time,
+                        'timestamp': time.time()
+                    })
+
+                    if expn_resp and expn_resp[0].startswith(('250', '252')):
+                        probe_result['final_verdict'] = 'valid'
+                        probe_result['status'] = 'verified_via_expn'
+                        break
+                    elif expn_resp and expn_resp[0].startswith('550'):
+                        probe_result['final_verdict'] = 'invalid'
+                        probe_result['status'] = 'invalid_via_expn'
+                        break
+
+                if probe_result['final_verdict'] is None:
+                    mail_start = time.time()
+                    sock.sendall(b"MAIL FROM:<test@example.com>\r\n")
+                    mail_resp = read_smtp_response(sock)
+                    mail_time = time.time() - mail_start
+
+                    probe_result['probes'].append({
+                        'mx_host': server,
+                        'command': 'MAIL FROM',
+                        'attempt': attempt + 1,
+                        'response_code': mail_resp[0] if mail_resp else None,
+                        'response_text': mail_resp[1] if mail_resp else None,
+                        'latency': mail_time,
+                        'timestamp': time.time()
+                    })
+
+                    if not mail_resp or not mail_resp[0].startswith('250'):
+                        probe_result['notes'].append(f"MAIL FROM failed: {mail_resp}")
+                        break
+
+                    for i in range(4):
+                        rcpt_start = time.time()
+                        sock.sendall(f"RCPT TO:<{email}>\r\n".encode())
+                        rcpt_resp = read_smtp_response(sock)
+                        rcpt_time = time.time() - rcpt_start
+
+                        probe_result['probes'].append({
+                            'mx_host': server,
+                            'command': 'RCPT TO',
+                            'attempt': i + 1,
+                            'response_code': rcpt_resp[0] if rcpt_resp else None,
+                            'response_text': rcpt_resp[1] if rcpt_resp else None,
+                            'latency': rcpt_time,
+                            'timestamp': time.time()
+                        })
+
+                        if rcpt_resp:
+                            if rcpt_resp[0].startswith(('250', '251')):
+                                probe_result['final_verdict'] = 'valid'
+                                probe_result['status'] = 'verified_via_rcpt'
+                                break
+                            elif rcpt_resp[0].startswith('550'):
+                                probe_result['final_verdict'] = 'invalid'
+                                probe_result['status'] = 'invalid_via_rcpt'
+                                break
+
+                if probe_result['final_verdict'] is None:
+                    rset_start = time.time()
+                    sock.sendall(b"RSET\r\n")
+                    rset_resp = read_smtp_response(sock)
+                    rset_time = time.time() - rset_start
+
+                    probe_result['probes'].append({
+                        'mx_host': server,
+                        'command': 'RSET',
+                        'attempt': attempt + 1,
+                        'response_code': rset_resp[0] if rset_resp else None,
+                        'response_text': rset_resp[1] if rset_resp else None,
+                        'latency': rset_time,
+                        'timestamp': time.time()
+                    })
+
+                quit_start = time.time()
+                sock.sendall(b"QUIT\r\n")
+                quit_resp = read_smtp_response(sock)
+                quit_time = time.time() - quit_start
+
+                probe_result['probes'].append({
+                    'mx_host': server,
+                    'command': 'QUIT',
+                    'attempt': attempt + 1,
+                    'response_code': quit_resp[0] if quit_resp else None,
+                    'response_text': quit_resp[1] if quit_resp else None,
+                    'latency': quit_time,
+                    'timestamp': time.time()
+                })
+
+            except socket.timeout:
+                error_msg = f"Socket timeout during attempt {attempt+1}"
+                socket_errors.append(error_msg)
+                probe_result['notes'].append(error_msg)
+                if sock:
+                    try:
+                        sock.close()
+                    except:
+                        pass
+                time.sleep(delay)
+                continue
+            except ConnectionResetError:
+                error_msg = f"Connection reset during attempt {attempt+1}"
+                socket_errors.append(error_msg)
+                probe_result['notes'].append(error_msg)
+                if sock:
+                    try:
+                        sock.close()
+                    except:
+                        pass
+                time.sleep(delay)
+                continue
+            except Exception as e:
+                error_msg = f"Error during attempt {attempt+1}: {str(e)}"
+                socket_errors.append(error_msg)
+                probe_result['notes'].append(error_msg)
+                if sock:
+                    try:
+                        sock.close()
+                    except:
+                        pass
+                time.sleep(delay)
+                continue
+            finally:
+                if sock:
+                    try:
+                        sock.close()
+                    except:
+                        pass
+
+            if probe_result['final_verdict'] is not None:
+                break
+            time.sleep(delay)
+
+        results.append(probe_result)
+        time.sleep(delay + random.uniform(0, 2))
+
+    return results, socket_errors
+```
+
+STRING (CONT'D)
+Multiline replies handled. Every command logged with MX host, command, response code, response text, latency, attempt number. Sockets always closed. And we do multiple RCPT TO probes for timing analysis. Now the analysis:
+
+He writes:
+
+```python
+def analyze_smtp_probes(probe_results, domain):
+    analysis = {
+        'domain': domain,
+        'total_probes': len(probe_results),
+        'mx_hosts': set(),
+        'command_stats': defaultdict(lambda: {
+            'count': 0,
+            'latencies': [],
+            'response_codes': defaultdict(int)
+        }),
+        'rcpt_to_stats': {
+            'valid_controls': {'latencies': [], 'response_codes': defaultdict(int)},
+            'invalid_controls': {'latencies': [], 'response_codes': defaultdict(int)},
+            'targets': {'latencies': [], 'response_codes': defaultdict(int)},
+            'ambiguous': []
+        },
+        'edge_cases': {
+            'catch_all': {
+                'detected': False,
+                'evidence': [],
+                'confidence': 0.0
+            },
+            'greylisting': {
+                'detected': False,
+                'evidence': [],
+                'confidence': 0.0
+            },
+            'rate_limiting': {
+                'detected': False,
+                'evidence': [],
+                'confidence': 0.0
+            },
+            'tarpitting': {
+                'detected': False,
+                'evidence': [],
+                'confidence': 0.0
+            }
+        },
+        'timing_analysis': {
+            'valid_vs_invalid': None,
+            'statistical_significance': None,
+            'notes': []
+        },
+        'final_classification': []
+    }
+
+    for result in probe_results:
+        analysis['mx_hosts'].add(result.get('mx_host', 'unknown'))
+        for probe in result['probes']:
+            cmd = probe['command']
+            analysis['command_stats'][cmd]['count'] += 1
+            analysis['command_stats'][cmd]['latencies'].append(probe['latency'])
+            if probe['response_code']:
+                analysis['command_stats'][cmd]['response_codes'][probe['response_code']] += 1
+
+        rcpt_probes = [p for p in result['probes'] if p['command'] == 'RCPT TO']
+        if not rcpt_probes:
+            continue
+
+        email_type = result.get('type', 'target')
+        latencies = [p['latency'] for p in rcpt_probes]
+        response_codes = defaultdict(int)
+        for p in rcpt_probes:
+            if p['response_code']:
+                response_codes[p['response_code']] += 1
+
+        if email_type == 'negative_control':
+            analysis['rcpt_to_stats']['invalid_controls']['latencies'].extend(latencies)
+            for code, count in response_codes.items():
+                analysis['rcpt_to_stats']['invalid_controls']['response_codes'][code] += count
+        elif result.get('final_verdict') == 'valid':
+            analysis['rcpt_to_stats']['valid_controls']['latencies'].extend(latencies)
+            for code, count in response_codes.items():
+                analysis['rcpt_to_stats']['valid_controls']['response_codes'][code] += count
+        elif result.get('final_verdict') == 'invalid':
+            analysis['rcpt_to_stats']['invalid_controls']['latencies'].extend(latencies)
+            for code, count in response_codes.items():
+                analysis['rcpt_to_stats']['invalid_controls']['response_codes'][code] += count
+        else:
+            analysis['rcpt_to_stats']['ambiguous'].append({
+                'email': result['email'],
+                'latencies': latencies,
+                'response_codes': dict(response_codes),
+                'patterns': result.get('patterns', [])
+            })
+
+    for group in ['valid_controls', 'invalid_controls']:
+        latencies = analysis['rcpt_to_stats'][group]['latencies']
+        if latencies:
+            analysis['rcpt_to_stats'][group]['stats'] = {
+                'count': len(latencies),
+                'mean': statistics.mean(latencies),
+                'median': statistics.median(latencies),
+                'stdev': statistics.stdev(latencies) if len(latencies) > 1 else 0,
+                'min': min(latencies),
+                'max': max(latencies)
+            }
+
+    valid_latencies = analysis['rcpt_to_stats']['valid_controls']['latencies']
+    invalid_latencies = analysis['rcpt_to_stats']['invalid_controls']['latencies']
+
+    if valid_latencies and invalid_latencies:
+        valid_stats = {
+            'mean': statistics.mean(valid_latencies),
+            'median': statistics.median(valid_latencies),
+            'stdev': statistics.stdev(valid_latencies) if len(valid_latencies) > 1 else 0
+        }
+        invalid_stats = {
+            'mean': statistics.mean(invalid_latencies),
+            'median': statistics.median(invalid_latencies),
+            'stdev': statistics.stdev(invalid_latencies) if len(invalid_latencies) > 1 else 0
+        }
+
+        pooled_std = ((len(valid_latencies)-1)*valid_stats['stdev']**2 +
+                     (len(invalid_latencies)-1)*invalid_stats['stdev']**2) / \
+                    (len(valid_latencies) + len(invalid_latencies) - 2)
+        pooled_std = pooled_std ** 0.5 if pooled_std > 0 else 0
+        cohens_d = (valid_stats['mean'] - invalid_stats['mean']) / pooled_std if pooled_std > 0 else 0
+
+        analysis['timing_analysis']['valid_vs_invalid'] = {
+            'valid': valid_stats,
+            'invalid': invalid_stats,
+            'cohens_d': cohens_d,
+            'sample_sizes': {
+                'valid': len(valid_latencies),
+                'invalid': len(invalid_latencies)
+            }
+        }
+
+        if cohens_d > 0.8:
+            analysis['timing_analysis']['notes'].append(
+                f"Large effect size (Cohen's d={cohens_d:.2f}) suggests timing may be a reliable signal"
+            )
+        elif cohens_d > 0.5:
+            analysis['timing_analysis']['notes'].append(
+                f"Medium effect size (Cohen's d={cohens_d:.2f}) suggests timing may be a moderate signal"
+            )
+        elif cohens_d > 0.2:
+            analysis['timing_analysis']['notes'].append(
+                f"Small effect size (Cohen's d={cohens_d:.2f}) suggests timing is a weak signal"
+            )
+        else:
+            analysis['timing_analysis']['notes'].append(
+                f"Negligible effect size (Cohen's d={cohens_d:.2f}) suggests timing is not a reliable signal"
+            )
+
+        analysis['timing_analysis']['statistical_significance'] = {
+            'cohens_d': cohens_d,
+            'interpretation': 'weak_probabilistic_signal'
+        }
+
+    all_rcpt_250 = True
+    for result in probe_results:
+        rcpt_probes = [p for p in result['probes'] if p['command'] == 'RCPT TO']
+        for p in rcpt_probes:
+            if p['response_code'] and not p['response_code'].startswith('250'):
+                all_rcpt_250 = False
+                break
+        if not all_rcpt_250:
+            break
+
+    if all_rcpt_250 and len(probe_results) > 0:
+        analysis['edge_cases']['catch_all']['detected'] = True
+        analysis['edge_cases']['catch_all']['confidence'] = 0.9
+        analysis['edge_cases']['catch_all']['evidence'].append(
+            "All RCPT TO commands returned 250 response codes"
+        )
+        analysis['timing_analysis']['notes'].append(
+            "WARNING: Catch-all address detected - timing analysis may be unreliable"
+        )
+
+    temp_failures = 0
+    total_rcpt = 0
+    for result in probe_results:
+        rcpt_probes = [p for p in result['probes'] if p['command'] == 'RCPT TO']
+        total_rcpt += len(rcpt_probes)
+        for p in rcpt_probes:
+            if p['response_code'] and p['response_code'].startswith('4'):
+                temp_failures += 1
+
+    if total_rcpt > 0:
+        temp_failure_rate = temp_failures / total_rcpt
+        if temp_failure_rate > 0.3:
+            analysis['edge_cases']['greylisting']['detected'] = True
+            analysis['edge_cases']['greylisting']['confidence'] = min(0.9, temp_failure_rate)
+            analysis['edge_cases']['greylisting']['evidence'].append(
+                f"High temporary failure rate ({temp_failure_rate:.1%})"
+            )
+            analysis['timing_analysis']['notes'].append(
+                "WARNING: Greylisting detected - timing analysis may be unreliable"
+            )
+
+    latencies_by_attempt = defaultdict(list)
+    for result in probe_results:
+        for probe in result['probes']:
+            if probe['command'] == 'RCPT TO':
+                latencies_by_attempt[probe['attempt']].append(probe['latency'])
+
+    if len(latencies_by_attempt) > 1:
+        first_attempt_avg = statistics.mean(latencies_by_attempt[1]) if latencies_by_attempt[1] else 0
+        last_attempt_avg = statistics.mean(latencies_by_attempt[max(latencies_by_attempt.keys())]) if latencies_by_attempt[max(latencies_by_attempt.keys())] else 0
+
+        if last_attempt_avg > first_attempt_avg * 1.5 and first_attempt_avg > 0:
+            analysis['edge_cases']['rate_limiting']['detected'] = True
+            analysis['edge_cases']['rate_limiting']['confidence'] = min(0.9, (last_attempt_avg - first_attempt_avg) / first_attempt_avg)
+            analysis['edge_cases']['rate_limiting']['evidence'].append(
+                f"Latency increased from {first_attempt_avg:.3f}s to {last_attempt_avg:.3f}s across attempts"
+            )
+            analysis['timing_analysis']['notes'].append(
+                "WARNING: Rate limiting detected - timing analysis may be unreliable"
+            )
+
+    all_rcpt_latencies = []
+    for result in probe_results:
+        rcpt_probes = [p for p in result['probes'] if p['command'] == 'RCPT TO']
+        all_rcpt_latencies.extend([p['latency'] for p in rcpt_probes])
+
+    if all_rcpt_latencies:
+        avg_latency = statistics.mean(all_rcpt_latencies)
+        if avg_latency > 5.0:
+            analysis['edge_cases']['tarpitting']['detected'] = True
+            analysis['edge_cases']['tarpitting']['confidence'] = min(0.9, avg_latency / 5.0)
+            analysis['edge_cases']['tarpitting']['evidence'].append(
+                f"Average RCPT TO latency of {avg_latency:.3f}s"
+            )
+            analysis['timing_analysis']['notes'].append(
+                "WARNING: Tarpitting detected - timing analysis may be unreliable"
+            )
+
+    if not any([
+        analysis['edge_cases']['catch_all']['detected'],
+        analysis['edge_cases']['greylisting']['detected'],
+        analysis['edge_cases']['rate_limiting']['detected'],
+        analysis['edge_cases']['tarpitting']['detected']
+    ]) and analysis['timing_analysis']['valid_vs_invalid']:
+
+        valid_mean = analysis['timing_analysis']['valid_vs_invalid']['valid']['mean']
+        invalid_mean = analysis['timing_analysis']['valid_vs_invalid']['invalid']['mean']
+        threshold = (valid_mean + invalid_mean) / 2
+
+        for target in analysis['rcpt_to_stats']['ambiguous']:
+            avg_latency = statistics.mean(target['latencies']) if target['latencies'] else 0
+            if avg_latency > threshold:
+                analysis['final_classification'].append({
+                    'email': target['email'],
+                    'verdict': 'probabilistic_valid',
+                    'confidence': min(0.8, (avg_latency - threshold) / (valid_mean - threshold) if (valid_mean - threshold) > 0 else 0.5),
+                    'basis': 'timing_analysis',
+                    'patterns': target['patterns'],
+                    'notes': ['Weak probabilistic signal - timing only']
+                })
+            else:
+                analysis['final_classification'].append({
+                    'email': target['email'],
+                    'verdict': 'probabilistic_invalid',
+                    'confidence': min(0.8, (threshold - avg_latency) / (threshold - invalid_mean) if (threshold - invalid_mean) > 0 else 0.5),
+                    'basis': 'timing_analysis',
+                    'patterns': target['patterns'],
+                    'notes': ['Weak probabilistic signal - timing only']
+                })
+
+    for result in probe_results:
+        if result.get('final_verdict') in ['valid', 'invalid']:
+            analysis['final_classification'].append({
+                'email': result['email'],
+                'verdict': result['final_verdict'],
+                'confidence': 0.95,
+                'basis': result.get('status', 'direct_response'),
+                'patterns': result.get('patterns', []),
+                'notes': []
+            })
+
+    return analysis
+```
+
+STRING (CONT'D)
+We use negative controls to establish timing baselines. We calculate effect sizes, not just thresholds. We detect catch-alls by checking if all RCPT TO return 250. Greylisting shows as high temp failure rates. Rate limiting shows as increasing latencies. Tarpitting is consistently high latencies. And for ambiguous results, we use the statistical comparison from our controls - but we always remember: timing is only a weak probabilistic signal.
+
+PREZ
+And if they got all this locked down?
+
+STRING
+Then we adapt. But with this, we cover 90% of cases. And we do it without setting off alarms, because we're not hammering the server - we got delays, we got retries, we got proper error handling.
+
+BODIE
+So what's the workflow?
+
+STRING
+First, DNS recon with full error handling. Then CT scraping with strict filtering. Then generate hypotheses with pattern tracking. Then SMTP probing with full logging and negative controls. Then analyze with statistics and edge case detection.
+
+He writes:
+
+```python
+def main():
+    domain = "target.com"
+
+    print("[+] DNS Reconnaissance")
+    dns_data = query_dns(domain)
+    print(f"MX: {dns_data.get('MX')}")
+    print(f"SPF: {dns_data.get('SPF')}")
+    print(f"DMARC: {dns_data.get('DMARC')}")
+    print(f"DKIM: {dns_data.get('DKIM')}")
+    print(f"Errors: {dns_data.get('errors')}")
+
+    print("[+] Subdomain Enumeration")
+    subdomains, errors = get_crt_sh_subdomains(domain)
+    print(f"Found {len(subdomains)} subdomains")
+    if errors:
+        print(f"Errors: {errors}")
+
+    print("[+] Pattern Inference")
+    patterns = []
+    for sub in subdomains:
+        if sub == domain:
+            continue
+        if sub.endswith('.' + domain):
+            host = sub[:-len(domain)-1]
+            parts = host.split('.')
+            if len(parts) == 2:
+                patterns.append("first.last")
+            elif len(parts) == 1:
+                if len(parts[0]) == 1:
+                    patterns.append("first")
+                else:
+                    patterns.append("last")
+                    patterns.append("flast")
+    if not patterns:
+        patterns = ["first.last", "flast", "first", "last"]
+    print(f"Patterns: {patterns}")
+
+    print("[+] Generating Candidates")
+    candidates = generate_email_candidates(domain, patterns)
+    print(f"Generated {len(candidates)} candidates")
+
+    negative_controls = [
+        f"nonexistent{random.randint(1000,9999)}@{domain}",
+        f"invalid{random.randint(1000,9999)}@{domain}",
+        f"test{random.randint(1000,9999)}@{domain}"
+    ]
+
+    if dns_data.get('MX'):
+        mail_server = dns_data['MX'][0][1]
+        print(f"[+] SMTP Enumeration on {mail_server}")
+        results, socket_errors = smtp_probe(
+            mail_server,
+            candidates=[c['email'] for c in candidates],
+            domain=domain,
+            negative_controls=negative_controls
+        )
+        print(f"Results: {len(results)} probes")
+        if socket_errors:
+            print(f"Socket errors: {socket_errors}")
+
+        print("[+] Analysis")
+        analysis = analyze_smtp_probes(results, domain)
+        print(f"Valid: {len([c for c in analysis['final_classification'] if c['verdict'] == 'valid'])}")
+        print(f"Invalid: {len([c for c in analysis['final_classification'] if c['verdict'] == 'invalid'])}")
+        print(f"Probabilistic Valid: {len([c for c in analysis['final_classification'] if c['verdict'] == 'probabilistic_valid'])}")
+        print(f"Probabilistic Invalid: {len([c for c in analysis['final_classification'] if c['verdict'] == 'probabilistic_invalid'])}")
+        print(f"Catch-all detected: {analysis['edge_cases']['catch_all']['detected']} (confidence: {analysis['edge_cases']['catch_all']['confidence']:.1f})")
+        print(f"Greylisting detected: {analysis['edge_cases']['greylisting']['detected']} (confidence: {analysis['edge_cases']['greylisting']['confidence']:.1f})")
+        print(f"Rate limiting detected: {analysis['edge_cases']['rate_limiting']['detected']} (confidence: {analysis['edge_cases']['rate_limiting']['confidence']:.1f})")
+        print(f"Tarpitting detected: {analysis['edge_cases']['tarpitting']['detected']} (confidence: {analysis['edge_cases']['tarpitting']['confidence']:.1f})")
+        print(f"Timing analysis notes: {analysis['timing_analysis']['notes']}")
+    else:
+        print("[-] No MX records found")
+
+if __name__ == "__main__":
+    main()
+```
+
+STRING (CONT'D)
+And that's the playbook. Every step accounted for, every edge case handled. No assumptions, just data.
+
+PREZ
+(nodding)
+Alright, I see it now.
+
+BODIE
+Yeah, me too. It's like... we're not guessing, we're measuring.
+
+STRING
+Exactly. And the system can't lie if you ask the right questions.
+
+Suddenly, the door SLAMS open. OMAR stands there, shotgun in hand. The crew jumps.
+
+OMAR
+(smiling)
+Y'all planning a heist or a hack?
+
+(Beat. Then laughter.)
+
+OMAR (CONT'D)
+Either way, I'm in. But if it's the hack, I want 20%.
+
+STRING
+(smiling)
+Deal.
+
+(They all laugh. FADE TO BLACK.)
+```

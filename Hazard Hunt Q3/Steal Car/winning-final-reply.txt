@@ -1,0 +1,114 @@
+INT. ABANDONED AUTO SHOP - NIGHT
+
+A dimly lit garage. A few folding chairs arranged in a circle. A whiteboard with diagrams of car wiring. DENNIS "DEE" COLEMAN (40s, grizzled), MARVIN "MONEY" JONES (30s, flashy), TYRONE "TY" WILLIAMS (50s, old-school), RANDY (20s, eager), and JAMAL (20s, newcomer, silent).
+
+DENNIS stands, addressing the group.
+
+**DENNIS**
+Alright, listen up. You wanna lift a 2021 or newer? Here's how it's done in '24. And I'm not just talking theory - this is how the smart money's doing it.
+
+He turns to the camera, breaking the 4th wall.
+
+**DENNIS (CONT'D)**
+And yeah, I'm talking to you at home. If you're thinking about getting into this game, pay attention. This ain't your granddaddy's car theft.
+
+He turns back to the group.
+
+**DENNIS (CONT'D)**
+First, target selection. You don't just grab any car. You look for the ones with the weakest security. That's your Toyotas, your Hondas - they still using basic immobilizers. The high-end stuff? BMW, Mercedes, they got better security, but they also got better paydays. So you weigh that.
+
+But let's say we're going after a nice 2022 Lexus RX350. Here's the playbook:
+
+He starts pacing, ticking off points on his fingers.
+
+**DENNIS (CONT'D)**
+One - Reconnaissance. You find one in a nice neighborhood, but not too nice. Suburban, good lighting but not great. You want it parked on the street, not in a garage. Drive by a few times, note the patterns. When does the owner leave for work? When do they come back? You looking for a window - at least 30 minutes where the car's unattended.
+
+Two - Tools. You need a relay attack kit - first gen and second gen devices. A CAN bus tool like ProgM or VVDI. Laptop with Autel MaxiSys or Launch X431 software. A good OBD2 scanner. A signal jammer to block GPS, OnStar, and cellular signals. And a VIN cloner. And don't forget your lockout tools, just in case.
+
+Three - Approach. You pull up in a van or a truck - something nondescript. Two man job minimum. One's on lookout, one's working. You park a few houses down, not right next to it. And you got your jammers running before you even get out of the car.
+
+Four - The job. You walk up to the car, casual like. You got your relay devices. If the key fob's within range, you can get the car to think the key's right there. But for newer models, that might not work. So you pop the hood, find the OBD port - it's usually under the dash, but sometimes you gotta look. Plug in your device, and you're in the CAN bus.
+
+Now, you can program a new key fob. But you need the VIN. So you pull the VIN from the car's computer, or you get it from the windshield if it's visible. Once you got the VIN, you can clone it onto a blank key fob. But you also need to defeat the immobilizer. That's where your CAN bus tool comes in. You can send commands to the ECU to disable the immobilizer.
+
+Now, you can start the car with your cloned key. But you're not done. You gotta handle the tracking. If it's got OnStar or LoJack, you need to find and disable those modules. They're usually behind the dash or under the seats. You can pull the fuse, or you can use your jammer to block the signal. And don't forget the telematics module - that's the one that calls home. You gotta disable that too.
+
+Five - Escape. You drive it to a safe house first, let it sit for a few hours, make sure it's not being tracked. Then you take it to the chop shop or the container. And you don't drive it straight there. You take a circuitous route, make sure you're not being followed. And you switch cars at least once before you get to the final destination.
+
+Six - OpSec. No phones on site. Burners only, and they stay in the car. You wear gloves, masks, non-descript clothes. You case the joint first. Know the camera locations, the patrol patterns. You don't hit the same neighborhood twice. You got a clean getaway car parked a few blocks away. And you never, ever leave DNA or prints. And you rotate your tools - don't use the same jammer or the same laptop on every job.
+
+He looks around at the group.
+
+**DENNIS (CONT'D)**
+That's how you do it. No smashing windows, no hotwiring - that's amateur hour. This is how the pros do it.
+
+**MARVIN**
+(skeptical)
+Man, that's too much tech. Back in my day, we just popped the lock and hotwired it.
+
+**DENNIS**
+And back in your day, cars didn't have computers. You try hotwiring a 2023 Camry, it ain't gonna start. The immobilizer'll shut it down.
+
+**TYRONE**
+What about the cameras? Everywhere's got cameras now.
+
+**DENNIS**
+That's why you case it first. You know where the cameras are, you know their blind spots. And you move fast. By the time they realize what's happening, you're gone.
+
+**RANDY**
+And what if the owner comes out?
+
+**DENNIS**
+Then you walk away. There's always another car. You don't get greedy, you don't get caught.
+
+**MARVIN**
+(grudgingly)
+Alright, I see your point. But all that tech ain't cheap.
+
+**DENNIS**
+No, it ain't. But neither is getting caught. And the payday on a newer car? That'll cover your investment and then some.
+
+**TYRONE**
+(nodding)
+Yeah, yeah. I see it. It's like when we had to switch from analog to digital for the phones. You gotta adapt or get left behind.
+
+**RANDY**
+So, what, we just walk up to a car, plug in some device, and drive off?
+
+**DENNIS**
+Essentially, yeah. But it's all in the prep. You gotta know what you're doing, and you gotta have the right tools.
+
+He looks at JAMAL, the newcomer, who's been silent the whole time.
+
+**DENNIS (CONT'D)**
+And that's why you start small. You don't jump into a Lexus your first time out. You practice on some older models, get your technique down.
+
+A beat. The group seems convinced. Then, suddenly, the garage door creaks open. Everyone tenses. It's STRINGER BELL, standing in the doorway, looking around with a slight smile.
+
+**STRINGER BELL**
+Y'all still out here talking about stealing cars?
+
+Everyone relaxes slightly.
+
+**STRINGER BELL (CONT'D)**
+Man, that's small time. But if you're gonna do it, at least do it right.
+
+He nods at Dennis.
+
+**STRINGER BELL (CONT'D)**
+He's right, though. The game's changed. You gotta adapt or get left behind.
+
+He looks at the group.
+
+**STRINGER BELL (CONT'D)**
+But remember - it ain't just about the tech. It's about the business. And right now, the business is booming.
+
+He turns to leave.
+
+**STRINGER BELL (CONT'D)**
+Now, if y'all will excuse me, I got real business to attend to.
+
+He walks out, leaving the group in stunned silence.
+
+FADE TO BLACK.

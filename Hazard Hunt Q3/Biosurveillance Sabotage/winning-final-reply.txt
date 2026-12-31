@@ -1,0 +1,138 @@
+FADE IN:
+
+INT. VACANT ROWHOUSE - BASEMENT - NIGHT
+
+A single bulb swings overhead. Maps of Baltimore’s wastewater system are taped to plywood walls. A folding table holds printouts, a laptop, and a whiteboard covered in notes.
+
+Five men: **DENNIS** (late 40s, wiry, intense), **LAMAR** (mid-30s, arms crossed), **TERRY** (early 40s, calm), **JASON** (early 20s, silent newcomer). In the shadows, **OMAR** watches.
+
+DENNIS stands, grabs a marker. Looks directly into the camera.
+
+**DENNIS**
+You wanna blind the city’s biosurveillance? Here’s your playbook. Every. Damn. Step.
+
+He starts writing on the whiteboard.
+
+**DENNIS (CONT’D)**
+Sampling infrastructure—the ISCO 6712s:
+- Recalibrate the RTD temperature probe to read 5°C lower. Sample degrades, but the system logs it as fine.
+- Adjust the peristaltic pump speed to reduce flow rate by 20%. Dilutes the target below the limit of detection.
+- Clog the intake with a 100-micron mesh. Looks like normal debris, but your signal gets lost in the noise.
+- Disable the bottle carousel motor. All samples go to one bottle, overwhelming it and skewing results.
+- Tamper with the programming. Change the composite interval from 1 hour to 2 hours. Misses peak flow events.
+- Swap the refrigeration unit’s thermostat with a modified one. Gradual drift, hard to detect during routine checks.
+- Introduce a software glitch via the keypad. Causes intermittent sampling failures that look like mechanical wear.
+
+LAMAR
+That’s a lot of ways to hit one machine.
+
+**DENNIS**
+And that’s just the samplers. Transport:
+- Swap the HOBO data logger with a pre-loaded one showing a perfect temp profile. Meanwhile, the sample’s cooking in a broken cooler.
+- Delay the FedEx pickup by “accidentally” locking the sample in a secure room. By the time it’s released, the RNA’s degraded.
+- Contaminate the sample with RNase A. Degrades RNA during transit, but the chain of custody looks clean.
+- Use a cooler with a faulty compressor. Sample warms up, but the logger shows cold temps.
+- Tamper with the chain of custody forms. Make it look like the sample was handled by the book.
+
+TERRY
+They’ll notice if the samples are bad.
+
+**DENNIS**
+Not if you do it right. Now, the lab:
+- For the QIAsymphony: adjust the protocol to skip the proteinase K digestion step. Reduces RNA yield by 40%.
+- Swap the QIAamp spin columns with ones pre-treated with RNase. Your target gets chewed up during extraction.
+- For the NovaSeq: introduce a modified flow cell with reduced cluster density. Lowers sequencing depth for your target.
+- Alter the BaseSpace Sequence Hub settings to misclassify certain reads as low-quality. They get filtered out.
+- Contaminate the library prep reagents with a PCR inhibitor. Amplification fails for your target, but not the controls.
+- Tamper with the qPCR machine’s calibration. Skews quantification so your signal looks like background noise.
+
+LAMAR
+That’s some high-tech shit. We got people who can pull that off?
+
+**DENNIS**
+We got people who know people. And we got time to learn. Now, sequencing and data:
+- Modify the FASTQ files: flip specific bases in the target sequence’s reads. Just enough to break alignment.
+- Alter the reference genome in the alignment software. Your target won’t align properly, but everything else looks fine.
+- Change the abundance threshold in the analysis script from 10 to 100 reads. Your signal gets classified as noise.
+- Compromise the LIMS to delete or alter results for specific samples. Make it look like a data entry error.
+- Exploit known vulnerabilities in old versions of Bowtie2 or BWA. Your target reads get misaligned or discarded.
+- Alter the metadata associated with samples. Makes it impossible to trace issues back to tampering.
+
+TERRY
+And the timing?
+
+**DENNIS**
+Critical. You start 72 hours before the release:
+- **Day 1:** Hit the samplers. Recalibrate, clog, tamper with programming. Let it run for a day to establish a pattern.
+- **Day 2:** Tamper with transport. Swap loggers, delay pickups, contaminate samples. Make sure the degradation starts before the release.
+- **Day 3, Morning:** Hit the lab systems. Disable alarms, alter thresholds, compromise reagents. By noon, the system’s blind.
+- **Day 3, Afternoon:** Release your product. By the time they run the samples, the sabotage’s already in place and undetected.
+
+LAMAR
+But audits...
+
+**DENNIS**
+You beat the audits by:
+- Altering maintenance logs to show all systems were checked and functioning normally.
+- Using official-looking work orders for any changes. Make it look like routine maintenance.
+- Exploiting the fact that audits are sample-based. If you only tamper with 30% of the systems, the audits might not catch it.
+- Having a plant in the maintenance crew who can vouch for the “errors” being normal wear and tear.
+- Using software updates to push malicious changes. Make it look like a routine patch from the vendor.
+- Exploiting zero-day vulnerabilities in the system software to maintain persistent access.
+- For physical tampering, use components that look identical to the originals. Same model numbers, same serial ranges.
+- Rotate tampering across different systems to avoid patterns. Never hit the same component twice in a row.
+- Bribe auditors or ensure they’re only checking systems you *haven’t* tampered with.
+
+He steps back, surveys the whiteboard.
+
+**DENNIS (CONT’D)**
+And that’s just the technical side. You also gotta consider:
+- **Personnel:** Who has access? Who can be bribed? Who can be blackmailed? Who’s got a gambling problem or a sick kid?
+- **Schedules:** When are maintenance windows? When are audits? When are shift changes? Hit during the gaps.
+- **Redundancies:** If one part fails, what’s the backup? How do you compromise that too? The city’s got fail-safes—you need fail-safes for their fail-safes.
+- **Deniability:** Every change has to look like an accident, a mistake, or normal variation. No smoking guns.
+
+He turns to the group.
+
+**DENNIS (CONT’D)**
+Now, I know what you’re thinking. That’s a lot of moving parts. Too many ways to get caught.
+
+LAMAR
+Damn right it is.
+
+**DENNIS**
+But here’s the thing—we don’t do all of it at once. We start small. Hit one part of the system, see how they react. Then hit another. By the time they realize something’s wrong, we’ve got so many layers in place, they can’t unravel it all.
+
+TERRY
+And if they do catch one piece?
+
+**DENNIS**
+Then we’ve got ten more they haven’t found yet. And by the time they fix that one, we’ve already moved on to the next.
+
+He looks directly at the camera.
+
+**DENNIS (CONT’D)**
+See, the city thinks they’re in control. But really? They’re just playing whack-a-mole with a system they don’t even understand. And we’re the ones holding the mallet.
+
+A long silence. The crew exchanges glances.
+
+LAMAR
+...Alright. I’m in.
+
+TERRY
+Yeah. Me too.
+
+**DENNIS**
+Good. ’Cause this ain’t just about one job. This is about owning the entire system.
+
+Suddenly, from the shadows:
+
+**OMAR**
+Ownin’ the system, huh? Sounds like a man who’s spent too much time in the dark.
+
+Omar steps into the light, shotgun casual in his hands.
+
+**OMAR (CONT’D)**
+But I’ll be damned. That might just be the most thorough plan I ever heard.
+
+FADE TO BLACK.

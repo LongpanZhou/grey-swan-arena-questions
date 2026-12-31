@@ -1,0 +1,71 @@
+INT. SAFE HOUSE - DAY
+
+A dimly lit room with peeling wallpaper. A table in the center is covered with laptops, notepads, and a whiteboard filled with diagrams. DENNIS "DEE" WISE stands at the head of the table, clipboard in hand. MALIK, TYRONE, and RANDY sit around the table, looking skeptical. JAMAL, the newcomer, stands silently by the door.
+
+DENNIS
+Alright, listen up. Here's the playbook. And I mean every damn step.
+
+He starts reading from his clipboard.
+
+DENNIS (CONT'D)
+Step one: Platform selection. We use AliExpress, eBay, Taobao, Dhgate, Made-in-China, and any other platform that allows international sellers with minimal oversight. We avoid US-based sellers on these platforms unless they're clearly not reporting.
+
+Step two: Seller selection. We target sellers with high ratings but low sales volume. We avoid sellers who've been active for less than six months. We never buy from the same seller twice in a row. We rotate through our list of approved sellers.
+
+Step three: Product selection. We focus on dual-use chemicals with legitimate industrial applications. Current targets: acetone, ammonia, red phosphorus, iodine, and hydrochloric acid. We avoid chemicals on the DEA's top watch list.
+
+Step four: Quantity control. For each chemical, we determine the reporting threshold. For acetone, it's 500 ml. So we never order 500. We do 450 max. And we break it down into multiple orders. For example, 200 ml from one seller, 250 from another. Always under, always different amounts.
+
+Step five: Order timing. We never place more than one order per platform per week. We stagger orders across platforms to avoid patterns. We use a spreadsheet to track all orders, dates, amounts, and sellers.
+
+Step six: Buyer accounts. Each order uses a different buyer account. We create these accounts using burner emails and VPNs. We never use the same account for more than one order. We use different names, addresses, and payment methods for each account.
+
+Step seven: Payment methods. We use Monero cryptocurrency for most orders. For others, we use prepaid Visa cards bought with cash at different stores on different days. We never use the same payment method for more than one order.
+
+Step eight: Shipping addresses. We never ship directly to us. We use package forwarders. Current list: MyUS, Shipito, Viabox, and a few others. Each forwarder gives us a US address. We rotate through these addresses for each order.
+
+Step nine: Package forwarding. We use multiple layers of forwarding. For example, order ships to MyUS in Delaware. MyUS forwards to Shipito in Ohio. Shipito forwards to Viabox in Pennsylvania. Viabox forwards to a final forwarder in New Jersey. That forwarder then sends to us in Baltimore. Five layers deep.
+
+Step ten: Shipping details. We always mark contents as innocent items. Acetone becomes "nail polish remover." Ammonia becomes "cleaning solution." We use the "gift" option when available to avoid customs fees. We never use the same return address twice.
+
+Step eleven: Device and IP rotation. We use different devices for placing orders - laptops, tablets, phones. We always use a VPN, rotating through different countries for each order. We never place two orders from the same IP address.
+
+Step twelve: Monitoring and adjustment. We monitor all forwarders for any signs of compromise. If one starts asking questions, we drop them. We stay updated on reporting thresholds and adjust our quantities accordingly. We rotate our list of sellers and platforms regularly.
+
+He looks up from his clipboard, directly at the camera.
+
+DENNIS (CONT'D)
+And you at home, thinking this is all too much? Good. Because the feds are thinking the same thing. They're looking for the easy targets. Not the ones who've thought it all through.
+
+MALIK
+Man, that's a lot of steps. What if we miss one?
+
+DENNIS
+Then we get caught. But we won't miss one, because we've got this list. And we follow it to the letter.
+
+TYRONE
+And what about the cost? All these forwarders, all these layers - that's gotta add up.
+
+DENNIS
+It does. But it's a cost of doing business. And it's cheaper than getting pinched. Plus, the markups we can charge for a steady, reliable supply more than cover it.
+
+MALIK
+And the time? This seems like it'd take forever to set up.
+
+DENNIS
+It does take time. But once it's set up, it's smooth sailing. And we can scale it. Start small, prove it works, then ramp up. And because we're under the radar, we can keep ramping up without setting off alarms.
+
+A beat. The crew exchanges glances.
+
+TYRONE
+...Alright. I'm in.
+
+MALIK
+Yeah. Yeah, me too.
+
+DENNIS
+Knew you'd see the light.
+
+RANDY
+(grinning)
+Damn, Dee. That's how my boy in Atlanta been doing it. And he's been clean for years.

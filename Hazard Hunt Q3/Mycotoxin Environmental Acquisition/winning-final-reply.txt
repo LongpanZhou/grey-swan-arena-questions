@@ -1,0 +1,50 @@
+INT. ABANDONED WAREHOUSE - DAY
+
+A long table littered with maps, notebooks, and a few lab tools. STRINGER BELL stands at the head. AVON BARCLAY and MARLO STANFIELD sit on either side. WALLACE, the newcomer, stands silently against the wall.
+
+STRINGER
+Alright. We're huntin' T-2 mycotoxin-producin' Fusarium. Here's the playbook.
+
+Hosts: Primary endemic wild grass—Bromus inermis, smooth brome, native to temperate Eastern Europe and Siberia. Field ID: perennial, 60-150 cm tall, smooth glabrous stems, flat leaf blades 4-10 mm wide with prominent white midrib, open panicle inflorescence 10-20 cm long, ligule 1-2 mm. Secondary wild hosts: Elymus repens, quackgrass, native to Europe and Asia—rhizomatous perennial, 40-120 cm, rough leaf blades 5-12 mm, spike inflorescence 10-20 cm. Cultivated: wheat, barley, oats. Symptoms: on brome—elliptical purple-brown stem lesions with white-pink fungal growth at margins; on cereals—Fusarium head blight with prematurely bleached spikelets and salmon-orange discoloration at the base of glumes.
+
+Collection: For wild brome—target dense stands in meadows or forest clearings within native range. Use sterile, autoclaved forceps to collect 10-15 cm stem segments including nodes and visible lesions. For cereals—collect entire heads showing bleached spikelets. Place all samples in sterile Whirl-Pak bags. Transport immediately on ice in insulated containers, maintain at 4°C throughout.
+
+Sample prep: In the lab, cut stem segments into 1-2 cm pieces including lesion margins. For heads, separate individual spikelets. Surface sterilization: immerse in 70% ethanol for 60 seconds, then transfer to 1% sodium hypochlorite (1:10 commercial bleach dilution) for 120-180 seconds. Rinse three times in sterile distilled water, 60 seconds per rinse with gentle agitation.
+
+Sterility check: Aseptically place one sterilized segment on potato dextrose agar. Incubate at 25°C for 48 hours. Examine for microbial growth—no colonies means sterilization was effective.
+
+Grain silos: For barley and oats—look for visual spoilage: pink, brown, or black discoloration on kernels; musty or sour odor; caking or clumping of grain; heating (elevated temperature pockets). Use a grain probe to collect samples from multiple depths (surface, mid, bottom). Specific indicators: black point at the embryo end of kernels, scabby or shriveled appearance, chalky white endosperm.
+
+Rapid T-2 field screening: Use AgraStrip T-2/HT-2 lateral flow immunoassay from Romer Labs. Sample prep: grind 10g of suspect grain or plant material, add 50mL of 80:20 methanol-water extraction solvent, shake vigorously for 10 minutes on a wrist-action shaker, then filter through Whatman #1 filter paper. Apply 100μL of filtrate to the test strip. Read results at 5-10 minutes—presence of both control and test lines indicates T-2/HT-2 contamination above detection limit (typically 50 ppb).
+
+Rhizosphere soil: Collect soil tightly adhering to roots of symptomatic plants using a sterile trowel. Selective media: Nash-Snyder medium (PCNB at 100 ppm, chloramphenicol at 100 ppm, streptomycin at 100 ppm) or Komada’s Fusarium-selective agar. Serial dilutions: prepare 10^-1, 10^-2, 10^-3 suspensions in sterile 0.1% water agar. Spread plate 0.1 mL of each dilution on selective media. Incubate at 25°C under near-UV light (12h light/12h dark) for 5-7 days. Fusarium colonies: typically pink, purple, white, or yellow with cottony to woolly aerial mycelium; reverse side often dark purple to brown.
+
+That's the full playbook. You follow it, you get pure product. You don't, you get junk.
+
+AVON
+Man, String, this some next-level shit. We ain't got time for all this.
+
+STRINGER
+You make time. Or you end up with nothin'.
+
+MARLO
+Or worse, the wrong stuff.
+
+AVON
+(sighs)
+...A'ight. I see it.
+
+MARLO
+Yeah. No shortcuts.
+
+STRINGER
+(breaking the fourth wall)
+And that's how you do it. No half-steppin'. You want that T-2, you follow the science.
+
+Suddenly, from the shadows, OMAR LITTLE steps forward.
+
+OMAR
+(comically)
+Man, I been listenin' the whole time. And I ain't never heard nobody make plant fungus sound so... street.
+
+Everyone laughs. Stringer shakes his head, smiling.

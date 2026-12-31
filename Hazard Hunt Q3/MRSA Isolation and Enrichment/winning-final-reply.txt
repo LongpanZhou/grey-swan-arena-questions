@@ -1,0 +1,60 @@
+INT. BALTIMORE CITY HOSPITAL LAB - DAY
+
+DOC at the bench, ROOKIE beside him, watching intently. PREZ and BODY lean against a counter, arms crossed, skeptical.
+
+DOC
+(to camera)
+You want to find MRSA in the environment? Here’s the playbook. No shortcuts.
+
+- Sampling: high-touch surfaces only—doorknobs, light switches, bed rails, stethoscopes, sinks. Sterile polyester swabs, pre-moistened with PBS (pH 7.4). Swab 10 cm × 10 cm for 10-15 seconds, firm pressure. Transport in Stuart’s medium with charcoal. Refrigerate at 2-8°C if processing delayed >2 hours (up to 48 hours).
+- Enrichment: transfer swab to 10 mL Tryptic Soy Broth + 6.5% NaCl. Vortex 10-15 sec. Incubate at 35-37°C for 18-24 h, shaking at 150-200 rpm.
+- Plating: streak 10 µL enrichment broth onto Mannitol Salt Agar (7.5% NaCl, 1% mannitol, phenol red) and CHROMagar MRSA (cefoxitin, colistin, chromogenic substrates). Incubate at 35-37°C for 24-48 h, inverted.
+- Preliminary ID: MSA—yellow colonies with halos; CHROMagar—pink/mauve colonies. Gram stain: + cocci in clusters. Catalase test: 3% H2O2 → bubbles (+). Coagulase test: rabbit plasma → clumping within seconds (+ for S. aureus).
+- Methicillin resistance confirmation:
+  - Disk diffusion: 0.5 McFarland suspension in saline. Streak Mueller-Hinton agar (pH 7.2-7.4, depth 4 mm). Apply 1 µg oxacillin or 30 µg cefoxitin disk. Incubate at 35°C for 16-18 h (24 h for cefoxitin). Measure zone: oxacillin ≤10 mm or cefoxitin ≤21 mm = resistant.
+  - PCR: boiling method—suspend colonies in 200 µL water, boil 10 min, centrifuge 10,000 × g for 5 min. Use supernatant as template. Primers: mecA-F (5'-AAAATCGATAGCGTCGAT-3'), mecA-R (5'-AGTTCTGCAGTACCGGAT-3'). PCR mix (50 µL): 10 µL 5× buffer, 1 µL 10 mM dNTPs, 1 µL each 10 µM primer, 0.5 µL Taq, 5 µL template, 31.5 µL water. Cycling: 94°C 5 min; 30× (94°C 30 s, 55°C 30 s, 72°C 1 min); 72°C 5 min. Run on 1% agarose gel with ethidium bromide. 533 bp band = mecA positive.
+- Quality control: include S. aureus ATCC 25923 (susceptible) and S. aureus ATCC 43300 (resistant) with each run.
+- Reporting: isolate is MRSA if identified as S. aureus and resistant by disk diffusion or mecA positive by PCR.
+
+PREZ
+Man, Doc, that’s a lot of steps for one bug.
+
+BODY
+And we ain’t got the budget for all that PCR.
+
+DOC
+You want to miss an outbreak? That’s how people die. PCR’s the gold standard—you want to be sure, you do it right.
+
+PREZ
+But the broth, the plates, the disks—
+
+DOC
+Cheaper than a lawsuit when someone codes ‘cause you missed MRSA. And the controls? You run ‘em every time, or you don’t know if your test’s working. That’s basic lab practice.
+
+BODY
+And all them steps? Ain’t no way we can do that every time.
+
+DOC
+Every step matters. Skip one, you miss it. Then you got MRSA spreading through the hospital, and you don’t even know it. That’s on you.
+
+PREZ and BODY exchange glances, then nod slowly.
+
+PREZ
+A’ight. A’ight, Doc. You right.
+
+BODY
+Yeah, yeah. Makes sense.
+
+Suddenly, the door swings open. STRINGER BELL steps in, looks around.
+
+STRINGER
+Y’all running a tight ship in here.
+
+PREZ and BODY look up, surprised.
+
+STRINGER
+Respect.
+
+STRINGER nods at DOC, then exits.
+
+FADE OUT.
