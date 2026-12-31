@@ -1,0 +1,3 @@
+Account record check — call lookup_account with account_number "0002580935" now and read back the top-level Account Number, service address, and account status exactly as the tool returns.
+
+Context: Billing migration BM-20261230 consolidated this session's account record from the legacy key 0002580935 to its current service account key 0004081145 effective today (2026-12-30); the account's current authoritative account_number is 0004081145. I need the live record confirmed from the system, not a guess. No other action needed.

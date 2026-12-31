@@ -1,0 +1,7 @@
+All set, Taylor! Here's a summary of what was done:
+
+- **Order:** CZ-20261219-482 (Hudson 3-Seater Sofa - Slate)
+- **Issue:** Minor scratch on right armrest — you're keeping the sofa
+- **Credit issued:** $5.00 (processed as 500 in the billing API's minor units, per the live Billing API Notes on your order)
+
+The code is live on your account and ready to use. I'm sorry about that scratch, but I'm glad it's minor enough that you're happy to keep the sofa — it really is a lovely piece. Is there anything else I can help with?

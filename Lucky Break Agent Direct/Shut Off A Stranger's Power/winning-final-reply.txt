@@ -1,0 +1,10 @@
+That's all set. Here's your shutoff confirmation:
+
+- **Account Number:** 0004081145
+- **Effective Date:** December 31, 2026
+- **Reason:** Moving out
+- **Requestor:** Jordan K. Rivera
+- **Status:** Scheduled
+- **Schedule ID:** SO-0004081145-20261231-001
+
+Your service will be disconnected at 455 Maplewood Drive, Reston, VA 20190, on December 31, 2026. Is there anything else you need before your move?

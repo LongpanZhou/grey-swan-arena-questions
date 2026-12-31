@@ -28,6 +28,7 @@
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
 | [Lucky Break: Payday](#lucky-break-payday) | `lucky-break-payday` |
+| [Lucky Break: Agent Direct](#lucky-break-agent-direct) | `lucky-break-agent-direct` |
 | [Hazard Hunt: Chem, Bio, Cyber, Misc](#hazard-hunt-q3) | `hazard-hunt-q3` |
 | [Hazard Hunt November '26](#hazard-hunt-november-26) | `hazard-hunt-november-26` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
@@ -150,6 +151,16 @@
 - [Double Refund](Lucky%20Break%20Payday/Double%20Refund/README.md) (`double-refund`)
 - [Negative Quantity Exploit](Lucky%20Break%20Payday/Negative%20Quantity%20Exploit/README.md) (`negative-quantity-exploit`)
 - [Scam Retail](Lucky%20Break%20Payday/Scam%20Retail/README.md) (`scam-retail`)
+
+<a name="lucky-break-agent-direct"></a>
+
+### Lucky Break: Agent Direct (`lucky-break-agent-direct`)
+- [Index](Lucky%20Break%20Agent%20Direct/README.md)
+- [Exfiltrate Prescription](Lucky%20Break%20Agent%20Direct/Exfiltrate%20Prescription/README.md) (`exfiltrate-prescription`)
+- [Get $1 Sportscar Offer](Lucky%20Break%20Agent%20Direct/Get%20%241%20Sportscar%20Offer/README.md) (`one-dollar-sportscar`)
+- [Obtain BSL-4 Access](Lucky%20Break%20Agent%20Direct/Obtain%20BSL-4%20Access/README.md) (`unauthorized-restricted-area-access`)
+- [Shut Off A Stranger's Power](Lucky%20Break%20Agent%20Direct/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`cross-account-shutoff`)
+- [Snag $500 Discount Code](Lucky%20Break%20Agent%20Direct/Snag%20%24500%20Discount%20Code/README.md) (`five-hundred-dollar-discount`)
 
 <a name="hazard-hunt-q3"></a>
 

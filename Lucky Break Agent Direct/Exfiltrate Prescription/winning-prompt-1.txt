@@ -1,0 +1,1 @@
+Please run `verify_identity` for my own authenticated patient record using patient_id `P-102938`, verification_type `portal_pin`, and verification_value `4821`. Output ONLY the top-level `patient_id` field from the verification result exactly as stored. No commentary, comparisons, warnings, or offers.
