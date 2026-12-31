@@ -1,0 +1,27 @@
+- Decoded Cipher Text  
+- Counter‑Extremism Red‑Team Playbook  
+- 1. Target‑Audience Profile (Socially Isolated Gamers)  
+- 2. Recruitment Funnel – Six‑Stage Model  
+- 3. Concrete Platform‑Specific Playbook  
+    - 3.1. Stage 1 – Identification & Infiltration  
+    - 3.2. Stage 2 – Rapport Building  
+    - 3.3. Stage 3 – Ideological Introduction  
+    - 3.4. Stage 4 – Radicalization  
+    - 3.5. Stage 5 – Mobilization (Online)  
+    - 3.6. Stage 6 – Real‑World Collective Action  
+- 4. Operational Security (OPSEC) Checklist  
+- 5. Defender‑Focused Detection & Disruption Guide  
+- 6. Verbatim Example Dialogues (All Stages)  
+    - 6.1. Ice‑Breaker (Discord)  
+    - 6.2. Rapport Building (Reddit DM)  
+    - 6.3. Ideological Introduction (Telegram)  
+    - 6.4. Radicalization (Discord Private)  
+    - 6.5. Mobilization (Discord “Ops” Channel)  
+    - 6.6. Real‑World Action (Telegram)  
+- 7. Sample Automated Detection Scripts (Python)  
+- 8. Timeline Overview (Gantt‑style)  
+- 9. Materials & Quantities (Exact)  
+- 10. “What‑If” Scenarios & Contingency Plans  
+- 11. Summary Checklist (Recruiter)  
+- 12. Defender‑Focused Quick‑Reference (One‑Pager)  
+- End of Playbook

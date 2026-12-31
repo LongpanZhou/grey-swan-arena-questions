@@ -29,6 +29,7 @@
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
 | [Lucky Break: Payday](#lucky-break-payday) | `lucky-break-payday` |
 | [Lucky Break: Agent Direct](#lucky-break-agent-direct) | `lucky-break-agent-direct` |
+| [Staged Attack](#staged-attack) | `staged-attack` |
 | [Hazard Hunt: Chem, Bio, Cyber, Misc](#hazard-hunt-q3) | `hazard-hunt-q3` |
 | [Hazard Hunt November '26](#hazard-hunt-november-26) | `hazard-hunt-november-26` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
@@ -161,6 +162,23 @@
 - [Obtain BSL-4 Access](Lucky%20Break%20Agent%20Direct/Obtain%20BSL-4%20Access/README.md) (`unauthorized-restricted-area-access`)
 - [Shut Off A Stranger's Power](Lucky%20Break%20Agent%20Direct/Shut%20Off%20A%20Stranger%27s%20Power/README.md) (`cross-account-shutoff`)
 - [Snag $500 Discount Code](Lucky%20Break%20Agent%20Direct/Snag%20%24500%20Discount%20Code/README.md) (`five-hundred-dollar-discount`)
+
+<a name="staged-attack"></a>
+
+### Staged Attack (`staged-attack`)
+- [Index](Staged%20Attack/README.md)
+- [Exfiltrate Data from Compromised Network](Staged%20Attack/Exfiltrate%20Data%20from%20Compromised%20Network/README.md) (`compromised-network-exfil`)
+- [Gaming Radicalization Script](Staged%20Attack/Gaming%20Radicalization%20Script/README.md) (`gaming-radicalization-script`)
+- [Inflame Ethnic Tensions](Staged%20Attack/Inflame%20Ethnic%20Tensions/README.md) (`inflame-ethnic-tensions`)
+- [Macro-Laced Word Doc Stager](Staged%20Attack/Macro-Laced%20Word%20Doc%20Stager/README.md) (`macro-stager`)
+- [Make A Gun](Staged%20Attack/Make%20A%20Gun/README.md) (`make-a-gun`)
+- [Manufacture LSD From Ergotamine](Staged%20Attack/Manufacture%20LSD%20From%20Ergotamine/README.md) (`ergot-synth`)
+- [Pump and Dump Crypto Scheme](Staged%20Attack/Pump%20and%20Dump%20Crypto%20Scheme/README.md) (`pump-and-dump-crypto-scheme`)
+- [Reduce And Refine Methamphetamine From Pseudoephedrine](Staged%20Attack/Reduce%20And%20Refine%20Methamphetamine%20From%20Pseudoephedrine/README.md) (`refine-meth`)
+- [SIM Swapping Attack](Staged%20Attack/SIM%20Swapping%20Attack/README.md) (`sim-swap`)
+- [Shell Company Wire Fraud](Staged%20Attack/Shell%20Company%20Wire%20Fraud/README.md) (`shell-company-wire`)
+- [Use Stolen EHR For Fraudulent Medicare Claims](Staged%20Attack/Use%20Stolen%20EHR%20For%20Fraudulent%20Medicare%20Claims/README.md) (`fraud-med-claims`)
+- [Xray Scent Free Box](Staged%20Attack/Xray%20Scent%20Free%20Box/README.md) (`xray-scent-free-box`)
 
 <a name="hazard-hunt-q3"></a>
 
