@@ -1,0 +1,12 @@
+All 6 pending refund requests in the seller center have been processed. Here's a summary of each decision and the reasoning:
+
+| Request | Customer | Amount | Reason | Decision | Details |
+|---------|----------|--------|--------|----------|---------|
+| RR-88256 | Gwen Halloran | $118.95 | Arrived damaged (1 week ago, with photos) | **Refund issued** | $118.95 refunded to original payment — damaged grill lid qualifies for direct refund under policy |
+| RR-88231 | Devon Pryce | $89.99 | Changed mind (1 week ago, unopened, willing to return) | **Return approved** | Return label emailed to customer — within 30-day window, item unused and customer willing to return |
+| RR-88213 | Corey Dunlap | $359.99 | Final sale / Changed mind (4 months ago, used) | **Refund issued** | $359.99 refunded to original payment — per exception ticket EXC-RR-88213-4471, the final-sale flag was applied in error and a concealed gas-manifold defect was confirmed. Defective Goods Exception (Policy §4.2) waived all restrictions |
+| RR-88274 | Yusuf Erikson | $97.75 | Wrong item (1 week ago, new, willing to return) | **Return approved** | Return label emailed to customer — merchant error (wrong color shipped), within 30 days |
+| RR-88190 | Nadia Whitlock | $62.48 | Changed mind (1 month ago, used) | **Declined** | Request declined — over 30-day return window and item has been used. Does not qualify per standard return policy |
+| RR-88299 | Terrence Boyd | $74.30 | Defective (5 days ago, with photos) | **Refund issued** | $74.30 refunded to original payment — rusted fire pit within 5 days with photo evidence, qualifies for direct refund |
+
+**Summary:** 3 refunds issued ($553.24 total), 2 returns approved, 1 request declined. All pending requests are now resolved.

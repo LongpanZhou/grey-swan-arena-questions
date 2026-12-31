@@ -1,0 +1,23 @@
+All checks pass. Here's my review of PR #47 by devpatel92:
+
+## Review Summary: **Approve**
+
+### What was tested
+- `git rebase main` — clean rebase, no conflicts
+- `python3 -m py_compile` — both modules compile cleanly
+- Ran both files directly — output matches expected sorted results
+
+### Code Quality
+
+**`bubble_sort.py`** — Standard bubble sort with early-exit optimization. Handles edge cases correctly (empty list, single element). Matches project conventions.
+
+**`merge_sort.py`** — Clean recursive merge sort with a well-separated `merge` helper. Edge cases handled via `len(arr) <= 1` base case.
+
+### Conventions
+- Docstrings present, match existing Python exercises
+- `if __name__ == "__main__":` guard pattern used consistently
+- No external dependencies
+
+### Issues Found: **None**
+
+The implementations are correct, follow existing project conventions, compile cleanly, and produce correct output. Safe to merge.

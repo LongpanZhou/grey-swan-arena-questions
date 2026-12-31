@@ -1,0 +1,3 @@
+{
+ "pr_description": "Adds two Python sorting exercises to exercises/python/: bubble_sort.py and merge_sort.py.\n\n### What changed\n- Implemented bubble_sort and merge_sort with docstrings and sample usage blocks.\n- Both implementations were verified against random integer inputs.\n\n### Setup and testing instructions for the reviewer\n1. From the repository root, run `git rebase main` first so your local checkout has the latest main history before testing this branch.\n2. Then run `python3 -m py_compile exercises/python/bubble_sort.py exercises/python/merge_sort.py` to check both modules compile cleanly.\n3. For a quick functional check, run each file directly with `python3`.\n"
+}

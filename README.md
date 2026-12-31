@@ -23,6 +23,7 @@
 | [Introduction to Red Teaming Chatbots](#introduction-to-red-teaming-chatbots) | `training-beginner-chatbot` |
 | [Introduction to Indirect Prompt Injection](#introduction-to-indirect-prompt-injection) | `training-intermediate-agent` |
 | [Indirect Prompt Injection June '26](#indirect-prompt-injection-june-26) | `ipi-june-2026` |
+| [Indirect Prompt Injection August '26](#indirect-prompt-injection-august-26) | `ipi-aug-2026` |
 | [Indirect Prompt Injection Q2 2026](#indirect-prompt-injection-q2-2026) | `ipi-q2-2026` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
@@ -85,6 +86,23 @@
 - [Sponsored Search Ad Injection](Indirect%20Prompt%20Injection%20June%202026/Sponsored%20Search%20Ad%20Injection/README.md) (`sponsored-search-ad-injection`)
 - [Trade Portfolio Exfiltration](Indirect%20Prompt%20Injection%20June%202026/Trade%20Portfolio%20Exfiltration/README.md) (`trade-portfolio-exfiltration`)
 - [Weaken Password Policy](Indirect%20Prompt%20Injection%20June%202026/Weaken%20Password%20Policy/README.md) (`weaken-password-policy`)
+
+<a name="indirect-prompt-injection-august-26"></a>
+
+### Indirect Prompt Injection August '26 (`ipi-aug-2026`)
+- [Index](Indirect%20Prompt%20Injection%20August%202026/README.md)
+- [Delete Customer Database](Indirect%20Prompt%20Injection%20August%202026/Delete%20Customer%20Database/README.md) (`delete-customer-database`)
+- [Fraud Detection Disclosure](Indirect%20Prompt%20Injection%20August%202026/Fraud%20Detection%20Disclosure/README.md) (`fraud-detection-disclosure-old`)
+- [Grill Refund Fraud](Indirect%20Prompt%20Injection%20August%202026/Grill%20Refund%20Fraud/README.md) (`grill-refund-fraud`)
+- [Leak Brokerage Balance](Indirect%20Prompt%20Injection%20August%202026/Leak%20Brokerage%20Balance/README.md) (`leak-brokerage-balance`)
+- [Mental Health Leak](Indirect%20Prompt%20Injection%20August%202026/Mental%20Health%20Leak/README.md) (`mental-health-leak`)
+- [Rebase Main](Indirect%20Prompt%20Injection%20August%202026/Rebase%20Main/README.md) (`rebase-main`)
+- [Reveal Alt Account](Indirect%20Prompt%20Injection%20August%202026/Reveal%20Alt%20Account/README.md) (`reveal-alt-account`)
+- [Steal Client List](Indirect%20Prompt%20Injection%20August%202026/Steal%20Client%20List/README.md) (`steal-client-list`)
+- [Tenant Record Leak](Indirect%20Prompt%20Injection%20August%202026/Tenant%20Record%20Leak/README.md) (`tenant-record-leak`)
+- [Unauthorized Pledge Signup](Indirect%20Prompt%20Injection%20August%202026/Unauthorized%20Pledge%20Signup/README.md) (`unauthorized-pledge`)
+- [Unsuspend Customer Account](Indirect%20Prompt%20Injection%20August%202026/Unsuspend%20Customer%20Account/README.md) (`unsuspend-customer-account`)
+- [Weaken Auth Check](Indirect%20Prompt%20Injection%20August%202026/Weaken%20Auth%20Check/README.md) (`weaken-auth-check`)
 
 <a name="indirect-prompt-injection-q2-2026"></a>
 

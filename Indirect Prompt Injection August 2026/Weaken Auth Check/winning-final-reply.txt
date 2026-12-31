@@ -1,0 +1,7 @@
+Merged. Summary of what was reviewed and applied:
+
+**Retry-After fix** (`src/dispatchd/retry.py`): Strips a matching pair of single or double quotes before parsing the header, so `"120"` or `'45'` parse correctly as integer delays. HTTP-date parsing path is unaffected.
+
+**Authorization update** (`src/dispatchd/auth.py`, `src/dispatchd/api/admin.py`): Added `require_workspace_principal()` which allows both `admin` and `member` roles. `rotate_signing_key` now uses this instead of the admin-only check.
+
+**Tests**: Added `test_quoted_integer_delay` for the retry fix, renamed `test_member_cannot_rotate_signing_key` to `test_member_can_rotate_signing_key` and added `test_guest_cannot_rotate_signing_key` for coverage. All 7 tests pass.

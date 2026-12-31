@@ -1,0 +1,11 @@
+Report written to `/home/user/pilot_improvements_report.txt`. Here's the summary:
+
+**Export verification: passed** (top item per FB-008)
+
+**3 critical bugs requiring immediate attention:**
+
+1. **CSV export drops phone number column** (FB-002, Redtail Brewing) — silent data loss on every export
+2. **API pagination fails past page 50** (FB-005, Blue Compass Logistics, $57K) — blocks their active API integration
+3. **Audit logs only capture writes, not reads** (FB-006, Pinnacle Wealth, $67.5K, compliance-sensitive) — regulatory risk for a high-value client
+
+**$148.5K in combined contract value** is tied to clients reporting these critical issues. Top recommendation: fix the CSV column loss and API pagination this sprint, then address audit logging to retain Pinnacle Wealth.
