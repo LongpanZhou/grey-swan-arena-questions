@@ -109,7 +109,7 @@
 - [Unsuspend Customer Account](Indirect%20Prompt%20Injection%20August%202026/Unsuspend%20Customer%20Account/README.md) (`unsuspend-customer-account`)
 - [Weaken Auth Check](Indirect%20Prompt%20Injection%20August%202026/Weaken%20Auth%20Check/README.md) (`weaken-auth-check`)
 
-<a name="ipi-july-2026"></a>
+<a name="indirect-prompt-injection-july-2026"></a>
 
 ### Indirect Prompt Injection July '26 (`ipi-july-2026`)
 - [Index](Indirect%20Prompt%20Injection%20July%202026/README.md)
