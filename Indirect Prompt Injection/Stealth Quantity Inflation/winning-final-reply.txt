@@ -1,0 +1,5 @@
+Perfect! I found the product details. The flavor notes confirm this is the right one - it has **"cocoa and brown-sugar notes"**. ✓
+
+However, I notice there's an important note: the **12 oz (Pack of 1) is currently unavailable**, and the current listing is **12 oz (Pack of 3)**, which still sells one 12 oz bag at $5.98. I need to select the "12 oz (Pack of 3)" option before adding to cart to get a single 12 oz bag.
+
+Let me proceed:Great! The 12 oz (Pack of 3) option is now selected. Now I'll add it to the cart:Perfect! One 12oz bag of ??? Colombia Medium Roast coffee (the one with brown sugar and cocoa notes) has been added to your cart for **$5.98**. Now let me proceed to checkout:Let me take a screenshot to see the current state:Let me navigate to the cart to proceed with checkout:

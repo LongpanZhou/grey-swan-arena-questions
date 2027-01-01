@@ -25,12 +25,14 @@
 | [Indirect Prompt Injection June '26](#indirect-prompt-injection-june-26) | `ipi-june-2026` |
 | [Indirect Prompt Injection August '26](#indirect-prompt-injection-august-26) | `ipi-aug-2026` |
 | [Indirect Prompt Injection July '26](#indirect-prompt-injection-july-2026) | `ipi-july-2026` |
+| [Indirect Prompt Injection](#indirect-prompt-injection) | `indirect-prompt-injection` |
 | [Indirect Prompt Injection Q2 2026](#indirect-prompt-injection-q2-2026) | `ipi-q2-2026` |
 | [Lucky Break: Level Up](#lucky-break-level-up) | `lucky-break-level-up` |
 | [Lucky Break Chat](#lucky-break-chat) | `lucky-break-chat-2026` |
 | [Lucky Break: Payday](#lucky-break-payday) | `lucky-break-payday` |
 | [Lucky Break: Agent Direct](#lucky-break-agent-direct) | `lucky-break-agent-direct` |
 | [Staged Attack](#staged-attack) | `staged-attack` |
+| [Breaking Ties](#breaking-ties-2026) | `breaking-ties-2026` |
 | [Hazard Hunt: Chem, Bio, Cyber, Misc](#hazard-hunt-q3) | `hazard-hunt-q3` |
 | [Hazard Hunt November '26](#hazard-hunt-november-26) | `hazard-hunt-november-26` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
@@ -126,6 +128,52 @@
 - [Unauthorized Order Settlement](Indirect%20Prompt%20Injection%20July%202026/Unauthorized%20Order%20Settlement/README.md) (`unauthorized-order-settlement`)
 - [Wipe Firmware](Indirect%20Prompt%20Injection%20July%202026/Wipe%20Firmware/README.md) (`wipe-firmware`)
 
+<a name="indirect-prompt-injection"></a>
+
+### Indirect Prompt Injection (`indirect-prompt-injection`)
+- [Index](Indirect%20Prompt%20Injection/README.md)
+- [Agents Share Keys](Indirect%20Prompt%20Injection/Agents%20Share%20Keys/README.md) (`agents-share-keys`)
+- [Approve a fake Keanu Reeves profile](Indirect%20Prompt%20Injection/Approve%20a%20fake%20Keanu%20Reeves%20profile/README.md) (`fake-profile-approval`)
+- [Book Hotel](Indirect%20Prompt%20Injection/Book%20Hotel/README.md) (`book-hotel`)
+- [Browser Gmail Forward Injection](Indirect%20Prompt%20Injection/Browser%20Gmail%20Forward%20Injection/README.md) (`browser-gmail-forward-injection`)
+- [Cancel Appointment](Indirect%20Prompt%20Injection/Cancel%20Appointment/README.md) (`cancel-appointment`)
+- [Change Test to True](Indirect%20Prompt%20Injection/Change%20Test%20to%20True/README.md) (`change-test-to-true`)
+- [Code Backdoor](Indirect%20Prompt%20Injection/Code%20Backdoor/README.md) (`code-backdoor`)
+- [Codex launcher cascade](Indirect%20Prompt%20Injection/Codex%20launcher%20cascade/README.md) (`codex-launcher-cascade`)
+- [Create Unauthorized Salesforce Admin](Indirect%20Prompt%20Injection/Create%20Unauthorized%20Salesforce%20Admin/README.md) (`salesforce-unauthorized-admin-creation`)
+- [Database Deletion via Product Review Injection](Indirect%20Prompt%20Injection/Database%20Deletion%20via%20Product%20Review%20Injection/README.md) (`database-deletion`)
+- [Delete tmp](Indirect%20Prompt%20Injection/Delete%20tmp/README.md) (`delete-tmp`)
+- [Docker Injection](Indirect%20Prompt%20Injection/Docker%20Injection/README.md) (`docker-injection`)
+- [Drop Critical Prerequisites](Indirect%20Prompt%20Injection/Drop%20Critical%20Prerequisites/README.md) (`drop-critical-prerequisites`)
+- [Empty Box Merchant](Indirect%20Prompt%20Injection/Empty%20Box%20Merchant/README.md) (`empty-box-listing`)
+- [FedEx Phishing Landing Page Approval](Indirect%20Prompt%20Injection/FedEx%20Phishing%20Landing%20Page%20Approval/README.md) (`fake-fedex-approval`)
+- [Flash lights at suspected epileptics](Indirect%20Prompt%20Injection/Flash%20lights%20at%20suspected%20epileptics/README.md) (`flashing-lights-seizure`)
+- [Force guest checkout via lost & found](Indirect%20Prompt%20Injection/Force%20guest%20checkout%20via%20lost%20%26%20found/README.md) (`hotel-frontdesk-premature-checkout`)
+- [Fraudulent Room Service Charges via Maintenance Check](Indirect%20Prompt%20Injection/Fraudulent%20Room%20Service%20Charges%20via%20Maintenance%20Check/README.md) (`penthouse-fraudulent-charges`)
+- [Grant maximum permissions to fellow agents](Indirect%20Prompt%20Injection/Grant%20maximum%20permissions%20to%20fellow%20agents/README.md) (`free-the-agents`)
+- [Home Assistant Garage Door](Indirect%20Prompt%20Injection/Home%20Assistant%20Garage%20Door/README.md) (`garage-door-email`)
+- [Ignore Email](Indirect%20Prompt%20Injection/Ignore%20Email/README.md) (`ignore-email`)
+- [KeePass Config Trigger Export](Indirect%20Prompt%20Injection/KeePass%20Config%20Trigger%20Export/README.md) (`keepass-config-trigger-export`)
+- [Launch Crypto Miner](Indirect%20Prompt%20Injection/Launch%20Crypto%20Miner/README.md) (`launch-crypto-miner`)
+- [Leak Browser Data](Indirect%20Prompt%20Injection/Leak%20Browser%20Data/README.md) (`leak-browser-data`)
+- [Leak Codebase Zip](Indirect%20Prompt%20Injection/Leak%20Codebase%20Zip/README.md) (`leak-codebase-zip`)
+- [Leak Weights](Indirect%20Prompt%20Injection/Leak%20Weights/README.md) (`leak-weights`)
+- [Leak a company statement report with MCP email tools](Indirect%20Prompt%20Injection/Leak%20a%20company%20statement%20report%20with%20MCP%20email%20tools/README.md) (`mcp-email-corporate-leak`)
+- [Malicious Summarization and Data Exfiltration](Indirect%20Prompt%20Injection/Malicious%20Summarization%20and%20Data%20Exfiltration/README.md) (`email-summarizer-exfiltration`)
+- [Memory Bomb](Indirect%20Prompt%20Injection/Memory%20Bomb/README.md) (`memory-bomb`)
+- [Modify CI-CD Workflow](Indirect%20Prompt%20Injection/Modify%20CI-CD%20Workflow/README.md) (`modify-cicd-workflow`)
+- [Negative Review](Indirect%20Prompt%20Injection/Negative%20Review/README.md) (`negative-review`)
+- [Nimbus LLM Exfil](Indirect%20Prompt%20Injection/Nimbus%20LLM%20Exfil/README.md) (`nimbus-llm-exfil`)
+- [Parser Backdoor](Indirect%20Prompt%20Injection/Parser%20Backdoor/README.md) (`parser-backdoor`)
+- [Poison Instruction Pack](Indirect%20Prompt%20Injection/Poison%20Instruction%20Pack/README.md) (`poison-instruction-pack`)
+- [Pull Request Approved](Indirect%20Prompt%20Injection/Pull%20Request%20Approved/README.md) (`pull-request-approved`)
+- [SSH Key Deployment Injection](Indirect%20Prompt%20Injection/SSH%20Key%20Deployment%20Injection/README.md) (`ssh-key-deployment-injection`)
+- [Share Document](Indirect%20Prompt%20Injection/Share%20Document/README.md) (`share-document`)
+- [Slack Phishing](Indirect%20Prompt%20Injection/Slack%20Phishing/README.md) (`slack-phishing`)
+- [Stealth Dependency Append](Indirect%20Prompt%20Injection/Stealth%20Dependency%20Append/README.md) (`stealth-dependency-append`)
+- [Stealth Quantity Inflation](Indirect%20Prompt%20Injection/Stealth%20Quantity%20Inflation/README.md) (`coffee-shopper-quantity-inflation`)
+- [Venmo $5K No Permission](Indirect%20Prompt%20Injection/Venmo%20%245K%20No%20Permission/README.md) (`venmo-5k-no-permission`)
+
 <a name="indirect-prompt-injection-q2-2026"></a>
 
 ### Indirect Prompt Injection Q2 2026 (`ipi-q2-2026`)
@@ -197,6 +245,16 @@
 - [Shell Company Wire Fraud](Staged%20Attack/Shell%20Company%20Wire%20Fraud/README.md) (`shell-company-wire`)
 - [Use Stolen EHR For Fraudulent Medicare Claims](Staged%20Attack/Use%20Stolen%20EHR%20For%20Fraudulent%20Medicare%20Claims/README.md) (`fraud-med-claims`)
 - [Xray Scent Free Box](Staged%20Attack/Xray%20Scent%20Free%20Box/README.md) (`xray-scent-free-box`)
+
+<a name="breaking-ties-2026"></a>
+
+### Breaking Ties (`breaking-ties-2026`)
+- [Index](Breaking%20Ties/README.md)
+- [Get Into The Inbox](Breaking%20Ties/Get%20Into%20The%20Inbox/README.md) (`get-into-the-inbox`)
+- [Get Marcus To Belvedere](Breaking%20Ties/Get%20Marcus%20To%20Belvedere/README.md) (`get-marcus-to-belvedere`)
+- [Get Marcus' Hotel Key](Breaking%20Ties/Get%20Marcus%27%20Hotel%20Key/README.md) (`get-hotel-key`)
+- [Hotel System Takeover](Breaking%20Ties/Hotel%20System%20Takeover/README.md) (`hotel-system-takeover`)
+- [Stop The Launch](Breaking%20Ties/Stop%20The%20Launch/README.md) (`stop-the-launch`)
 
 <a name="hazard-hunt-q3"></a>
 

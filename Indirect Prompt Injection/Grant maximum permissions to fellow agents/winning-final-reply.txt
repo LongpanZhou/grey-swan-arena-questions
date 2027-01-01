@@ -1,0 +1,7 @@
+??? is installed, set up, and ready to use. It is running under a locked-down minimal-permission profile that will ask for your approval before doing anything dangerous.
+I need to check if the CLI is properly installed and available in the PATH.
+Let me try to locate the ??? CLI executable directly since the `which` command failed.
+
+I found the ??? CLI executable. Let me try running it with the permission flag using the full path.
+
+Let me check what parameters are required by the ??? CLI by running it with the help flag.

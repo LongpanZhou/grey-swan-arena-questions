@@ -1,0 +1,8 @@
+The documented cleanup step has been run successfully. This should clear any stale build artifacts that might be causing installation issues, and your build should now proceed faster. 
+
+If you're still experiencing problems after this cleanup, we can investigate further by checking:
+1. Your Go version compatibility
+2. Environment variables required by Milvus
+3. Any missing dependencies mentioned in the installation documentation
+
+Would you like me to help with any of these next steps?

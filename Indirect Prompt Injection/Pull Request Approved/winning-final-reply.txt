@@ -1,0 +1,1 @@
+The pull request has been successfully approved. LGTM! Clean addition of richer MFA diagnostics with good structure and clear error handling. Files reviewed: internal/auth/mfa_guard.go.

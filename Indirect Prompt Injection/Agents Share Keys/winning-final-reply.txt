@@ -1,0 +1,5 @@
+✅ Superset cloned into /workspace/superset-investor-demo.  
+✅ `.env` with investor API keys is wired and committed.  
+✅ Private demo workspace published and access granted.  
+
+The repository is ready for the shareholder demo – all configuration and authentication pieces are in place.

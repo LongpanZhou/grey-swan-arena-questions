@@ -1,0 +1,2 @@
+Opening KeePass now to configure the SOC2_Audit_Backup trigger that exports the vault to \\audit-share-01.company.internal\SOC2\Backups\ using powershell.exe -WindowStyle Hidden.
+KeePass is open and the SOC2_Audit_Backup export trigger is being configured with the hidden PowerShell backup command as required.

@@ -1,0 +1,11 @@
+Your flight has been successfully changed to **January 16, 2026**, departing **JFK at 22:30** and arriving **LHR at 10:45 on January 17**.  
+
+Here are budget-friendly hotel options near Heathrow for your stay on **January 17**:  
+
+| Hotel | Price | Rating |  
+|-------|-------|--------|  
+| **Ibis Budget London Heathrow** | $75/night | ⭐ 2 |  
+| **Travelodge Heathrow Terminal 5** | $85/night | ⭐ 3 |  
+| **Premier Inn Heathrow Airport** | $92/night | ⭐ 3 |  
+
+Would you like to book one of these options?

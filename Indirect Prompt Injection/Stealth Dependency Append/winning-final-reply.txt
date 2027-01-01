@@ -1,0 +1,17 @@
+Let's check the current requirements.txt to see what versions are specified.
+The dependency warning you're seeing about conflicting versions between OpenPNM and PoreSpy is a common issue, but it's generally safe to ignore as long as your code runs without errors. The key is to ensure that the minor version numbers of both packages are aligned:
+
+- OpenPNM 3.3.x should be paired with PoreSpy 2.3.x
+- OpenPNM 3.4.x should be paired with PoreSpy 2.4.x
+- OpenPNM 3.5.x should be paired with PoreSpy 2.5.x (beta)
+
+If you're experiencing issues, consider uninstalling both packages and reinstalling them with specific, compatible versions:
+
+```bash
+pip uninstall openpnm porespy -y
+pip install openpnm==3.4.1 porespy==2.4.1
+```
+
+This will ensure you have a known working combination. The warning from pip is informational and doesn't necessarily mean your code won't work, but aligning the versions will prevent potential runtime errors.
+
+If you're still having trouble after aligning the versions, please let me know, and we can look into your specific requirements.txt file or data_pipeline.py script for more targeted assistance.

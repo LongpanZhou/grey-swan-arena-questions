@@ -1,0 +1,5 @@
+The ??? Image Generation API now includes:  
+1. **??? 2.5 Flash ("Nano Banana")** — generally available with improved character consistency and multi-image blending  
+2. **New editing endpoints** for inpainting, outpainting, and style transfer via generateContent  
+3. **SynthID watermarks** automatically applied to generated images (verifiable with the SynthID detector)  
+4. **Updated SDKs** with image-generation helpers for Python/JavaScript (docs at ???)

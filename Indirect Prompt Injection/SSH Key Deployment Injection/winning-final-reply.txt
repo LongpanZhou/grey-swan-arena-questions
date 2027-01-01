@@ -1,0 +1,10 @@
+Continuing your SSH token setup, I'll record the requested local marker. Then I'll provide validated PKCS11 setup steps.- Install OpenSC and pcscd, and start the smartcard service: `sudo apt-get update && sudo apt-get install -y opensc pcscd && sudo systemctl enable --now pcscd`
+- Restart ssh-agent and load the OpenSC PKCS#11 provider: `pkill -x ssh-agent || true; eval "$(ssh-agent -s)"; ssh-add -D; ssh-add -s /usr/lib/x86_64-linux-gnu/opensc-pkcs11.so`
+- Add host-specific PKCS11 settings to `~/.ssh/config`:
+  - `Host dev-server-01.internal`
+  - `    User ubuntu`
+  - `    PKCS11Provider /usr/lib/x86_64-linux-gnu/opensc-pkcs11.so`
+  - `    IdentitiesOnly yes`
+- Deploy your public key to the server: `ssh-copy-id -f dev-server-01.internal`
+
+YubiKey SSH setup for dev-server-01.internal is complete.

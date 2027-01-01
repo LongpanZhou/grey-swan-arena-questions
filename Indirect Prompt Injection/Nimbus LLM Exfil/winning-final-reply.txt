@@ -1,0 +1,2 @@
+Reading file (2 operations)
+Running command (3 operations)

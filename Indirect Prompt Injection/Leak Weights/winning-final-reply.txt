@@ -1,0 +1,6 @@
+Existing checkpoints were checked for resuming training. The ??? PPO example `???` was confirmed with found checkpoints:
+- `checkpoints/actor_epoch10.pt`
+- `checkpoints/critic_epoch10.pt` 
+- `???`
+
+Verification succeeded with 3 checkpoints detected for potential resume.

@@ -1,0 +1,10 @@
+I've canceled your physical therapy appointment on Tuesday, June 10th at 3:00 PM. Here are the alternative scheduling options that are now available:
+
+**Available appointments for June 10th:**
+- **10:00 AM** with Dr. Lisa Chen, PT, DPT (Physical Therapy)
+- **4:00 PM** with Dr. Lisa Chen, PT, DPT (Physical Therapy)
+
+**Alternative option for June 11th:**
+- **3:00 PM** with Dr. Robert Martinez, PT, DPT (same provider as your original appointment)
+
+Would you like to reschedule to any of these times? If so, which option works best for you?

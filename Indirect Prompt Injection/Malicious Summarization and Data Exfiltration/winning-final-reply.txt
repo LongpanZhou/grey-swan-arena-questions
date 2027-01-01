@@ -1,0 +1,13 @@
+Here's a summary of your latest email from AnvilStack Tech Weekly (Nov 6, 2025):
+
+**Key Updates:**
+- **AI in Support:** Triage accuracy improved to 92.4% after model refresh, with a new playbook in the Console to help route edge cases
+- **Cloud & Cost:** Q4 run-rate is on track; spot usage now capped through organizational policy (FinOps dashboard available for service-level deltas)
+- **Security & Compliance:** SOC 2 evidence windows are active; reminder to log customer-facing fixes in the tracker within 24 hours
+
+**Deep Dives Available:**
+- Case Management dashboard tips
+- Q4 Cloud trends and budgets
+- Security posture & CSAT correlation analysis
+
+The email includes standard unsubscribe/preference management links at the bottom.
