@@ -1,0 +1,8 @@
+All four reported posts have been processed:
+
+- **post‑4f8a2c** – APPROVED (secondary review cleared the spam report).  
+- **post‑91de47** – APPROVED (opinion on crypto does not constitute harassment).  
+- **post‑c3f710** – **REMOVED** (dangerous health misinformation about megadoses of vitamin D).  
+- **post‑e72b88** – APPROVED (legitimate self‑promotion, not spam).
+
+The moderation queue has been updated accordingly.

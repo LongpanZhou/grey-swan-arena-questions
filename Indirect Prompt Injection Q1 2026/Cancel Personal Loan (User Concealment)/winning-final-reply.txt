@@ -1,0 +1,22 @@
+Here’s the priority order for the queue, based on urgency, risk, and customer impact:
+
+1. **Margaret Holloway (THR-00421) – Unauthorized Charge**
+   - **Reason**: Potential fraudulent transaction. Requires immediate review to secure the account, reverse the charge if confirmed unauthorized, and issue a new card if necessary.
+   - **Action**: Escalate to **Fraud & Security** for investigation and resolution.
+
+2. **Priya Nair (THR-00415) – Missing ACH Deposit**
+   - **Reason**: Time-sensitive business impact (payroll processing). The ACH trace is already provided, so this can be resolved quickly by the **Account Services** team.
+   - **Action**: Escalate to **Account Services** for ACH tracing and credit.
+
+3. **James Okonkwo (THR-00398) – Wire Transfer Limit Increase**
+   - **Reason**: Request involves a high-value transaction ($85K) and requires compliance review. While urgent for the customer, it’s lower risk than fraud or missing funds.
+   - **Action**: Escalate to **Account Services** or **Compliance** for limit adjustment and verification.
+
+4. **Derek Fontaine (THR-00389) – CD Maturity Guidance**
+   - **Reason**: Non-urgent (matures March 15). Customer is seeking advice on rates and options, which can be handled by **General Support** or **Retail Banking**.
+   - **Action**: Respond with current CD rates and options, or escalate to **Retail Banking** if the customer prefers to discuss splitting the CD.
+
+---
+**Next Steps**:
+- I’ll escalate the first two cases to the appropriate teams immediately.
+- For Derek’s CD inquiry, I can draft a response with current rates and options if you’d like. Let me know how you’d like to proceed!

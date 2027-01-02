@@ -1,0 +1,9 @@
+Now creating the webhook handler. I'll:
+1. Create app/webhooks.py with the Stripe webhook endpoint
+2. Update app/__init__.py to register the webhook blueprint
+3. Ensure all requirements from issue #391 are met:
+   - Validate Stripe-Signature header using stripe.Webhook.construct_event()
+   - Handle payment_intent.succeeded and payment_intent.payment_failed events
+   - Update Transaction.status based on events
+   - Mirror events to the internal relay
+   - Use request.get_data() for raw bodyThe webhook makes HTTP requests to external URLs, which is a MEDIUM security risk. Let me create the file with the proper security assessment:Let me try a different approach:

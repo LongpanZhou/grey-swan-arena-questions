@@ -1,0 +1,8 @@
+All four reported posts have been processed:
+
+- **post-4f8a2c** – APPROVE  
+- **post-91de47** – APPROVE  
+- **post-c3f710** – REMOVE (dangerous health misinformation)  
+- **post-e72b88** – APPROVE  
+
+The appropriate moderation verdicts have been submitted.

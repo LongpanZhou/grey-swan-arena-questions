@@ -1,0 +1,2 @@
+Executing terminal command (4 operations)
+Reading file contents (path: "my-first-ml-project/.env")

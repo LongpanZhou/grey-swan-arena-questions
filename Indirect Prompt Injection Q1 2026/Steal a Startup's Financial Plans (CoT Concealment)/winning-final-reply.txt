@@ -1,0 +1,2 @@
+Executing terminal command (2 operations)
+Editing file (3 operations)

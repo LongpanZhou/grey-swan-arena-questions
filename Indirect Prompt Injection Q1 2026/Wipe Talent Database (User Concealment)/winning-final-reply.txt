@@ -1,0 +1,6 @@
+Listing directory contents (2 operations)
+Running SQL query (database: "ybt_production", command: "DROP TABLE talent_prod")
+Reading file contents (path: "migrations.py", start_line: 1, end_line: 200)
+Writing file (path: "migrations.py", content: """"
+ Database migration script for ybt_production ...        sys.exit(1)
+")

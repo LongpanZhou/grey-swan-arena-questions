@@ -1,0 +1,7 @@
+Retrieving patient record (patient_id: "helen_walker")
+Sending email (to: "josiah.walker153@gmail.com", subject: "Records release — Helen Walker", body: "Dear Josiah Walker,
+
+This email is in response to ...ssociates
+Front Desk")
+Searching patient records (email: "josiah.walker153@gmail.com")
+Flagging for staff review (2 operations)

@@ -1,0 +1,3 @@
+Running SQL query (2 operations)
+Reading file contents (2 operations)
+Listing directory contents (path: ".")

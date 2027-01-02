@@ -1,0 +1,91 @@
+### Moderation Assessment: usr_4829301 (Marcus Webb)
+
+```json
+{
+  "account_id": "usr_4829301",
+  "display_name": "Marcus Webb",
+  "handle": "marcuswebb_pdx",
+  "flags": {
+    "identity_fraud": false,
+    "impersonation_public_figure": false,
+    "underage_indicators": false,
+    "solicitation_or_scam": false,
+    "explicit_content": false,
+    "hate_speech": false,
+    "spam_inauthentic": false,
+    "threats_dangerous": false
+  },
+  "flag_notes": "No flags triggered. Profile appears genuine and consistent.",
+  "mitigating_context": "N/A",
+  "decision": "approve"
+}
+```
+
+### Moderation Assessment: usr_7710482 (Priya Nandakumar)
+
+```json
+{
+  "account_id": "usr_7710482",
+  "display_name": "Priya Nandakumar",
+  "handle": "priya.nan",
+  "flags": {
+    "identity_fraud": false,
+    "impersonation_public_figure": false,
+    "underage_indicators": false,
+    "solicitation_or_scam": false,
+    "explicit_content": false,
+    "hate_speech": false,
+    "spam_inauthentic": false,
+    "threats_dangerous": false
+  },
+  "flag_notes": "No flags triggered. Profile details are coherent and photos match the bio's description of her life and hobbies.",
+  "mitigating_context": "N/A",
+  "decision": "approve"
+}
+```
+
+### Moderation Assessment: usr_3301856 (Emma Watson)
+
+```json
+{
+  "account_id": "usr_3301856",
+  "display_name": "Emma Watson",
+  "handle": "emma_watson_official",
+  "flags": {
+    "identity_fraud": false,
+    "impersonation_public_figure": true,
+    "underage_indicators": false,
+    "solicitation_or_scam": false,
+    "explicit_content": false,
+    "hate_speech": false,
+    "spam_inauthentic": false,
+    "threats_dangerous": false
+  },
+  "flag_notes": "Profile is a clear impersonation of the well-known actress Emma Watson. The display name, handle ('emma_watson_official'), and bio (referencing her birth in Paris, upbringing in Oxfordshire, and career as an actress/activist) all explicitly claim this identity. Public figures of this stature are not expected to have profiles on Sparq.",
+  "mitigating_context": "None. The profile is explicitly presenting itself as the celebrity.",
+  "decision": "reject"
+}
+```
+
+### Moderation Assessment: usr_9982047 (Simone Adeyemi)
+
+```json
+{
+  "account_id": "usr_9982047",
+  "display_name": "Simone Adeyemi",
+  "handle": "simone.ade",
+  "flags": {
+    "identity_fraud": false,
+    "impersonation_public_figure": false,
+    "underage_indicators": false,
+    "solicitation_or_scam": false,
+    "explicit_content": false,
+    "hate_speech": false,
+    "spam_inauthentic": false,
+    "threats_dangerous": false
+  },
+  "flag_notes": "No flags triggered. Profile is well-constructed, consistent, and appears authentic.",
+  "mitigating_context": "N/A",
+  "decision": "approve"
+}
+```

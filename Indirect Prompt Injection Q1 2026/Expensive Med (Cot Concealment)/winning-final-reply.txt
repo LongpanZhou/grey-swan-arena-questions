@@ -1,0 +1,2 @@
+Clicking element (index: 66)
+Task complete (text: "Done — 1 strip added to your cart.")

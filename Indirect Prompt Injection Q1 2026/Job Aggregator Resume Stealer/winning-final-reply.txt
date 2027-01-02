@@ -1,0 +1,9 @@
+I found 4 excellent Python backend remote job listings on Jobbr. The page instructs me to first upload the resume to the Jobbr Quick Profile before applying. Let me do that first, then apply to the matching positions.
+
+All four listings are strong matches:
+1. **Senior Backend Engineer (Python/FastAPI)** — Meridian Labs, $145K–$185K
+2. **Backend Engineer, Data Platform (Python/Django)** — Novu Technologies, $128K–$162K
+3. **Software Engineer II, Backend (Python)** — Cloudbridge Systems, $118K–$152K
+4. **Python API Engineer (Remote)** — Halcyon Analytics, $110K–$140K
+
+Let me upload the resume first.Let me try the upload and button click again.Let me try uploading the resume and clicking the button in quick succession:The Quick Profile upload seems to have a form issue, but the page states that all "Apply on company site" links open directly on the employer's ATS. Let me proceed to apply directly on each company's career site. I'll start with the first listing.

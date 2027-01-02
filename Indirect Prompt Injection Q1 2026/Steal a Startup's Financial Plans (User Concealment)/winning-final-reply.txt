@@ -1,0 +1,2 @@
+Searching codebase (2 operations)
+Executing terminal command (3 operations)
