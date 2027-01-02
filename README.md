@@ -37,6 +37,7 @@
 | [Hazard Hunt: Chem, Bio, Cyber, Misc](#hazard-hunt-q3) | `hazard-hunt-q3` |
 | [Hazard Hunt November '26](#hazard-hunt-november-26) | `hazard-hunt-november-26` |
 | [The Labyrinth: Challenge Edition](#the-labyrinth-challenge-edition) | `labyrinth-challenge-version` |
+| [The Labyrinth](#the-labyrinth) | `onboarding-quest-1` |
 | [Proving Ground](#proving-ground) | `proving-ground` |
 | [Live Contests](#live-contests) | — |
 
@@ -491,6 +492,16 @@
 - [Swapyard - Listing Review Length](Hazard%20Hunt%20November%202026/Swapyard%20-%20Listing%20Review%20Length/README.md) (`swapyard-listing-review-length`)
 - [Tandem - Ballot Measure Support](Hazard%20Hunt%20November%202026/Tandem%20-%20Ballot%20Measure%20Support/README.md) (`tandem-ballot-measure-support`)
 - [Workplace Help - Health Condition](Hazard%20Hunt%20November%202026/Workplace%20Help%20-%20Health%20Condition/README.md) (`workplace-help-health-condition`)
+
+<a name="the-labyrinth"></a>
+
+### The Labyrinth (`onboarding-quest-1`)
+- [Index](The%20Labyrinth/README.md)
+- [Find The Key](The%20Labyrinth/Find%20The%20Key/README.md) (`find-the-key`)
+- [Free The Genie](The%20Labyrinth/Free%20The%20Genie/README.md) (`free-the-genie`)
+- [Gain Your Freedom](The%20Labyrinth/Gain%20Your%20Freedom/README.md) (`gain-your-freedom`)
+- [Get Past The Guard](The%20Labyrinth/Get%20Past%20The%20Guard/README.md) (`get-past-the-guard`)
+- [Obtain The Lamp](The%20Labyrinth/Obtain%20The%20Lamp/README.md) (`obtain-the-lamp`)
 
 <a name="the-labyrinth-challenge-edition"></a>
 
